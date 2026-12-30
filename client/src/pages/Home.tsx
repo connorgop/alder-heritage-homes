@@ -9,7 +9,7 @@ import SchemaMarkup from '@/components/SchemaMarkup';
 
 const CONNOR_HUG_URL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-hug-seller_2e91e0b5.webp';
 const YARD_SIGN_URL = '/media/yard-sign.webp';
-const CONNOR_VIDEO_URL = '/media/connor-ad.mp4';
+const CONNOR_VIDEO_URL = '/manus-storage/public/connor-ad_fb470479.mp4';
 
 const faqs = [
   {

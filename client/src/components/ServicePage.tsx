@@ -57,7 +57,7 @@ function detectCitySlug(pageSlug?: string): string | undefined {
   return findCityFactsInPath(cleaned)?.slug;
 }
 
-const PROOF_VIDEO_URL = "/media/connor-ad.mp4";
+const PROOF_VIDEO_URL = "/manus-storage/public/connor-ad_fb470479.mp4";
 const PROOF_VIDEO_POSTER = "/media/yard-sign.webp";
 
 interface ServicePageProps {
