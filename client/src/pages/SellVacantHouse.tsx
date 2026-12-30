@@ -129,7 +129,7 @@ function VacantHouseForm() {
     <form
       onSubmit={(e) => {
         e.preventDefault();
-        submit({ name, phone, address, message: `Vacant house situation: ${situation}`, source: "sell-vacant-house-fresno" });
+        submit({ name, phone, address, situation: situation || "Vacant house inquiry", message: situation, _source: "sell-vacant-house-fresno" });
       }}
       className="space-y-4"
     >

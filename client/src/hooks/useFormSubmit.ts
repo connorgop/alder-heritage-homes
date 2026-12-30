@@ -12,8 +12,6 @@ import {
 } from "@/lib/attribution";
 import { readHoneypot } from "@/lib/honeypot";
 
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/xdaplywz";
-
 type FormState = "idle" | "submitting" | "success" | "error";
 
 export function useFormSubmit() {
@@ -60,45 +58,12 @@ export function useFormSubmit() {
       return;
     }
 
-    if (serverResult && serverResult.status !== 502 && serverResult.status !== 503) {
-      const json = await serverResult.json().catch(() => ({}));
-      setErrorMessage(
-        (json as { error?: string }).error ||
-          "Something went wrong. Please call us at (559) 281-8016."
-      );
-      setState("error");
-      return;
-    }
-
-    // Fallback: email the lead through Formspree if the server path is unreachable.
-    // Do not send lead details to a public notification topic.
-    const [formResult] = await Promise.allSettled([
-      fetch(FORMSPREE_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(payload),
-      }),
-    ]);
-
-    try {
-      if (formResult.status === "fulfilled" && formResult.value.ok) {
-        setState("success");
-        window.location.href = "/thank-you";
-      } else if (formResult.status === "fulfilled") {
-        const json = await formResult.value.json().catch(() => ({}));
-        setErrorMessage(
-          (json as { error?: string }).error ||
-            "Something went wrong. Please call us at (559) 281-8016."
-        );
-        setState("error");
-      } else {
-        setErrorMessage("Network error. Please call us directly at (559) 281-8016.");
-        setState("error");
-      }
-    } catch {
-      setErrorMessage("Network error. Please call us directly at (559) 281-8016.");
-      setState("error");
-    }
+    const json = serverResult ? await serverResult.json().catch(() => ({})) : {};
+    setErrorMessage(
+      (json as { error?: string }).error ||
+        "Something went wrong. Please call us at (559) 281-8016."
+    );
+    setState("error");
   }
 
   function reset() {
