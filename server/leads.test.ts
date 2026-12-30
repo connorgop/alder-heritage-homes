@@ -1,5 +1,7 @@
 import { describe, expect, it, vi, beforeEach } from "vitest";
 import { appRouter } from "./routers";
+import { notifyOwner } from "./_core/notification";
+import { insertLead } from "./db";
 import type { TrpcContext } from "./_core/context";
 
 // Mock the db module
@@ -76,6 +78,21 @@ describe("leads.submit", () => {
     });
 
     expect(result).toEqual({ success: true });
+    expect(insertLead).toHaveBeenCalledWith(expect.objectContaining({
+      firstName: "John",
+      lastName: "Smith",
+      phone: "(559) 555-1234",
+      city: "Fresno",
+      status: "new",
+    }));
+    expect(notifyOwner).toHaveBeenCalledWith({
+      title: "🏠 New Lead: John Smith",
+      content: expect.stringContaining("**Name:** John Smith"),
+    });
+    expect(global.fetch).toHaveBeenCalledWith(
+      "https://formspree.io/f/xdaplywz",
+      expect.objectContaining({ method: "POST" }),
+    );
   });
 
   it("accepts a lead without email (optional field)", async () => {

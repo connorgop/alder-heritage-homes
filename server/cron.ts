@@ -1,11 +1,13 @@
 /**
  * Automated background jobs for Alder Heritage Homes
  *
- * Jobs:
- * 1. SEO Audit (every Monday 8 AM PT) — checks competitor rankings, broken links, sitemap freshness
- * 2. GBP Post Scheduler (Mon/Wed/Fri 9 AM PT) — rotates through a library of posts and publishes to GBP
- * 3. Sitemap Ping (every Sunday midnight) — pings Google and Bing to re-crawl the sitemap
- * 4. Review Refresh (every 24h) — refreshes Google reviews from Places API
+ * Scheduled:
+ * 1. Sitemap Ping (every Sunday midnight) — checks sitemap reachability/freshness
+ *
+ * Not scheduled (owner asked to stop the recurring reminder emails):
+ * - Weekly SEO Audit notifications
+ * - GBP Post Ready reminder emails
+ * The audit/GBP helpers and post library remain for admin dashboard use.
  */
 import cron from "node-cron";
 import { notifyOwner } from "./_core/notification";
@@ -279,16 +281,9 @@ async function scheduleGbpPost() {
 
 // ─── Register all cron jobs ────────────────────────────────────────────────────
 export function startCronJobs() {
-  // SEO Audit: Every Monday at 8 AM Pacific Time (UTC-7/8)
-  // 8 AM PT = 15:00 or 16:00 UTC depending on DST
-  cron.schedule("0 16 * * 1", async () => {
-    await runSeoAudit();
-  }, { timezone: "America/Los_Angeles" });
-
-  // GBP Post Reminder: Monday, Wednesday, Friday at 9 AM Pacific
-  cron.schedule("0 9 * * 1,3,5", async () => {
-    await scheduleGbpPost();
-  }, { timezone: "America/Los_Angeles" });
+  // Weekly SEO Audit and GBP Post Ready emails are intentionally unscheduled.
+  // Those jobs previously called notifyOwner() on a timer and produced the
+  // recurring Manus owner emails. Admin dashboard buttons can still run them.
 
   // Sitemap Ping: Every Sunday at midnight Pacific
   cron.schedule("0 0 * * 0", async () => {
@@ -301,10 +296,10 @@ export function startCronJobs() {
   }, 30000); // 30 seconds after startup
 
   console.log("[Cron] All scheduled jobs registered:");
-  console.log("  - SEO Audit: Every Monday 8 AM PT");
-  console.log("  - GBP Post Reminder: Mon/Wed/Fri 9 AM PT");
   console.log("  - Sitemap Ping: Every Sunday midnight PT");
   console.log("  - Sitemap Ping: 30s after startup");
+  console.log("  - SEO Audit reminder emails: disabled");
+  console.log("  - GBP Post reminder emails: disabled");
 }
 
 // ─── Manual trigger endpoints (for admin dashboard) ──────────────────────────
