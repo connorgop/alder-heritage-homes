@@ -116,52 +116,6 @@ async function postFormspree(lead: {
   return response.ok && result.ok !== false;
 }
 
-async function sendLeadEmail(lead: {
-  firstName: string;
-  lastName: string;
-  phone: string;
-  email: string | null;
-  address: string;
-  city: string;
-  situation: string;
-  source: string;
-}): Promise<boolean> {
-  const apiKey = process.env.RESEND_API_KEY?.trim() ?? "";
-  if (!apiKey) {
-    console.warn("[Email] RESEND_API_KEY is not set");
-    return false;
-  }
-  const name = `${lead.firstName} ${lead.lastName}`.trim();
-  const from = process.env.LEAD_FROM_EMAIL?.trim() || "Alder Heritage Homes <beth.t@example.com>";
-  const response = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      from,
-      to: [OWNER_EMAIL],
-      subject: `New lead: ${name} - ${lead.city}`,
-      text: [
-        `Name: ${name}`,
-        `Phone: ${lead.phone}`,
-        `Email: ${lead.email || "Not provided"}`,
-        `Address: ${lead.address}`,
-        `City: ${lead.city}`,
-        `Situation: ${lead.situation}`,
-        `Source: ${lead.source}`,
-      ].join("\n"),
-    }),
-  });
-  if (!response.ok) {
-    const detail = await response.text().catch(() => "");
-    console.error("[Email] Resend rejected the lead email:", response.status, detail.slice(0, 300));
-    return false;
-  }
-  return true;
-}
-
 async function postNtfy(): Promise<boolean> {
   const response = await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
     method: "POST",
@@ -208,14 +162,13 @@ async function handleLead(body: LeadBody, ip: string): Promise<Response> {
     console.error("[Leads] Failed to store lead:", error);
     return false;
   });
-  const [email, formspree, ntfy] = await Promise.allSettled([sendLeadEmail(lead), postFormspree(lead), postNtfy()]);
-  const emailOk = email.status === "fulfilled" && email.value;
+  const [formspree, ntfy] = await Promise.allSettled([postFormspree(lead), postNtfy()]);
   const formOk = formspree.status === "fulfilled" && formspree.value;
   const ntfyOk = ntfy.status === "fulfilled" && ntfy.value;
-  if (!stored && !emailOk && !formOk && !ntfyOk) {
+  if (!stored && !formOk && !ntfyOk) {
     return Response.json({ ok: false, error: "Could not deliver this lead. Please call (559) 281-8016." }, { status: 502 });
   }
-  return Response.json({ ok: true, delivery: { stored, email: emailOk, formspree: formOk, ntfy: ntfyOk } });
+  return Response.json({ ok: true, delivery: { stored, formspree: formOk, ntfy: ntfyOk } });
 }
 
 function isPlainObject(value: unknown): value is LeadBody {

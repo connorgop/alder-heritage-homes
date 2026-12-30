@@ -19,46 +19,7 @@ export type LeadDeliveryResult = {
   stored: boolean;
   formspree: boolean;
   ntfy: boolean;
-  email: boolean;
 };
-
-export async function sendLeadEmail(lead: LeadInput): Promise<boolean> {
-  const apiKey = process.env.RESEND_API_KEY?.trim() ?? "";
-  if (!apiKey) {
-    console.warn("[Email] RESEND_API_KEY is not set");
-    return false;
-  }
-  const name = `${lead.firstName} ${lead.lastName}`.trim();
-  const from = process.env.LEAD_FROM_EMAIL?.trim() || "Alder Heritage Homes <beth.t@example.com>";
-  const text = [
-    `Name: ${name}`,
-    `Phone: ${lead.phone}`,
-    `Email: ${lead.email || "Not provided"}`,
-    `Address: ${lead.address}`,
-    `City: ${lead.city}`,
-    `Situation: ${lead.situation}`,
-    `Source: ${lead.source || "lead-capture"}`,
-  ].join("\n");
-  const response = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      from,
-      to: [OWNER_EMAIL],
-      subject: `New lead: ${name} - ${lead.city}`,
-      text,
-    }),
-  });
-  if (!response.ok) {
-    const detail = await response.text().catch(() => "");
-    console.error("[Email] Resend rejected the lead email:", response.status, detail.slice(0, 300));
-    return false;
-  }
-  return true;
-}
 
 async function postFormspree(lead: LeadInput): Promise<boolean> {
   const formData = new URLSearchParams();
@@ -107,7 +68,7 @@ async function postNtfy(_lead: LeadInput): Promise<boolean> {
 }
 
 export async function deliverLead(lead: LeadInput): Promise<LeadDeliveryResult> {
-  const result: LeadDeliveryResult = { stored: false, formspree: false, ntfy: false, email: false };
+  const result: LeadDeliveryResult = { stored: false, formspree: false, ntfy: false };
 
   try {
     await insertLead({
@@ -126,15 +87,13 @@ export async function deliverLead(lead: LeadInput): Promise<LeadDeliveryResult> 
     console.error("[Leads] Failed to store lead:", error);
   }
 
-  const [email, formspree, ntfy] = await Promise.allSettled([sendLeadEmail(lead), postFormspree(lead), postNtfy(lead)]);
-  result.email = email.status === "fulfilled" && email.value;
+  const [formspree, ntfy] = await Promise.allSettled([postFormspree(lead), postNtfy(lead)]);
   result.formspree = formspree.status === "fulfilled" && formspree.value;
   result.ntfy = ntfy.status === "fulfilled" && ntfy.value;
-  if (email.status === "rejected") console.error("[Email] Failed to send lead email:", email.reason);
   if (formspree.status === "rejected") console.error("[Formspree] Failed to forward lead:", formspree.reason);
   if (ntfy.status === "rejected") console.error("[ntfy] Failed to notify owner:", ntfy.reason);
 
-  if (!result.stored && !result.email && !result.formspree && !result.ntfy) {
+  if (!result.stored && !result.formspree && !result.ntfy) {
     throw new Error("Lead delivery failed on every channel");
   }
   return result;
