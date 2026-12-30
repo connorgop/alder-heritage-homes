@@ -60,7 +60,7 @@ export default function SellMyHouseTurlock() {
       relatedLinks={[
         { label: "We Buy Houses Turlock", href: "/we-buy-houses-turlock" },
         { label: "Sell My House Modesto", href: "/sell-my-house-modesto-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />

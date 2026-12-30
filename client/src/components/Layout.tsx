@@ -17,7 +17,7 @@ import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 const topSituations = [
   { label: "Facing Foreclosure", href: "/foreclosure-help", desc: "Stop the auction — we close before your sale date" },
   { label: "Behind on Mortgage", href: "/behind-on-mortgage", desc: "Missed payments piling up? We pay off what you owe" },
-  { label: "Inherited / Probate Home", href: "/probate-inherited-homes", desc: "700+ homes purchased — we handle the paperwork" },
+  { label: "Inherited / Probate Home", href: "/probate-homes", desc: "700+ homes purchased — we handle the paperwork" },
   { label: "Squatter-Occupied House", href: "/sell-house-with-squatters-fresno", desc: "Unauthorized occupants, vandalism, or limited access" },
   { label: "Probate Sales", href: "/probate-homes", desc: "Complete guide to selling inherited properties" },
   { label: "Divorce Home Sale", href: "/sell-house-divorce", desc: "Fast, private sale so both parties can move on" },
@@ -30,7 +30,7 @@ const footerSituations = [
   { label: "Foreclosure Help", href: "/foreclosure-help" },
   { label: "Foreclosure Cash Buyer", href: "/lp/foreclosure-cash-buyer-fresno" },
   { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
-  { label: "Inherited / Probate", href: "/probate-inherited-homes" },
+  { label: "Inherited / Probate", href: "/probate-homes" },
   { label: "Probate Cash Buyer", href: "/lp/probate-home-buyer-fresno" },
   { label: "Title / Deed Issues", href: "/lp/title-deed-issues" },
   { label: "Inherited Title Problems", href: "/lp/inherited-house-title-problems" },
@@ -360,6 +360,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               </p>
               <a href={phone.href} onClick={trackPhoneClick} className="flex items-center gap-2 font-bold mb-2" style={{ fontFamily: "'DM Mono', monospace", color: "oklch(0.55 0.13 42)", fontSize: "0.95rem" }}>
                 <Phone size={15} /> {phone.label}
+              </a>
+              <a href="mailto:connor@primeinvestpartners.com" className="block text-sm mb-1 hover:text-white transition-colors" style={{ color: "oklch(0.75 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                connor@primeinvestpartners.com
+              </a>
+              <a href="mailto:connor@heritagecapcollective.com" className="block text-sm mb-2 hover:text-white transition-colors" style={{ color: "oklch(0.65 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                connor@heritagecapcollective.com
               </a>
               <p className="text-xs" style={{ color: "oklch(0.50 0.01 60)", fontFamily: "'DM Mono', monospace" }}>
                 CA DRE License #02219124

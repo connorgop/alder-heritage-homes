@@ -7,6 +7,8 @@ import { MapPin, ArrowRight, Phone, CheckCircle2, Home as HomeIcon } from "lucid
 import { useSEO, faqSchema } from "@/hooks/useSEO";
 import SchemaMarkup from "@/components/SchemaMarkup";
 import CashOfferForm from "@/components/CashOfferForm";
+import PageMeta from "@/components/PageMeta";
+import { neighborhoodHref, neighborhoodPath } from "@/lib/canonical";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
@@ -42,14 +44,13 @@ export default function NeighborhoodPage({
   faqs,
   nearbyNeighborhoods,
 }: NeighborhoodPageProps) {
+  const canonicalSlug = neighborhoodPath(slug, city);
   useSEO({
     title: `Sell My House in ${name}, ${city} CA | Cash Buyer — Alder Heritage Homes`,
     description: `We buy houses in ${name}, ${city}. Cash offer within 24 hours, close in 7–14 days. No repairs, no commissions. ${tagline}`,
-    canonical: slug.startsWith('/') ? slug : '/' + slug,
+    canonical: canonicalSlug,
     schema: faqSchema(faqs),
   });
-
-  const canonicalSlug = slug.startsWith('/') ? slug : '/' + slug;
   const nbBreadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -72,6 +73,11 @@ export default function NeighborhoodPage({
 
   return (
     <Layout>
+      <PageMeta
+        title={`Sell My House in ${name}, ${city} CA | Cash Buyer — Alder Heritage Homes`}
+        description={`We buy houses in ${name}, ${city}. Cash offer within 24 hours, close in 7–14 days. No repairs, no commissions. ${tagline}`}
+        path={canonicalSlug}
+      />
       <SchemaMarkup schema={nbBreadcrumb} id={`breadcrumb-nb-${slug.replace(/[^a-z0-9]/g, "-")}`} />
       <SchemaMarkup schema={nbLocalBusiness} id={`local-business-nb-${slug.replace(/[^a-z0-9]/g, "-")}`} />
       {/* Breadcrumb */}
@@ -211,7 +217,7 @@ export default function NeighborhoodPage({
               <ul className="space-y-2">
                 {nearbyNeighborhoods.map((n) => (
                   <li key={n.slug}>
-                    <Link href={n.slug.startsWith('/') ? n.slug : `/${city.toLowerCase()}-neighborhoods/${n.slug}`} className="flex items-center gap-2 text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                    <Link href={neighborhoodHref(n.slug, city)} className="flex items-center gap-2 text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                       <ArrowRight size={13} /> {n.name}
                     </Link>
                   </li>

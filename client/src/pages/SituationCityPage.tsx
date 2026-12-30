@@ -15,7 +15,7 @@ type SituationCityPageProps = {
 };
 
 const IMAGES: Record<Situation, string> = {
-  probate: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+  probate: "/media/probate-home.webp",
   foreclosure: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp",
   landlord: "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=1600&q=80",
 };

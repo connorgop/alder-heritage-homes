@@ -110,7 +110,7 @@ export default function SellMyHouseModesto() {
       relatedLinks={[
         { label: "We Buy Houses Modesto", href: "/we-buy-houses-modesto" },
         { label: "Sell House Fast Modesto", href: "/sell-house-fast-modesto-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />

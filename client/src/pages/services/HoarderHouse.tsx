@@ -88,6 +88,7 @@ export default function HoarderHouse() {
         title: "Selling a House As-Is in California — What You Need to Know",
         caption: "A California real estate expert explains what \"as-is\" really means, what you still have to disclose, and how to get the best outcome when selling without repairs."
       }}
+      slug="/sell-hoarder-house"
       ctaTitle="Sell Your Fresno Home As-Is — No Cleanup Required"
       ctaBody="Leave everything. We'll handle the rest. Get your free cash offer and a third-party broker opinion so you can make the right decision."
       relatedLinks={[

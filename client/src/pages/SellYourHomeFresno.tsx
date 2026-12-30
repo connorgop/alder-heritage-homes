@@ -133,7 +133,7 @@ export default function SellYourHomeFresnoPage() {
         { label: "Fresno Housing Market 2026", href: "/fresno-housing-market" },
         { label: "Fresno Neighborhoods Hub", href: "/fresno-neighborhoods" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },
-        { label: "Probate Home Sales Fresno", href: "/probate-inherited-homes" },
+        { label: "Probate Home Sales Fresno", href: "/probate-homes" },
         { label: "Fresno County Hub", href: "/fresno-county" },
       ]}
     />

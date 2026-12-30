@@ -7,7 +7,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 export default function SellHouseFastFresno() {
   return (
@@ -146,12 +146,12 @@ export default function SellHouseFastFresno() {
       relatedLinks={[
         { label: "Sell House With Mold", href: "/sell-house-mold" },
         { label: "Sell House in Foreclosure", href: "/foreclosure-help" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-house" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Sell House in Divorce", href: "/sell-house-divorce" },
         { label: "Senior Seller — Retirement Move", href: "/sell-home-retirement-fresno" },
         { label: "Sell Fire-Damaged House", href: "/sell-house-fire-damage" },
         { label: "Sell House With Foundation Problems", href: "/sell-house-foundation-problems" },
-        { label: "Sell Hoarder House", href: "/hoarder-house" },
+        { label: "Sell Hoarder House", href: "/sell-hoarder-house" },
       ]}
     />
   );

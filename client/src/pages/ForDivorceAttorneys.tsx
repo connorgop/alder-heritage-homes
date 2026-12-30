@@ -50,7 +50,7 @@ export default function ForDivorceAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> Call Connor: (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>
@@ -116,7 +116,7 @@ export default function ForDivorceAttorneys() {
           <div className="space-y-6">
             {[
               { step: "1", title: "You Identify a Case Where the Home Must Be Sold", desc: "Both parties have agreed (or the court has ordered) that the marital home must be sold. A traditional listing would take 60–90 days and involve showings, negotiations, and uncertainty." },
-              { step: "2", title: "You Make a Simple Introduction", desc: "Call or text me at (559) 281-8016, or email connor@alderheritagehomes.com. I can communicate with both parties separately or together, depending on what counsel recommends." },
+              { step: "2", title: "You Make a Simple Introduction", desc: "Call or text me at (559) 281-8016, or email connor@primeinvestpartners.com. I can communicate with both parties separately or together, depending on what counsel recommends." },
               { step: "3", title: "I Provide a Written Cash Offer Within 24 Hours", desc: "I review the property and provide a written offer within 24 hours, along with proof of funds. The offer is firm — no price reductions at closing." },
               { step: "4", title: "We Close and Distribute Proceeds", desc: "Closing can happen in 3–30 days. Proceeds are distributed according to the settlement agreement or court order. I work with the title company to ensure clean distribution." },
             ].map((item) => (
@@ -181,8 +181,8 @@ export default function ForDivorceAttorneys() {
                 <a href="tel:5592818016" className="flex items-center justify-center gap-2 text-lg font-semibold text-orange-600 hover:text-orange-700">
                   <Phone className="w-5 h-5" /> (559) 281-8016
                 </a>
-                <a href="mailto:connor@alderheritagehomes.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
-                  <Mail className="w-4 h-4" /> connor@alderheritagehomes.com
+                <a href="mailto:connor@primeinvestpartners.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
+                  <Mail className="w-4 h-4" /> connor@primeinvestpartners.com
                 </a>
               </div>
               <Link href="/contact">
@@ -240,7 +240,7 @@ export default function ForDivorceAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>

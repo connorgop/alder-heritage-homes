@@ -64,7 +64,7 @@ export default function SellMyHouseLemoore() {
       relatedLinks={[
         { label: "We Buy Houses Lemoore", href: "/we-buy-houses-lemoore" },
         { label: "Sell My House Hanford", href: "/sell-my-house-hanford-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />

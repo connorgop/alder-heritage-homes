@@ -8,7 +8,7 @@ import { Link } from "wouter";
 
 const COMPANY = "Alder Heritage Homes";
 const PHONE = "(559) 281-8016";
-const EMAIL = "connor@alderheritagehomes.com";
+const EMAIL = "connor@primeinvestpartners.com";
 const WEBSITE = "www.alderheritagehomes.com";
 const EFFECTIVE_DATE = "April 1, 2026";
 

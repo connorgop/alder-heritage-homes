@@ -7,7 +7,7 @@ import ServicePage from "@/components/ServicePage";
 
 export default function SellMyHouseReedley() {
   const problemLinks = [
-    { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+    { label: "Probate or inherited property", href: "/probate-homes" },
     { label: "Title, deed, or heir issue", href: "/sell-house-title-issues-fresno" },
     { label: "Foreclosure or missed payments", href: "/foreclosure-help" },
     { label: "Tenant-occupied rental", href: "/sell-house-with-tenants-fresno" },
@@ -113,8 +113,8 @@ export default function SellMyHouseReedley() {
         { label: "Sell My House Sanger", href: "/sell-my-house-sanger-ca" },
         { label: "Sell My House Selma", href: "/sell-my-house-selma-ca" },
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
-        { label: "Sell Inherited House", href: "/probate-inherited-homes" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Sell Inherited House", href: "/probate-homes" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
       ]}
     />
   );

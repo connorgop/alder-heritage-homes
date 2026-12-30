@@ -6,8 +6,8 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
-const VIDEO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-ad-video_ba6eba0e.mp4";
-const POSTER_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/alder-yard-sign_ffeaeadb.webp";
+const VIDEO_URL = "/media/connor-ad.mp4";
+const POSTER_URL = "/media/yard-sign.webp";
 const CANONICAL_PATH = "/watch/proof-of-funds-fresno";
 
 const videoSchema = {

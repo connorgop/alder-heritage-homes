@@ -173,7 +173,7 @@ export default function JunkRemoval() {
                 <ul className="space-y-2">
                   {[
                     { label: "Sell a Hoarder House As-Is", href: "/sell-hoarder-house" },
-                    { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+                    { label: "Probate & Inherited Homes", href: "/probate-homes" },
                     { label: "Sell Your House Fast", href: "/sell-house-fast" },
                     { label: "Why We're Different", href: "/why-choose-us" },
                   ].map((l) => (

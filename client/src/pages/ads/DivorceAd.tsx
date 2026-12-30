@@ -9,7 +9,7 @@ import SchemaMarkup, { localBusinessSchema, faqPageSchema } from "@/components/S
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 const FAQS = [
   { q: "Do both spouses have to agree to sell the house?", a: "In most cases, yes — both spouses must agree to sell if both are on the title. However, if one spouse refuses to cooperate, the other can petition the court for a partition action, which forces the sale. We work with both parties and their attorneys to make the process as smooth as possible." },
@@ -241,7 +241,7 @@ export default function DivorceAd() {
         <p className="text-xs" style={{ color: "oklch(0.55 0.01 60)", fontFamily: "'DM Mono', monospace" }}>© 2026 Alder Heritage Homes · DRE #02219124 · Fresno, CA · <a href={PHONE_HREF} className="underline hover:opacity-80" style={{ color: "oklch(0.75 0.13 42)" }}>{PHONE}</a></p>
         <p className="text-xs mt-1" style={{ color: "oklch(0.45 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
           <a href="/" className="underline hover:opacity-80" style={{ color: "oklch(0.55 0.01 60)" }}>Back to main site</a>{" · "}
-          <a href="/divorce-home-sale" className="underline hover:opacity-80" style={{ color: "oklch(0.55 0.01 60)" }}>Divorce Home Sale Guide</a>{" · "}
+          <a href="/sell-house-divorce" className="underline hover:opacity-80" style={{ color: "oklch(0.55 0.01 60)" }}>Divorce Home Sale Guide</a>{" · "}
           <a href="/lp" className="underline hover:opacity-80" style={{ color: "oklch(0.55 0.01 60)" }}>All Situations</a>
         </p>
       </footer>

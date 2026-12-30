@@ -164,7 +164,7 @@ export default function KingsCountyHub() {
               {PHONE}
             </a>
             <Link
-              href="/get-offer"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded font-semibold"
               style={{ background: "oklch(0.42 0.08 155)", color: "white" }}
             >
@@ -419,7 +419,7 @@ export default function KingsCountyHub() {
               {PHONE}
             </a>
             <Link
-              href="/get-offer"
+              href="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded font-bold text-lg"
               style={{ background: "oklch(0.22 0.04 42)", color: "white" }}
             >

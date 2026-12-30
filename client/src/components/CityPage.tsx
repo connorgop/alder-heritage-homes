@@ -8,7 +8,7 @@ import { useConversionTracking } from "@/hooks/useConversionTracking";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 interface CityPageProps {
   city: string;
@@ -133,11 +133,13 @@ export default function CityPage({ city, county, population, description, neighb
     { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
     { label: "Second Mortgage Help", href: "/second-mortgage-help" },
     { label: "Sell & Stay (Rent-Back)", href: "/sell-and-stay-rent-back" },
-    { label: "Probate / Inherited Homes", href: "/probate-inherited-homes" },
+    { label: "Probate / Inherited Homes", href: "/probate-homes" },
     { label: `Sell House Fast in ${city}`, href: fastSaleHref },
   ];
 
-  const canonicalPath = slug ? `/${slug}` : `/we-buy-houses-${city.toLowerCase().replace(/[^a-z0-9]/g, "-")}`;
+  const canonicalPath = slug
+    ? (slug.startsWith("/") ? slug : `/${slug}`)
+    : `/we-buy-houses-${city.toLowerCase().replace(/[^a-z0-9]/g, "-")}`;
 
   return (
     <Layout>

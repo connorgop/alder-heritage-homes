@@ -6,7 +6,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp";
+const HERO_IMG = "/media/probate-home.webp";
 
 export default function SellInheritedPropertyFresno() {
   return (

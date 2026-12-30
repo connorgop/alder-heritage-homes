@@ -2,6 +2,7 @@
    Sets title, description, canonical, OG tags, and JSON-LD schema per page
    ============================================================ */
 import { useEffect } from "react";
+import { absoluteCanonical, normalizePath } from "@/lib/canonical";
 
 interface SEOProps {
   title: string;
@@ -14,7 +15,7 @@ interface SEOProps {
 
 const SITE_NAME = "Alder Heritage Homes";
 const BASE_URL = "https://www.alderheritagehomes.com";
-const DEFAULT_OG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const DEFAULT_OG = "/media/hero-home.webp";
 const DEFAULT_DESCRIPTION_SUFFIX = " Get a written cash offer from a licensed Fresno direct buyer. No repairs, commissions, or wholesaling.";
 
 function setMeta(name: string, content: string, attr: "name" | "property" = "name") {
@@ -62,9 +63,22 @@ function normalizeDescription(description: string): string {
 }
 
 export function useSEO({ title, description, canonical, ogImage, schema, noIndex }: SEOProps) {
+  const fullTitle = normalizeTitle(title);
+  const metaDescription = normalizeDescription(description);
+  const canonicalPath = normalizePath(canonical || (typeof window !== "undefined" ? window.location.pathname : "/"));
+  const canonicalUrl = absoluteCanonical(canonicalPath);
+
+  if (typeof window === "undefined") {
+    (globalThis as typeof globalThis & { __SSR_SEO__?: Record<string, unknown> }).__SSR_SEO__ = {
+      title: fullTitle,
+      description: metaDescription,
+      canonical: canonicalUrl,
+      noIndex: Boolean(noIndex),
+      ogImage: ogImage || DEFAULT_OG,
+    };
+  }
+
   useEffect(() => {
-    const fullTitle = normalizeTitle(title);
-    const metaDescription = normalizeDescription(description);
     document.title = fullTitle;
 
     setMeta("description", metaDescription);
@@ -80,9 +94,6 @@ export function useSEO({ title, description, canonical, ogImage, schema, noIndex
     setMeta("og:type", "website", "property");
     setMeta("og:site_name", SITE_NAME, "property");
     setMeta("og:image", ogImage || DEFAULT_OG, "property");
-    // Always set canonical and og:url — use provided path or fall back to current pathname
-    const canonicalPath = canonical || window.location.pathname;
-    const canonicalUrl = `${BASE_URL}${canonicalPath}`;
     setMeta("og:url", canonicalUrl, "property");
     setLink("canonical", canonicalUrl);
 
@@ -108,7 +119,7 @@ export const localBusinessSchema = {
   "description": "Licensed California real estate agent (DRE #02219124) who buys homes directly for cash in Fresno and the Central Valley. Specializing in foreclosure, probate, inherited homes, and distressed properties. No wholesaling, no bait-and-switch.",
   "url": "https://www.alderheritagehomes.com",
   "telephone": "+15592818016",
-  "email": "connor@alderheritagehomes.com",
+  "email": "connor@primeinvestpartners.com",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Fresno",

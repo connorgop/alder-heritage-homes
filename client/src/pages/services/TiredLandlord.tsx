@@ -128,7 +128,7 @@ export default function TiredLandlord() {
         { label: "Sell Your House Fast in Fresno", href: "/sell-house-fast" },
         { label: "Sell a House With Squatters", href: "/sell-house-with-squatters-fresno" },
         { label: "Sell a House With Title Issues", href: "/sell-house-title-issues-fresno" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Why We're Different", href: "/why-choose-us" },
         { label: "Contact Connor Directly", href: "/contact" },
       ]}

@@ -221,7 +221,7 @@ export default function BothOptions() {
               { label: "Sell House in Foreclosure", href: "/foreclosure-help", tag: "Stop the clock" },
               { label: "Sell House in Divorce", href: "/sell-house-divorce", tag: "Clean split" },
               { label: "Sell Rental Property Fresno", href: "/sell-rental-property-fresno", tag: "Landlord exit" },
-              { label: "Sell Vacant House Fresno", href: "/sell-vacant-house", tag: "Stop the bleed" },
+              { label: "Sell Vacant House Fresno", href: "/sell-vacant-house-fresno", tag: "Stop the bleed" },
               { label: "Sell House With Mold/Damage", href: "/sell-house-mold", tag: "Any condition" },
               { label: "Sell & Stay (Rent-Back)", href: "/sell-and-stay-rent-back", tag: "Flexible move" },
             ].map(({ label, href, tag }) => (

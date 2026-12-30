@@ -10,7 +10,7 @@ import CashOfferForm from "@/components/CashOfferForm";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 const faqs = [
   {
@@ -256,7 +256,7 @@ export default function Bakersfield() {
                     { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
                     { label: "ARM / Rate Adjusting", href: "/arm-rate-change-help" },
                     { label: "Can't Afford My Home", href: "/cant-afford-my-home" },
-                    { label: "Probate / Inherited", href: "/probate-inherited-homes" },
+                    { label: "Probate / Inherited", href: "/probate-homes" },
                     { label: "Divorce Home Sale", href: "/sell-house-divorce" },
                     { label: "Sell House Fast", href: "/sell-house-fast" },
                   ].map((s) => (

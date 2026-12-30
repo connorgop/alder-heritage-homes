@@ -1,6 +1,6 @@
 import ServicePage from "@/components/ServicePage";
 
-const IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const IMG = "/media/hero-home.webp";
 
 export default function RentBack() {
   return (

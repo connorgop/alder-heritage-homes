@@ -70,7 +70,7 @@ export default function CodeViolations() {
       relatedLinks={[
         { label: "Sell My House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
         { label: "Sell As-Is", href: "/sell-as-is" },
-        { label: "Hoarder House", href: "/hoarder-house" },
+        { label: "Hoarder House", href: "/sell-hoarder-house" },
         { label: "Foundation Problems", href: "/sell-house-foundation-problems-fresno" },
       ]}
     />

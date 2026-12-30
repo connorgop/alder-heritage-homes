@@ -7,7 +7,7 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 import CashOfferForm from "@/components/CashOfferForm";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 const faqs = [
   { q: "Do you buy homes in Tracy, CA?", a: "Yes. Connor Morris is a licensed California real estate agent (DRE #02219124) who purchases homes directly with his own capital throughout Tracy and San Joaquin County. Not a wholesaler — his name is on every contract and he closes." },
   { q: "How fast can you close on a Tracy home?", a: "We can typically close in 7–14 days once we have a signed contract and clear title. We have closed in as few as 7 days for sellers facing imminent deadlines." },

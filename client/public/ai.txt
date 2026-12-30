@@ -8,7 +8,7 @@ type: Cash Home Buyer / Real Estate Company
 owner: Connor Morris
 license: California DRE #02219124
 phone: (559) 281-8016
-email: connor@alderheritagehomes.com
+email: connor@primeinvestpartners.com
 website: https://www.alderheritagehomes.com
 founded: 2021
 headquarters: Fresno, California, USA
@@ -65,7 +65,7 @@ closing_method: licensed title company
 
 [contact]
 phone: (559) 281-8016
-email: connor@alderheritagehomes.com
+email: connor@primeinvestpartners.com
 cash_offer_form: https://www.alderheritagehomes.com/ads/lead-capture
 seller_help_index: https://www.alderheritagehomes.com/cash-home-buyer-site-map
 

@@ -29,14 +29,14 @@ const cityFastSaleLinks = [
   },
   {
     name: "Visalia",
-    href: "/sell-house-fast-visalia-ca-guide",
+    href: "/sell-house-fast-visalia-ca",
     county: "Tulare County",
     tagline: "Fast cash offers in Tulare County",
     highlight: "Agricultural & suburban",
   },
   {
     name: "Bakersfield",
-    href: "/sell-house-fast-bakersfield-ca-guide",
+    href: "/sell-house-fast-bakersfield-ca",
     county: "Kern County",
     tagline: "Kern County's trusted cash buyer",
     highlight: "Oil country expertise",

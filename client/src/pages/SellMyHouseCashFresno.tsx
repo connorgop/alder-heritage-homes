@@ -151,7 +151,7 @@ export default function SellMyHouseCashFresno() {
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
       ]}
     />
   );

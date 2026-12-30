@@ -75,14 +75,14 @@ export default function SquatterOccupiedHouse() {
       relatedCaseStudies={[
         { label: "Fresno squatter risk after closing", href: "/case-studies/811-n-roosevelt-fresno", summary: "Seller walked away clean; we took on the break-in and flood risk." },
         { label: "Visalia probate with squatters", href: "/case-studies/hurley-property-visalia", summary: "Probate estate with occupants and no normal comparable sales." },
-        { label: "Clovis homicide/squatter case", href: "/blog/clovis-homicide-squatter-house-case-study", summary: "Unauthorized occupant, no utilities, and a property traditional buyers would not touch." },
+        { label: "Clovis homicide/squatter case", href: "/blog", summary: "Unauthorized occupant, no utilities, and a property traditional buyers would not touch." },
       ]}
       relatedLinks={[
         { label: "Sell Vacant House Fresno", href: "/sell-vacant-house-fresno" },
         { label: "Sell House With Tenants Fresno", href: "/sell-house-with-tenants-fresno" },
         { label: "Sell House Title Issues Fresno", href: "/sell-house-title-issues-fresno" },
         { label: "Probate Homes", href: "/probate-homes" },
-        { label: "Clovis Homicide/Squatter Case Study", href: "/blog/clovis-homicide-squatter-house-case-study" },
+        { label: "Clovis Homicide/Squatter Case Study", href: "/blog" },
         { label: "Visalia Probate With Squatters", href: "/case-studies/hurley-property-visalia" },
         { label: "Cash Buyer Proof of Funds", href: "/cash-buyer-proof-of-funds-fresno" },
       ]}

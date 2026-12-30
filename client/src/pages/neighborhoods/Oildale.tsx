@@ -99,7 +99,7 @@ export default function OildalePage() {
           <div className="flex flex-wrap gap-3 justify-center">
             <Link href="/we-buy-houses-bakersfield" className="bg-white/10 text-white text-sm px-4 py-2 rounded hover:bg-[#c8a96e] hover:text-[#1a1a1a] transition-colors">We Buy Houses Bakersfield</Link>
             <Link href="/bakersfield-neighborhoods" className="bg-white/10 text-white text-sm px-4 py-2 rounded hover:bg-[#c8a96e] hover:text-[#1a1a1a] transition-colors">All Bakersfield Neighborhoods</Link>
-            <Link href="/blog/sell-house-fast-bakersfield-ca-guide" className="bg-white/10 text-white text-sm px-4 py-2 rounded hover:bg-[#c8a96e] hover:text-[#1a1a1a] transition-colors">Sell House Fast Bakersfield</Link>
+            <Link href="/sell-house-fast-bakersfield-ca" className="bg-white/10 text-white text-sm px-4 py-2 rounded hover:bg-[#c8a96e] hover:text-[#1a1a1a] transition-colors">Sell House Fast Bakersfield</Link>
           </div>
         </div>
       </section>

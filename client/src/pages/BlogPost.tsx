@@ -139,7 +139,7 @@ export default function BlogPost() {
     "Foreclosure & Financial": [
       { label: "Foreclosure Help", href: "/foreclosure-help" },
       { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
-      { label: "Can't Afford Home", href: "/cant-afford-home" },
+      { label: "Can't Afford Home", href: "/cant-afford-my-home" },
     ],
     "Probate & Inherited": [
       { label: "Probate Real Estate Fresno", href: "/probate-real-estate-fresno" },
@@ -152,7 +152,7 @@ export default function BlogPost() {
     ],
     "Landlord & Rental": [
       { label: "Tired Landlord", href: "/sell-house-with-tenants-fresno" },
-      { label: "Tenant Issues", href: "/lp/sell-house-with-tenants-fresno" },
+      { label: "Tenant Issues", href: "/sell-house-with-tenants-fresno" },
       { label: "Eviction Help", href: "/sell-house-with-tenants-fresno" },
     ],
     "Property Condition": [
@@ -195,7 +195,7 @@ export default function BlogPost() {
     "Landlord": [
       { label: "Tired Landlord", href: "/sell-house-with-tenants-fresno" },
       { label: "Sell Rental Portfolio", href: "/sell-rental-portfolio" },
-      { label: "Tenant Issues", href: "/lp/sell-house-with-tenants-fresno" },
+      { label: "Tenant Issues", href: "/sell-house-with-tenants-fresno" },
     ],
     "Bakersfield": [
       { label: "Sell My House Bakersfield", href: "/sell-my-house-bakersfield-ca" },
@@ -225,7 +225,7 @@ export default function BlogPost() {
     "Mortgage Help": [
       { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
       { label: "Foreclosure Help", href: "/foreclosure-help" },
-      { label: "Can't Afford Home", href: "/cant-afford-home" },
+      { label: "Can't Afford Home", href: "/cant-afford-my-home" },
     ],
     "Competitor Comparison": [
       { label: "Compare Cash Buyers", href: "/compare-cash-buyers-fresno" },
@@ -234,7 +234,7 @@ export default function BlogPost() {
     ],
     "Probate": [
       { label: "Probate Real Estate Fresno", href: "/probate-real-estate-fresno" },
-      { label: "Sell Inherited House", href: "/probate-inherited-homes" },
+      { label: "Sell Inherited House", href: "/probate-homes" },
       { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
     ],
     "Merced": [

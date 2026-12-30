@@ -93,9 +93,9 @@ export default function SellHouseFastLindsay() {
         { label: "Sell My House Fast Porterville", href: "/sell-house-fast-porterville-ca" },
         { label: "Sell My House Fast Visalia", href: "/sell-house-fast-visalia-ca" },
         { label: "Sell My House Fast Tulare", href: "/sell-my-house-tulare-ca" },
-        { label: "Sell My House Fast Exeter", href: "/sell-my-house-exeter-ca" },
+        { label: "Sell My House Fast Exeter", href: "/we-buy-houses-exeter" },
         { label: "We Buy Houses Lindsay", href: "/we-buy-houses-lindsay" },
-        { label: "Tulare County Cash Buyers", href: "/sell-my-house-fast-tulare-county" }
+        { label: "Tulare County Cash Buyers", href: "/tulare-county" }
       ]}
     />
   );

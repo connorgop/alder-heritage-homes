@@ -13,7 +13,7 @@
 import ServicePage from "@/components/ServicePage";
 import { useEffect } from "react";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 const LOCAL_BUSINESS_SCHEMA = {
   "@context": "https://schema.org",
@@ -361,12 +361,12 @@ export default function SellMyHouseFresno() {
               {[
                 { label: "Foreclosure or pre-foreclosure", href: "/foreclosure-help" },
                 { label: "Behind on mortgage payments", href: "/behind-on-mortgage" },
-                { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+                { label: "Probate or inherited property", href: "/probate-homes" },
                 { label: "Divorce — sell and split proceeds", href: "/sell-house-divorce" },
                 { label: "Hoarder house or extreme cleanup", href: "/sell-hoarder-house" },
                 { label: "Fire damage or mold", href: "/sell-house-mold" },
                 { label: "Roof damage or foundation issues", href: "/sell-house-roof-damage" },
-                { label: "Vacant or abandoned property", href: "/sell-vacant-house" },
+                { label: "Vacant or abandoned property", href: "/sell-vacant-house-fresno" },
                 { label: "Military PCS relocation", href: "/military-pcs-sell-house" },
                 { label: "Job relocation — sell fast", href: "/sell-house-fast" },
                 { label: "Downsizing or retirement", href: "/sell-home-retirement-fresno" },
@@ -474,7 +474,7 @@ export default function SellMyHouseFresno() {
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },
         { label: "Sell Hoarder House Fresno", href: "/sell-hoarder-house" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },

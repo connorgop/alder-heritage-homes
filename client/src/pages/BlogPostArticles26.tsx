@@ -36,7 +36,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
 
       <h3>A Real Visalia Story</h3>
       <p>We purchased a property on Hurley Avenue in Visalia from a seller who had been approached by multiple wholesalers. Each one made a verbal promise and then tried to assign the contract to a third-party investor at a lower price. When the seller called us, we made a direct cash offer, explained exactly how the transaction would work, and closed in 12 days. No surprises, no assignment, no games.</p>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Visalia property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Visalia property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>How fast can you close on a Visalia home?</strong> Typically 14–21 days. For straightforward transactions with clear title, sometimes faster.</p>
@@ -69,7 +69,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
       <h3>Why We're Different</h3>
       <p>Connor Morris (DRE #02219124) is a licensed California real estate agent and direct buyer. When you sell to Alder Heritage Homes, we are the buyer — we purchase your home with our own funds and never assign your contract to a third party. We've closed deals throughout Tulare County and can show you our track record.</p>
       <p>We also provide a Broker Opinion of Value with every offer — a professional assessment of what your home is worth on the open market, so you can make an informed decision about whether a cash sale or a traditional listing is the better choice for your situation.</p>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>How much below market value do cash buyers pay?</strong> It depends on the property's condition and the local market. For a Visalia home in good condition, a cash offer might be 85–92% of market value. For a home needing significant repairs, the gap is larger — but so is the value of avoiding repair costs and carrying costs during a long listing period.</p>
@@ -94,7 +94,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
       <p><strong>Foreclosure situations.</strong> If you've received a Notice of Default, a cash sale can stop the foreclosure clock before it affects your credit and your ability to buy again.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Clovis property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Clovis agent.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Clovis property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Clovis agent.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes in Clovis North?</strong> Yes. We buy throughout Clovis, including Clovis North, Old Town Clovis, and all surrounding neighborhoods.</p>
@@ -122,7 +122,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
       <p><strong>Sellers burned by wholesalers.</strong> If you've already signed with a wholesaler and want to understand your options, call us. In some cases, you may be able to cancel the contract and sell directly to a legitimate buyer.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Tulare property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Tulare property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout Tulare County?</strong> Yes. We buy in Tulare, Visalia, Porterville, Dinuba, Lindsay, Exeter, and all surrounding communities.</p>
@@ -150,7 +150,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
       <p><strong>Homes needing major repairs.</strong> We buy as-is and handle repairs after purchase.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Hanford property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Hanford property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout Kings County?</strong> Yes. We buy in Hanford, Lemoore, Armona, Corcoran, Avenal, and all surrounding communities.</p>
@@ -177,7 +177,7 @@ const BlogPostArticles26: Record<string, React.ReactNode> = {
       <p><strong>IRS tax liens.</strong> We've helped sellers navigate IRS tax lien situations. A lien doesn't prevent a sale — it gets paid off at closing from the proceeds. We can work with your tax professional to structure the transaction properly.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Bakersfield property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Kern County agent.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Bakersfield property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Kern County agent.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout Kern County?</strong> Yes. We buy in all Bakersfield neighborhoods — East Bakersfield, Oildale, Rosedale, Stockdale, Southwest Bakersfield, and all surrounding communities.</p>

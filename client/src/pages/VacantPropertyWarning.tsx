@@ -193,7 +193,7 @@ export default function VacantPropertyWarning() {
             </p>
             <div className="grid sm:grid-cols-3 gap-4 mb-8">
               {[
-                { label: "Probate / Inherited", href: "/probate-inherited-homes" },
+                { label: "Probate / Inherited", href: "/probate-homes" },
                 { label: "Foreclosure Help", href: "/foreclosure-help" },
                 { label: "Sell House Fast", href: "/sell-house-fast" },
               ].map((s) => (

@@ -19,9 +19,9 @@ function connorDetailedSchema() {
     description:
       "Connor Morris is a licensed California real estate agent (DRE #02219124) and the founder of Alder Heritage Homes. He has personally purchased 700+ homes throughout the Central Valley, specializing in probate sales, inherited properties, divorce home sales, and distressed properties in Fresno, Clovis, Visalia, Bakersfield, and surrounding areas.",
     url: "https://www.alderheritagehomes.com/about-connor",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
     telephone: "+15592818016",
-    email: "connor@alderheritagehomes.com",
+    email: "connor@primeinvestpartners.com",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Fresno",
@@ -95,7 +95,7 @@ const faqs = [
   },
   {
     q: "How can I contact Connor Morris directly?",
-    a: "Call or text Connor at (559) 281-8016, or email connor@alderheritagehomes.com. He personally answers every inquiry and provides a written cash offer within 24 hours.",
+    a: "Call or text Connor at (559) 281-8016, or email connor@primeinvestpartners.com. He personally answers every inquiry and provides a written cash offer within 24 hours.",
   },
   {
     q: "Does Connor Morris offer a price match guarantee?",
@@ -246,11 +246,11 @@ export default function AboutConnor() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {[
               { title: "Probate Home Sales", desc: "Works directly with probate attorneys and executors. Understands court confirmation timelines and IAEA independent administration.", href: "/probate-real-estate-fresno" },
-              { title: "Inherited Properties", desc: "Helps heirs navigate stepped-up basis, partition actions, and multi-heir disagreements to reach a fair, fast resolution.", href: "/inherited-property" },
-              { title: "Divorce Home Sales", desc: "Neutral third-party buyer. No favoritism. Provides equal documentation to both attorneys. Closes on court timelines.", href: "/divorce-home" },
+              { title: "Inherited Properties", desc: "Helps heirs navigate stepped-up basis, partition actions, and multi-heir disagreements to reach a fair, fast resolution.", href: "/probate-homes" },
+              { title: "Divorce Home Sales", desc: "Neutral third-party buyer. No favoritism. Provides equal documentation to both attorneys. Closes on court timelines.", href: "/sell-house-divorce" },
               { title: "Foreclosure Prevention", desc: "Can close in 7 days — often fast enough to stop a trustee's sale. Has helped dozens of Fresno homeowners avoid foreclosure.", href: "/foreclosure-help" },
-              { title: "Distressed Properties", desc: "Buys homes as-is regardless of condition: fire damage, mold, foundation issues, deferred maintenance, hoarder situations.", href: "/sell-house-as-is" },
-              { title: "Landlord Exit Sales", desc: "Helps landlords exit problem rental situations quickly, including tenant-occupied properties and Section 8 rentals.", href: "/sell-rental-property" },
+              { title: "Distressed Properties", desc: "Buys homes as-is regardless of condition: fire damage, mold, foundation issues, deferred maintenance, hoarder situations.", href: "/sell-house-as-is-fresno" },
+              { title: "Landlord Exit Sales", desc: "Helps landlords exit problem rental situations quickly, including tenant-occupied properties and Section 8 rentals.", href: "/sell-house-with-tenants-fresno" },
             ].map((item) => (
               <Link key={item.title} href={item.href}>
                 <div className="bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:border-orange-200 transition-colors cursor-pointer h-full">
@@ -314,9 +314,9 @@ export default function AboutConnor() {
                 <Phone size={16} className="mr-2" /> Call {PHONE}
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="font-bold w-full sm:w-auto" style={{ borderColor: "oklch(0.55 0.01 60)", color: "oklch(0.75 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
-                <Mail size={16} className="mr-2" /> connor@alderheritagehomes.com
+                <Mail size={16} className="mr-2" /> connor@primeinvestpartners.com
               </Button>
             </a>
           </div>

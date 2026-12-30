@@ -533,7 +533,7 @@ export default function ClovisDivorceSettlement() {
                   <Phone size={16} /> {PHONE}
                 </a>
                 <Link
-                  href="/get-offer"
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold transition-colors"
                   style={{
                     background: "oklch(0.22 0.01 60)",

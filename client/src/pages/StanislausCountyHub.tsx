@@ -294,7 +294,7 @@ export default function StanislausCountyHub() {
             {[
               { name: "Fresno County Hub", href: "/fresno-county" },
               { name: "San Joaquin County Hub", href: "/san-joaquin-county" },
-              { name: "Central Valley Hub", href: "/central-valley" },
+              { name: "Central Valley Hub", href: "/we-buy-houses-central-valley" },
               { name: "Sell House Fast Modesto", href: "/sell-house-fast-modesto-ca" },
               { name: "Sell House Fast Turlock", href: "/sell-house-fast-turlock-ca" },
               { name: "Modesto Housing Market", href: "/modesto-housing-market" },

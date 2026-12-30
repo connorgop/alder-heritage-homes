@@ -7,7 +7,7 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 import CashOfferForm from "@/components/CashOfferForm";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 const faqs = [
   { q: "Do you buy homes in Lodi, CA?", a: "Yes. Connor Morris is a licensed California real estate agent (DRE #02219124) who purchases homes directly with his own capital throughout Lodi and San Joaquin County. Not a wholesaler." },
   { q: "Do you buy older historic homes in downtown Lodi?", a: "Yes. We specialize in older homes with deferred maintenance, unpermitted additions, and title complications — all common in Lodi's historic core. We buy as-is and handle all cleanup." },

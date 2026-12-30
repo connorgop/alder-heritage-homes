@@ -13,7 +13,7 @@ const ESTATE_SALE_FAQS = [
   { q: "What condition does the house need to be in?", a: "I buy homes as-is, in any condition. After the estate sale, the family does not need to clean out the house or make any repairs. I handle everything." },
   { q: "What is your service area?", a: "I serve Fresno, Clovis, Visalia, Bakersfield, Tulare, Hanford, Madera, and surrounding Central Valley areas." },
   { q: "Can you work with a property that has liens or back taxes?", a: "Yes. I purchase properties with liens, back taxes, or other encumbrances. I handle these issues as part of the purchase process." },
-  { q: "How do I refer a client to you?", a: "Simply call or text (559) 281-8016, or email connor@alderheritagehomes.com. A brief introduction with the property address is all I need to get started." },
+  { q: "How do I refer a client to you?", a: "Simply call or text (559) 281-8016, or email connor@primeinvestpartners.com. A brief introduction with the property address is all I need to get started." },
 ];
 
 export default function EstateSalePartnership() {
@@ -50,7 +50,7 @@ export default function EstateSalePartnership() {
                 <Phone className="w-4 h-4 mr-2" /> Call Connor: (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>
@@ -201,8 +201,8 @@ export default function EstateSalePartnership() {
                 <a href="tel:5592818016" className="flex items-center justify-center gap-2 text-lg font-semibold text-orange-600 hover:text-orange-700">
                   <Phone className="w-5 h-5" /> (559) 281-8016
                 </a>
-                <a href="mailto:connor@alderheritagehomes.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
-                  <Mail className="w-4 h-4" /> connor@alderheritagehomes.com
+                <a href="mailto:connor@primeinvestpartners.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
+                  <Mail className="w-4 h-4" /> connor@primeinvestpartners.com
                 </a>
               </div>
               <Link href="/contact">
@@ -228,7 +228,7 @@ export default function EstateSalePartnership() {
                 <Phone className="w-4 h-4 mr-2" /> (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>

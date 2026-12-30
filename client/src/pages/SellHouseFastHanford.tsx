@@ -7,7 +7,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 export default function SellHouseFastHanford() {
   return (
@@ -170,7 +170,7 @@ export default function SellHouseFastHanford() {
         { label: "Kings County Hub", href: "/kings-county" },
         { label: "We Buy Houses Lemoore CA", href: "/we-buy-houses-lemoore" },
         { label: "Sell House in Foreclosure", href: "/foreclosure-help" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-house" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Sell House in Divorce", href: "/sell-house-divorce" },
         { label: "Sell House Fast Kings County", href: "/we-buy-houses-kings-county" },
         { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },

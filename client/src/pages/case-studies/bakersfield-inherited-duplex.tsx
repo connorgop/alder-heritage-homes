@@ -200,7 +200,7 @@ export default function BakersfieldInheritedDuplex() {
                 <a href={PHONE_HREF} className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white transition-colors" style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   <Phone size={16} /> {PHONE}
                 </a>
-                <Link href="/get-offer" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold transition-colors" style={{ background: "oklch(0.22 0.01 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
+                <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold transition-colors" style={{ background: "oklch(0.22 0.01 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
                   Get My Cash Offer <ArrowRight size={16} />
                 </Link>
               </div>

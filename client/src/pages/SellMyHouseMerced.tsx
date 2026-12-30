@@ -67,7 +67,7 @@ export default function SellMyHouseMerced() {
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
         { label: "We Buy Houses Merced", href: "/we-buy-houses-merced" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />

@@ -158,6 +158,7 @@ export default function SEORoadmap() {
         title="90-Day SEO Roadmap — Alder Heritage Homes Fresno"
         description="Week-by-week SEO execution plan for Alder Heritage Homes to reach page 1 in Fresno. Tasks for VA or Manus: citations, content, backlinks, GBP, reviews."
         path="/seo-roadmap"
+        noIndex
       />
 
       {/* Hero */}

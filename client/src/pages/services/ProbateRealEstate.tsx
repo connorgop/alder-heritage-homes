@@ -70,7 +70,7 @@ export default function ProbateRealEstate() {
                   {" "}— Pros, cons, and costs of each approach for handling the estate.
                 </li>
                 <li>
-                  <a href="/blog/sibling-wants-to-keep-inherited-house-california" className="text-[oklch(0.55_0.13_42)] underline hover:text-[oklch(0.45_0.13_42)] font-medium">
+                  <a href="/blog" className="text-[oklch(0.55_0.13_42)] underline hover:text-[oklch(0.45_0.13_42)] font-medium">
                     What to Do When a Sibling Wants to Keep the Inherited House
                   </a>
                   {" "}— Buyouts, partition actions, and how to resolve heir disagreements.
@@ -149,7 +149,7 @@ export default function ProbateRealEstate() {
         { label: "CA Probate Process Guide", href: "/blog/california-probate-process-complete-guide-2026" },
         { label: "CA Probate Fees Breakdown", href: "/blog/california-probate-fees-costs-breakdown-2026" },
         { label: "Paralegal vs. Attorney vs. Pro Per", href: "/blog/paralegal-attorney-pro-per-probate-california" },
-        { label: "Sibling Wants to Keep the House?", href: "/blog/sibling-wants-to-keep-inherited-house-california" },
+        { label: "Sibling Wants to Keep the House?", href: "/blog" },
         { label: "What Is a Probate Home Sale?", href: "/blog/what-is-a-probate-home-sale-california" },
         { label: "Sell My House Hub", href: "/sell-my-house" },
       ]}
