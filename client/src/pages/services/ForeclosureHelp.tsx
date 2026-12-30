@@ -1,7 +1,7 @@
 import ServicePage from "@/components/ServicePage";
 import { useSEO, faqSchema } from "@/hooks/useSEO";
 
-const IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
+const IMG = "/media/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
 
 export default function ForeclosureHelp() {
   useSEO({

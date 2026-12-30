@@ -10,7 +10,7 @@ import PageMeta from "@/components/PageMeta";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const CONNOR_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-alder-photo-gkHJ3VFbEfxdRQWCxLPVkr.webp";
+const CONNOR_PHOTO = "/media/connor-hug-seller_2e91e0b5.webp";
 
 export default function FreeOffer() {
   const [step, setStep] = useState<1 | 2 | 3>(1);

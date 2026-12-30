@@ -100,7 +100,7 @@ const _blogPostsRaw = [
     category: "Foreclosure",
     date: "March 28, 2025",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp",
+    image: "/media/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp",
   },
   {
     slug: "sell-house-stay-rent-back-california",
@@ -127,7 +127,7 @@ const _blogPostsRaw = [
     category: "Mortgage Help",
     date: "February 20, 2025",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "second-mortgage-heloc-cant-pay",
@@ -136,7 +136,7 @@ const _blogPostsRaw = [
     category: "Mortgage Help",
     date: "February 10, 2025",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "how-fast-can-i-sell-my-house-fresno",
@@ -190,7 +190,7 @@ const _blogPostsRaw = [
     category: "Selling Tips",
     date: "April 2, 2026",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "1031-exchange-sell-rental-portfolio-fresno",
@@ -199,7 +199,7 @@ const _blogPostsRaw = [
     category: "Landlord",
     date: "April 2, 2026",
     readTime: "10 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "vacant-home-security-fresno-central-valley",
@@ -226,7 +226,7 @@ const _blogPostsRaw = [
     category: "Mortgage Help",
     date: "April 2, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-merced-modesto-stockton-cash",
@@ -289,7 +289,7 @@ const _blogPostsRaw = [
     category: "Landlord",
     date: "April 3, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-foundation-problems-fresno",
@@ -407,7 +407,7 @@ const _blogPostsRaw = [
     category: "Selling Tips",
     date: "January 5, 2025",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-divorce-california-fresno",
@@ -1103,7 +1103,7 @@ const _blogPostsRaw = [
     category: "Foreclosure & Financial",
     date: "April 4, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp",
+    image: "/media/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp",
   },
   {
     slug: "selling-hoarder-house-california",
@@ -1202,7 +1202,7 @@ const _blogPostsRaw = [
     category: "Divorce & Life Changes",
     date: "April 4, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-probate-without-attorney-california",
@@ -1427,7 +1427,7 @@ const _blogPostsRaw = [
     category: "Case Study",
     date: "April 5, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-seller-clovis-hug_80f9b3b4.webp",
+    image: "/media/connor-seller-clovis-hug_80f9b3b4.webp",
   },
   {
     slug: "sell-my-house-fig-garden-fresno",
@@ -1717,7 +1717,7 @@ const _blogPostsRaw = [
     category: "Seller Guides",
     date: "2026-04-05",
     readTime: "10 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-fast-oildale-ca",
@@ -2222,7 +2222,7 @@ const _blogPostsRaw = [
     category: "About Us",
     date: "April 11, 2026",
     readTime: "6 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
+    image: "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp",
   },
   {
     slug: "sell-house-divorce-fresno-california",

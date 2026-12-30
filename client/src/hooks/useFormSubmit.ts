@@ -41,21 +41,39 @@ export function useFormSubmit() {
     const conversionId = createLeadConversionId();
     const notifBody = `📍 ${address}\n📞 ${phone}${situation}${timeline}\n📌 Source: ${source}\n🎯 ${attributionSummary}`;
 
-    // Fire Formspree (email) and ntfy.sh (push) in parallel
+    const payload = {
+      ...data,
+      ...attribution,
+      attribution: attributionSummary,
+      conversionId,
+      address,
+      phone: data.phone || phone,
+      city: data.city || "Fresno area",
+      situation: data.situation || situation || "Website inquiry",
+      source: source,
+      _subject: `🏠 New Lead — ${name} | ${address}`,
+      _replyto: data.email || "",
+    };
+
+    const serverResult = await fetch("/api/leads", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+    }).catch(() => null);
+
+    if (serverResult?.ok) {
+      setState("success");
+      window.location.href = "/thank-you";
+      return;
+    }
+
+    // Fallback: keep the original browser Formspree + ntfy path if the server is unreachable.
     const [formResult] = await Promise.allSettled([
       fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          ...data,
-          ...attribution,
-          attribution: attributionSummary,
-          conversionId,
-          _subject: `🏠 New Lead — ${name} | ${address}`,
-          _replyto: data.email || "",
-        }),
+        body: JSON.stringify(payload),
       }),
-      // Push notification to Connor's phone via ntfy app
       fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
         method: "POST",
         headers: {
@@ -71,8 +89,6 @@ export function useFormSubmit() {
     try {
       if (formResult.status === "fulfilled" && formResult.value.ok) {
         setState("success");
-        // Redirect to /thank-you for Google Ads conversion tracking
-        // Google Ads fires its conversion tag when this page loads
         window.location.href = "/thank-you";
       } else if (formResult.status === "fulfilled") {
         const json = await formResult.value.json().catch(() => ({}));

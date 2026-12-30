@@ -17,8 +17,8 @@ import {
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 const HERO_IMG = "/media/hero-home.webp";
-const VIDEO_FULL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-ad_9ad5ae32.mp4";
-const VIDEO_THUMB = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-thumbnail_9ed7fde4.jpg";
+const VIDEO_FULL = "/__cursor/assets/media/connor-video-ad_9ad5ae32.mp4";
+const VIDEO_THUMB = "/media/connor-video-thumbnail_9ed7fde4.jpg";
 
 /* ── Spanish captions for the English video ── */
 const CAPTIONS: { start: number; end: number; text: string }[] = [

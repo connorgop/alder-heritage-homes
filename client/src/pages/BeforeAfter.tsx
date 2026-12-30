@@ -14,12 +14,12 @@ const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 
 // Real photos — Clovis case
-const HAZMAT_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-hazmat-team-clovis_6f37d7da.webp";
-const SELLER_HUG_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-seller-clovis-hug_80f9b3b4.webp";
-const SELLER_SIDE_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-seller-clovis-side_d912ee39.webp";
+const HAZMAT_PHOTO = "/media/connor-hazmat-team-clovis_6f37d7da.webp";
+const SELLER_HUG_PHOTO = "/media/connor-seller-clovis-hug_80f9b3b4.webp";
+const SELLER_SIDE_PHOTO = "/media/connor-seller-clovis-side_d912ee39.webp";
 
 // Illinois Ave flip video
-const ILLINOIS_FLIP_VIDEO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/illinois-ave-flip-fresno_924b59f9.mov";
+const ILLINOIS_FLIP_VIDEO = "/__cursor/assets/media/illinois-ave-flip-fresno_924b59f9.mov";
 
 const schema = {
   "@context": "https://schema.org",

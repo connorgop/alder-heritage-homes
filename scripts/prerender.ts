@@ -182,6 +182,10 @@ async function main() {
 
   writeFileSync(join(DIST, "valid-paths.json"), JSON.stringify({ pages, redirects }, null, 2));
   writeFileSync(join(ROOT, "dist", "redirects.json"), JSON.stringify(redirects, null, 2));
+  const notFoundHtml = join(DIST, "404", "index.html");
+  if (existsSync(notFoundHtml)) {
+    writeFileSync(join(DIST, "404.html"), readFileSync(notFoundHtml, "utf-8"));
+  }
 
   console.log(`[prerender] done in ${((Date.now() - start) / 1000).toFixed(1)}s — ${ok} ok, ${failures.length} fail`);
   if (failures.length) {

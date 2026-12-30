@@ -10,8 +10,8 @@ import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
 const CONTACT_HREF = "/contact";
-const VIDEO_15S = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-15s_eeb37000.mp4";
-const VIDEO_15S_THUMB = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-15s-thumb_42de7c44.jpg";
+const VIDEO_15S = "/__cursor/assets/media/connor-video-15s_eeb37000.mp4";
+const VIDEO_15S_THUMB = "/media/connor-video-15s-thumb_42de7c44.jpg";
 
 interface AdsLandingPageProps {
   /** Keyword-matched headline — mirrors the ad copy */

@@ -6,7 +6,7 @@
    Only shows once per session.
    ============================================================ */
 import { useState, useEffect, useCallback } from "react";
-import { trpc } from "@/lib/trpc";
+import { submitLeadDurable } from "@/lib/submitLead";
 import { X, Phone, AlertTriangle, ShieldCheck, ArrowRight, Loader2 } from "lucide-react";
 import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
@@ -22,11 +22,7 @@ export default function ExitIntentPopup() {
   const [firstName, setFirstName] = useState("");
   const [phone, setPhone] = useState("");
 
-  const submitLead = trpc.leads.submit.useMutation({
-    onSuccess: () => {
-      setStep("success");
-    },
-  });
+  const [submitting, setSubmitting] = useState(false);
 
   const show = useCallback(() => {
     if (dismissed) return;
@@ -66,19 +62,27 @@ export default function ExitIntentPopup() {
     setDismissed(true);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!firstName.trim() || !phone.trim()) return;
-    submitLead.mutate({
-      firstName: firstName.trim(),
-      lastName: "(popup)",
-      phone: phone.trim(),
-      email: "",
-      address: "Not provided",
-      city: "Fresno area",
-      situation: "Exit intent popup — wants cash offer",
-      source: "exit-intent-popup",
-    });
+    setSubmitting(true);
+    try {
+      await submitLeadDurable({
+        firstName: firstName.trim(),
+        lastName: "(popup)",
+        phone: phone.trim(),
+        email: "",
+        address: "Not provided",
+        city: "Fresno area",
+        situation: "Exit intent popup — wants cash offer",
+        source: "exit-intent-popup",
+      });
+      setStep("success");
+    } catch (err) {
+      console.error("Exit intent lead submission error:", err);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   if (!visible) return null;
@@ -213,11 +217,11 @@ export default function ExitIntentPopup() {
               </div>
               <button
                 type="submit"
-                disabled={submitLead.isPending}
+                disabled={submitting}
                 className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-bold text-white transition-all hover:opacity-90 disabled:opacity-60"
                 style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}
               >
-                {submitLead.isPending ? (
+                {submitting ? (
                   <><Loader2 size={16} className="animate-spin" /> Sending...</>
                 ) : (
                   <>Get My Cash Offer <ArrowRight size={16} /></>

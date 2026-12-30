@@ -81,7 +81,8 @@ async function getSetting(key: string): Promise<string | null> {
 async function setSetting(key: string, value: string): Promise<void> {
   const db = await getDb();
   if (!db) return;
-  await db.insert(settings).values({ key, value }).onDuplicateKeyUpdate({
+  await db.insert(settings).values({ key, value }).onConflictDoUpdate({
+    target: settings.key,
     set: { value, updatedAt: new Date() },
   });
 }

@@ -6,7 +6,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
+const HERO_IMG = "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
 
 export default function HoarderHomeBuyerFresno() {
   return (

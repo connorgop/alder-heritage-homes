@@ -1,0 +1,1086 @@
+{
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist/public",
+  "redirects": [
+    {
+      "source": "/fresno-county-cash-home-buyer",
+      "destination": "/fresno-county",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-county-cash-home-buyer",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/kings-county-cash-home-buyer",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/stanislaus-county-cash-home-buyer",
+      "destination": "/stanislaus-county",
+      "permanent": true
+    },
+    {
+      "source": "/san-joaquin-county-cash-home-buyer",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman",
+      "destination": "/sell-my-house-kerman-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-delano",
+      "destination": "/sell-house-fast-delano-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-shafter",
+      "destination": "/sell-house-fast-shafter-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-wasco",
+      "destination": "/sell-house-fast-wasco-ca",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden",
+      "destination": "/fresno-neighborhoods/fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/tower-district",
+      "destination": "/fresno-neighborhoods/tower-district",
+      "permanent": true
+    },
+    {
+      "source": "/woodward-park",
+      "destination": "/fresno-neighborhoods/woodward-park",
+      "permanent": true
+    },
+    {
+      "source": "/bullard",
+      "destination": "/fresno-neighborhoods/bullard",
+      "permanent": true
+    },
+    {
+      "source": "/sunnyside",
+      "destination": "/fresno-neighborhoods/sunnyside",
+      "permanent": true
+    },
+    {
+      "source": "/mclane",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/old-fig-garden",
+      "destination": "/fresno-neighborhoods/old-fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/cloverleaf-village",
+      "destination": "/fresno-neighborhoods/cloverleaf-village",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden-village",
+      "destination": "/fresno-neighborhoods/fig-garden-village",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-state",
+      "destination": "/fresno-neighborhoods/fresno-state",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-hanford",
+      "destination": "/hanford-neighborhoods/downtown-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/north-hanford",
+      "destination": "/hanford-neighborhoods/north-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/south-hanford",
+      "destination": "/hanford-neighborhoods/south-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/east-hanford",
+      "destination": "/hanford-neighborhoods/east-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-tulare",
+      "destination": "/tulare-neighborhoods/downtown-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/north-tulare",
+      "destination": "/tulare-neighborhoods/north-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/south-tulare",
+      "destination": "/tulare-neighborhoods/south-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/east-tulare",
+      "destination": "/tulare-neighborhoods/east-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-homes",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-divorce-fresno",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/selling-your-parents-house-in-fresno-we-help-families-navigate-this",
+      "destination": "/sell-parents-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/lp/sell-house-with-tenants-fresno",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/calculator",
+      "destination": "/cash-offer-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sell-vacant-house",
+      "destination": "/sell-vacant-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-corcoran",
+      "destination": "/sell-house-fast-corcoran-ca",
+      "permanent": true
+    },
+    {
+      "source": "/cant-afford-home",
+      "destination": "/cant-afford-my-home",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-los-banos",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/get-offer",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla",
+      "destination": "/sell-my-house-chowchilla-ca",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-neighborhoods",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/madera-neighborhoods",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/hanford-neighborhoods",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-ceres",
+      "destination": "/modesto-neighborhoods/ceres",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakdale",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-riverbank",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-waterford",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-newman",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-patterson",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-atwater",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/central-valley",
+      "destination": "/we-buy-houses-central-valley",
+      "permanent": true
+    },
+    {
+      "source": "/probate-real-estate",
+      "destination": "/probate-real-estate-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/madera-county",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale-fresno",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-as-is",
+      "destination": "/sell-house-as-is-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-house-buyer-fresno",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-house",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/hoarder-house",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hoarder-estate",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-hoarder-house-fresno",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/stop-foreclosure",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-foreclosure",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-and-stay",
+      "destination": "/sell-and-stay-rent-back",
+      "permanent": true
+    },
+    {
+      "source": "/why-us",
+      "destination": "/why-choose-us",
+      "permanent": true
+    },
+    {
+      "source": "/military-pcs",
+      "destination": "/military-pcs-sell-house",
+      "permanent": true
+    },
+    {
+      "source": "/inherited-property",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-rental-property",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bad-tenants",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/copper-river",
+      "destination": "/fresno-neighborhoods",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/mclane-hoover",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/blog/california-proposition-19-property-tax-transfer",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/capital-gains-tax-selling-home-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sibling-wants-to-keep-inherited-house-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-cash-buyers-calculate-offers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/clovis-homicide-squatter-house-case-study",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/selling-inherited-property-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fairwinds-woodward-park-fresno-sell-home",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/terraces-san-joaquin-gardens-fresno-sell-home",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/downsizing-home-fresno-seniors-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squatter-in-house-fresno-how-to-sell",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hoarder-house-fresno-what-buyers-want",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-parents-house-assisted-living-fresno",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/power-of-attorney-home-sale-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/divorce-sell-house-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-read-cash-offer-real-estate",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-happens-at-closing-home-sale-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/title-insurance-explained-california-sellers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wholesaler-red-flags-fresno-cash-buyers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/realtor-overpricing-trap-fresno-sellers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-fresno-investment-property",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-cash-home-buyer-fresno",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moving-out-of-state-from-fresno-california-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/my-house-burned-down-what-to-do-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-evict-tenant-california-2026-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-my-house-fresno-all-options-compared",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-long-does-cash-home-sale-take",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cash-buyer-vs-traditional-listing-fresno",
+      "destination": "/blog/cash-buyer-vs-listing",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia-ca-guide",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield-ca-guide",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-guide",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-mcfarland",
+      "destination": "/sell-house-fast-mcfarland-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-county",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fire-damage-fresno",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/tenant-issues",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-with-lien-california",
+      "destination": "/sell-house-tax-liens-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-county-cash-home-buyer/",
+      "destination": "/fresno-county",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-county-cash-home-buyer/",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/kings-county-cash-home-buyer/",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/stanislaus-county-cash-home-buyer/",
+      "destination": "/stanislaus-county",
+      "permanent": true
+    },
+    {
+      "source": "/san-joaquin-county-cash-home-buyer/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman/",
+      "destination": "/sell-my-house-kerman-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-delano/",
+      "destination": "/sell-house-fast-delano-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-shafter/",
+      "destination": "/sell-house-fast-shafter-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-wasco/",
+      "destination": "/sell-house-fast-wasco-ca",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden/",
+      "destination": "/fresno-neighborhoods/fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/tower-district/",
+      "destination": "/fresno-neighborhoods/tower-district",
+      "permanent": true
+    },
+    {
+      "source": "/woodward-park/",
+      "destination": "/fresno-neighborhoods/woodward-park",
+      "permanent": true
+    },
+    {
+      "source": "/bullard/",
+      "destination": "/fresno-neighborhoods/bullard",
+      "permanent": true
+    },
+    {
+      "source": "/sunnyside/",
+      "destination": "/fresno-neighborhoods/sunnyside",
+      "permanent": true
+    },
+    {
+      "source": "/mclane/",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/old-fig-garden/",
+      "destination": "/fresno-neighborhoods/old-fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/cloverleaf-village/",
+      "destination": "/fresno-neighborhoods/cloverleaf-village",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden-village/",
+      "destination": "/fresno-neighborhoods/fig-garden-village",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-state/",
+      "destination": "/fresno-neighborhoods/fresno-state",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-hanford/",
+      "destination": "/hanford-neighborhoods/downtown-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/north-hanford/",
+      "destination": "/hanford-neighborhoods/north-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/south-hanford/",
+      "destination": "/hanford-neighborhoods/south-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/east-hanford/",
+      "destination": "/hanford-neighborhoods/east-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-tulare/",
+      "destination": "/tulare-neighborhoods/downtown-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/north-tulare/",
+      "destination": "/tulare-neighborhoods/north-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/south-tulare/",
+      "destination": "/tulare-neighborhoods/south-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/east-tulare/",
+      "destination": "/tulare-neighborhoods/east-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-homes/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-divorce-fresno/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/selling-your-parents-house-in-fresno-we-help-families-navigate-this/",
+      "destination": "/sell-parents-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/lp/sell-house-with-tenants-fresno/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/",
+      "destination": "/cash-offer-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sell-vacant-house/",
+      "destination": "/sell-vacant-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-corcoran/",
+      "destination": "/sell-house-fast-corcoran-ca",
+      "permanent": true
+    },
+    {
+      "source": "/cant-afford-home/",
+      "destination": "/cant-afford-my-home",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-los-banos/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/get-offer/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla/",
+      "destination": "/sell-my-house-chowchilla-ca",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-neighborhoods/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/madera-neighborhoods/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/hanford-neighborhoods/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-ceres/",
+      "destination": "/modesto-neighborhoods/ceres",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakdale/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-riverbank/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-waterford/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-newman/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-patterson/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-atwater/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/central-valley/",
+      "destination": "/we-buy-houses-central-valley",
+      "permanent": true
+    },
+    {
+      "source": "/probate-real-estate/",
+      "destination": "/probate-real-estate-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/madera-county/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale-fresno/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-as-is/",
+      "destination": "/sell-house-as-is-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-house-buyer-fresno/",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-house/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/hoarder-house/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hoarder-estate/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-hoarder-house-fresno/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/stop-foreclosure/",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-foreclosure/",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-and-stay/",
+      "destination": "/sell-and-stay-rent-back",
+      "permanent": true
+    },
+    {
+      "source": "/why-us/",
+      "destination": "/why-choose-us",
+      "permanent": true
+    },
+    {
+      "source": "/military-pcs/",
+      "destination": "/military-pcs-sell-house",
+      "permanent": true
+    },
+    {
+      "source": "/inherited-property/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-rental-property/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia/",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bad-tenants/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/copper-river/",
+      "destination": "/fresno-neighborhoods",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/mclane-hoover/",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/blog/california-proposition-19-property-tax-transfer/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/capital-gains-tax-selling-home-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sibling-wants-to-keep-inherited-house-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-cash-buyers-calculate-offers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/clovis-homicide-squatter-house-case-study/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/selling-inherited-property-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fairwinds-woodward-park-fresno-sell-home/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/terraces-san-joaquin-gardens-fresno-sell-home/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/downsizing-home-fresno-seniors-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squatter-in-house-fresno-how-to-sell/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hoarder-house-fresno-what-buyers-want/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-parents-house-assisted-living-fresno/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/power-of-attorney-home-sale-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/divorce-sell-house-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-read-cash-offer-real-estate/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-happens-at-closing-home-sale-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/title-insurance-explained-california-sellers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wholesaler-red-flags-fresno-cash-buyers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/realtor-overpricing-trap-fresno-sellers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-fresno-investment-property/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-cash-home-buyer-fresno/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moving-out-of-state-from-fresno-california-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/my-house-burned-down-what-to-do-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-evict-tenant-california-2026-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-my-house-fresno-all-options-compared/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-long-does-cash-home-sale-take/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cash-buyer-vs-traditional-listing-fresno/",
+      "destination": "/blog/cash-buyer-vs-listing",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia-ca-guide/",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield-ca-guide/",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-guide/",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-mcfarland/",
+      "destination": "/sell-house-fast-mcfarland-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-county/",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fire-damage-fresno/",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/tenant-issues/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-with-lien-california/",
+      "destination": "/sell-house-tax-liens-fresno",
+      "permanent": true
+    }
+  ]
+}

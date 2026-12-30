@@ -1,25 +1,17 @@
 import { describe, expect, it, vi, beforeEach } from "vitest";
 import { appRouter } from "./routers";
-import { notifyOwner } from "./_core/notification";
-import { insertLead } from "./db";
+import { deliverLead } from "./leadDelivery";
 import type { TrpcContext } from "./_core/context";
 
-// Mock the db module
+vi.mock("./leadDelivery", () => ({
+  deliverLead: vi.fn().mockResolvedValue({ stored: true, formspree: true, ntfy: true }),
+}));
+
 vi.mock("./db", () => ({
-  insertLead: vi.fn().mockResolvedValue({ insertId: 1 }),
   getAllLeads: vi.fn().mockResolvedValue([]),
   getLeadById: vi.fn().mockResolvedValue(undefined),
+  updateLeadStatus: vi.fn().mockResolvedValue(undefined),
 }));
-
-// Mock the notification module
-vi.mock("./_core/notification", () => ({
-  notifyOwner: vi.fn().mockResolvedValue(true),
-}));
-
-// Mock global fetch for Formspree
-global.fetch = vi.fn().mockResolvedValue({
-  json: () => Promise.resolve({ ok: true }),
-} as Response);
 
 function createPublicContext(): TrpcContext {
   return {
@@ -41,7 +33,7 @@ function createAdminContext(): TrpcContext {
       openId: "admin-user",
       email: "admin@example.com",
       name: "Admin User",
-      loginMethod: "manus",
+      loginMethod: "admin-token",
       role: "admin",
       createdAt: new Date(),
       updatedAt: new Date(),
@@ -77,22 +69,13 @@ describe("leads.submit", () => {
       source: "lead-capture",
     });
 
-    expect(result).toEqual({ success: true });
-    expect(insertLead).toHaveBeenCalledWith(expect.objectContaining({
+    expect(result.success).toBe(true);
+    expect(deliverLead).toHaveBeenCalledWith(expect.objectContaining({
       firstName: "John",
       lastName: "Smith",
       phone: "(559) 555-1234",
       city: "Fresno",
-      status: "new",
     }));
-    expect(notifyOwner).toHaveBeenCalledWith({
-      title: "🏠 New Lead: John Smith",
-      content: expect.stringContaining("**Name:** John Smith"),
-    });
-    expect(global.fetch).toHaveBeenCalledWith(
-      "https://formspree.io/f/xdaplywz",
-      expect.objectContaining({ method: "POST" }),
-    );
   });
 
   it("accepts a lead without email (optional field)", async () => {
@@ -109,7 +92,7 @@ describe("leads.submit", () => {
       situation: "Foreclosure situation",
     });
 
-    expect(result).toEqual({ success: true });
+    expect(result.success).toBe(true);
   });
 
   it("rejects a lead with missing required fields", async () => {
@@ -162,7 +145,7 @@ describe("leads.list", () => {
         openId: "regular-user",
         email: "user@example.com",
         name: "Regular User",
-        loginMethod: "manus",
+        loginMethod: "admin-token",
         role: "user",
         createdAt: new Date(),
         updatedAt: new Date(),

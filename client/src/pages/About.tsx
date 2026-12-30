@@ -6,14 +6,14 @@ import PageMeta from "@/components/PageMeta";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const VIDEO_CONNOR_OLD = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/CMoAdv23_1c0c77d4.MP4";
-const VIDEO_CONNOR_NEW = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-ad_9ad5ae32.mp4";
-const VIDEO_CONNOR_THUMB = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-thumbnail_9ed7fde4.jpg";
-const HANDSHAKE_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
-const CONNOR_CLIENT_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-seller-clovis-side_d912ee39.webp";
-const CONNOR_HUG_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-seller-clovis-hug_80f9b3b4.webp";
-const HAZMAT_PHOTO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-hazmat-team-clovis_6f37d7da.webp";
-const ILLINOIS_FLIP_VIDEO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/illinois-ave-flip-fresno_924b59f9.mov";
+const VIDEO_CONNOR_OLD = "/__cursor/assets/media/CMoAdv23_1c0c77d4.MP4";
+const VIDEO_CONNOR_NEW = "/__cursor/assets/media/connor-video-ad_9ad5ae32.mp4";
+const VIDEO_CONNOR_THUMB = "/media/connor-video-thumbnail_9ed7fde4.jpg";
+const HANDSHAKE_IMG = "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
+const CONNOR_CLIENT_PHOTO = "/media/connor-seller-clovis-side_d912ee39.webp";
+const CONNOR_HUG_PHOTO = "/media/connor-seller-clovis-hug_80f9b3b4.webp";
+const HAZMAT_PHOTO = "/media/connor-hazmat-team-clovis_6f37d7da.webp";
+const ILLINOIS_FLIP_VIDEO = "/__cursor/assets/media/illinois-ave-flip-fresno_924b59f9.mov";
 
 export default function About() {
   return (

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useAuth } from "@/_core/hooks/useAuth";
+import { AdminAccessForm } from "@/components/AdminAccessForm";
 import { trpc } from "@/lib/trpc";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -140,13 +141,7 @@ export default function AdminSeo() {
 
   if (loading) return <div className="flex items-center justify-center min-h-screen"><RefreshCw className="animate-spin w-6 h-6 text-orange-500" /></div>;
   if (!user || user.role !== "admin") {
-    return (
-      <div className="flex flex-col items-center justify-center min-h-screen gap-4">
-        <Shield className="w-12 h-12 text-gray-400" />
-        <p className="text-gray-600 font-medium">Admin access required</p>
-        <Link href="/"><Button variant="outline">Go Home</Button></Link>
-      </div>
-    );
+    return <AdminAccessForm />;
   }
 
   const toggleSlug = (slug: string) => {
