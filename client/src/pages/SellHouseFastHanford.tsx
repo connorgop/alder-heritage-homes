@@ -12,7 +12,7 @@ const HERO_IMG = "/media/hero-home.webp";
 export default function SellHouseFastHanford() {
   return (
     <ServicePage
-      slug="/sell-house-fast-hanford-ca"
+      slug="/we-buy-houses-hanford"
       badge="Hanford's Trusted Cash Home Buyer"
       title="Sell Your House Fast in Hanford, CA"
       subtitle="Get a fair cash offer in 24 hours. Close in 3 days — or on your timeline. No repairs, no agent commissions, no wholesalers."
@@ -173,7 +173,7 @@ export default function SellHouseFastHanford() {
         { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Sell House in Divorce", href: "/sell-house-divorce" },
         { label: "Sell House Fast Kings County", href: "/we-buy-houses-kings-county" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
       ]}
     />
   );

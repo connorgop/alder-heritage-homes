@@ -13,7 +13,7 @@ export default function SellHouseFastDinuba() {
       intro="Alder Heritage Homes is Dinuba's trusted cash home buyer. We purchase homes throughout Dinuba, Reedley, Cutler, Orosi, Parlier, and all surrounding Tulare and Fresno County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1400&q=80"
       heroImageAlt="Sell house fast Dinuba CA — cash home buyer"
-      slug="/sell-house-fast-dinuba-ca"
+      slug="/we-buy-houses-dinuba"
       metaDescription="Sell your Dinuba CA home for cash. Alder Heritage Homes buys houses throughout Dinuba and Tulare County. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",
@@ -83,7 +83,7 @@ export default function SellHouseFastDinuba() {
         { label: "We Buy Houses in Dinuba", href: "/we-buy-houses-dinuba" },
         { label: "We Buy Houses in Reedley", href: "/we-buy-houses-reedley" },
         { label: "We Buy Houses in Parlier", href: "/we-buy-houses-parlier" },
-        { label: "Sell House Fast in Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast in Fresno", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Fresno County Hub", href: "/fresno-county" },

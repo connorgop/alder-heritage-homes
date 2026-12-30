@@ -94,9 +94,9 @@ const situations = [
     description: "No specific situation — you just want to sell quickly, skip the repairs, and avoid agent commissions. We close in 7 days.",
     links: [
       { label: "Sell House Fast — How It Works", href: "/sell-house-fast" },
-      { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
-      { label: "Sell House Fast Clovis CA", href: "/sell-house-fast-clovis-ca" },
-      { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
+      { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
+      { label: "Sell House Fast Clovis CA", href: "/we-buy-houses-clovis" },
+      { label: "Sell House Fast Visalia CA", href: "/we-buy-houses-visalia" },
       { label: "Sell My House — All Options Compared", href: "/blog" },
       { label: "How Long Does a Cash Sale Take?", href: "/blog" },
       { label: "Vacant Property Warning", href: "/vacant-property-warning" },
@@ -367,9 +367,9 @@ export default function SellMyHouse() {
           </h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { city: "Fresno", href: "/sell-house-fast-fresno-ca", desc: "The most comprehensive guide to selling your house fast in Fresno CA — timeline, pricing, and what to expect." },
-              { city: "Clovis", href: "/sell-house-fast-clovis-ca", desc: "Clovis CA cash home buyer guide — neighborhoods, pricing, and how to close in 7 days." },
-              { city: "Visalia", href: "/sell-house-fast-visalia-ca", desc: "Sell your house fast in Visalia CA — Tulare County market data, NAS Lemoore PCS guide, and more." },
+              { city: "Fresno", href: "/we-buy-houses-fresno", desc: "The most comprehensive guide to selling your house fast in Fresno CA — timeline, pricing, and what to expect." },
+              { city: "Clovis", href: "/we-buy-houses-clovis", desc: "Clovis CA cash home buyer guide — neighborhoods, pricing, and how to close in 7 days." },
+              { city: "Visalia", href: "/we-buy-houses-visalia", desc: "Sell your house fast in Visalia CA — Tulare County market data, NAS Lemoore PCS guide, and more." },
             ].map((item) => (
               <Link
                 key={item.href}

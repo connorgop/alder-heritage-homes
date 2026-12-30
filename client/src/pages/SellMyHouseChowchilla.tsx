@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w
 export default function SellMyHouseChowchilla() {
   return (
     <ServicePage
-      slug="/sell-my-house-chowchilla-ca"
+      slug="/we-buy-houses-chowchilla"
       badge="Chowchilla's Trusted Cash Home Buyer"
       title="Sell My House in Chowchilla, CA"
       subtitle="Ready to sell your Chowchilla home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -168,8 +168,8 @@ export default function SellMyHouseChowchilla() {
       ctaTitle="Ready to Sell Your Chowchilla Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Madera CA", href: "/sell-house-fast-madera-ca" },
-        { label: "Sell My House Madera CA", href: "/sell-my-house-madera-ca" },
+        { label: "Sell House Fast Madera CA", href: "/we-buy-houses-madera" },
+        { label: "Sell My House Madera CA", href: "/we-buy-houses-madera" },
         { label: "We Buy Houses Madera", href: "/we-buy-houses-madera" },
         { label: "Madera County Hub", href: "/we-buy-houses-madera" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

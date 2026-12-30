@@ -24,7 +24,7 @@ export default function SellMyHouseReedley() {
       subtitle="Direct cash buyer serving Reedley and the Kings River area. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80"
       heroImageAlt="Sell my house Reedley CA cash buyer"
-      slug="/sell-my-house-reedley-ca"
+      slug="/we-buy-houses-reedley"
       metaDescription="Sell your house in Reedley CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Reedley - the 'World's Fruit Basket' - is a Kings River community with older homes, rental houses, inherited properties, and rural-edge ownership issues that do not always fit a normal retail sale. Alder Heritage Homes buys Reedley houses directly for cash - any condition, any situation, no repairs required."
       sections={[
@@ -109,9 +109,9 @@ export default function SellMyHouseReedley() {
       ctaTitle="Get Your Reedley Cash Offer Today"
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
-        { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
-        { label: "Sell My House Sanger", href: "/sell-my-house-sanger-ca" },
-        { label: "Sell My House Selma", href: "/sell-my-house-selma-ca" },
+        { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
+        { label: "Sell My House Sanger", href: "/we-buy-houses-sanger" },
+        { label: "Sell My House Selma", href: "/we-buy-houses-selma" },
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
         { label: "Sell Inherited House", href: "/probate-homes" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

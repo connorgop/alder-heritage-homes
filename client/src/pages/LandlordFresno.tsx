@@ -9,7 +9,7 @@ export default function LandlordFresno() {
       slug="/sell-rental-property-fresno"
       citySlug="fresno"
       fastSaleHref="/sell-house-fast"
-      sellMyHouseHref="/sell-my-house-fresno-ca"
+      sellMyHouseHref="/we-buy-houses-fresno"
       marketNote="Fresno landlords deal with one of the most tenant-protective markets in California. Rising maintenance costs, difficult evictions, and aging rental stock make a direct cash sale an increasingly attractive option for tired landlords throughout Fresno County."
     />
   );

@@ -8,8 +8,8 @@ export default function ProbateTulare() {
       nearby="Tulare, Visalia, Dinuba, Cutler, and the Tulare Lake Basin area"
       slug="/probate-home-buyer-tulare"
       citySlug="tulare"
-      fastSaleHref="/sell-house-fast-tulare-ca"
-      sellMyHouseHref="/sell-my-house-tulare-ca"
+      fastSaleHref="/we-buy-houses-tulare"
+      sellMyHouseHref="/we-buy-houses-tulare"
       marketNote="Tulare estate properties frequently include agricultural-area homes, older family residences, and rural parcels where heirs need a fast cash sale to settle the estate without months of preparation."
     />
   );

@@ -9,7 +9,7 @@ export default function ForeclosureFresno() {
       slug="/stop-foreclosure-fresno"
       citySlug="fresno"
       fastSaleHref="/sell-house-fast"
-      sellMyHouseHref="/sell-my-house-fresno-ca"
+      sellMyHouseHref="/we-buy-houses-fresno"
       marketNote="Fresno homeowners facing foreclosure often have equity that can be protected with a fast cash sale. We work quickly — reviewing the address, payoff, and timeline to determine if a sale before the trustee date is possible."
     />
   );

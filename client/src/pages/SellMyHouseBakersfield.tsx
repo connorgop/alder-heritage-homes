@@ -12,7 +12,7 @@ const HERO_IMG = "/media/hero-home.webp";
 export default function SellMyHouseBakersfield() {
   return (
     <ServicePage
-      slug="/sell-my-house-bakersfield-ca"
+      slug="/we-buy-houses-bakersfield"
       badge="Bakersfield's Trusted Cash Home Buyer"
       title="Sell My House in Bakersfield, CA"
       subtitle="Ready to sell your Bakersfield home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -211,13 +211,13 @@ export default function SellMyHouseBakersfield() {
       ctaTitle="Ready to Sell Your Bakersfield Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Sell My House Visalia CA", href: "/sell-my-house-visalia-ca" },
+        { label: "Sell My House Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },
       ]}
     />

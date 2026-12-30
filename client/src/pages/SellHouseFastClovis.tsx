@@ -12,7 +12,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w
 export default function SellHouseFastClovis() {
   return (
     <ServicePage
-      slug="/sell-house-fast-clovis-ca"
+      slug="/we-buy-houses-clovis"
       badge="Clovis CA Cash Buyer"
       title="Sell Your House Fast in Clovis, CA"
       subtitle="Cash offer in 24 hours. Close in as few as 7 days. Any condition, any situation. We are the buyer — not a wholesaler."
@@ -116,7 +116,7 @@ export default function SellHouseFastClovis() {
       relatedLinks={[
         { label: "We Buy Houses in Clovis CA", href: "/we-buy-houses-clovis" },
         { label: "Clovis North Neighborhood Guide", href: "/clovis-north" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Stop Foreclosure in Fresno", href: "/foreclosure-help" },
         { label: "Sell Inherited Home — Probate", href: "/probate-homes" },
         { label: "Case Study: Clovis Divorce Settlement", href: "/case-studies/clovis-divorce-settlement" },

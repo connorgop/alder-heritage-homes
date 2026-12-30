@@ -68,7 +68,7 @@ export default function DivorceHome() {
       ctaTitle="Get a Cash Offer on Your Fresno Home Today"
       ctaBody="We'll give you a fair written offer within 24 hours. No obligation, no pressure, and we can work around your divorce attorney's timeline. Call (559) 281-8016 or fill out the form below."
       relatedLinks={[
-        { label: "Sell My House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell My House Fast Fresno", href: "/we-buy-houses-fresno" },
         { label: "Probate Home Sale", href: "/probate-real-estate-fresno" },
         { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
         { label: "Why Choose Us", href: "/why-choose-us" },

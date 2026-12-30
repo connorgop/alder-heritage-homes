@@ -9,8 +9,8 @@ export default function TitleIssuesHanford() {
       slug="/sell-house-title-issues-hanford"
       citySlug="hanford"
       marketNote="Hanford sellers may be dealing with inherited property, NAS Lemoore relocations, multiple heirs, older mortgages, property tax issues, or homes that need repairs before a retail buyer can finance them."
-      relatedFastSaleHref="/sell-house-fast-hanford-ca"
-      relatedSellMyHouseHref="/sell-my-house-hanford-ca"
+      relatedFastSaleHref="/we-buy-houses-hanford"
+      relatedSellMyHouseHref="/we-buy-houses-hanford"
     />
   );
 }

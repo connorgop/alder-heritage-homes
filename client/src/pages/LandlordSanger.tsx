@@ -8,8 +8,8 @@ export default function LandlordSanger() {
       nearby="Sanger, Reedley, Parlier, Orange Cove, and the Kings River corridor"
       slug="/sell-rental-property-sanger"
       citySlug="sanger"
-      fastSaleHref="/sell-house-fast-sanger-ca"
-      sellMyHouseHref="/sell-my-house-sanger-ca"
+      fastSaleHref="/we-buy-houses-sanger"
+      sellMyHouseHref="/we-buy-houses-sanger"
       marketNote="Sanger rental properties often involve older homes where deferred maintenance, difficult tenants, and rising repair costs make selling a more practical option than continued management."
     />
   );

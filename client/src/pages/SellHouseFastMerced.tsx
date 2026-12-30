@@ -13,7 +13,7 @@ export default function SellHouseFastMerced() {
       subtitle="Direct cash buyer serving all Merced neighborhoods. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02237359."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80"
       heroImageAlt="Sell house fast Merced CA cash buyer"
-      slug="/sell-house-fast-merced-ca"
+      slug="/we-buy-houses-merced"
       metaDescription="Sell your house fast in Merced CA for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02237359. No repairs, no fees."
       intro="Merced is one of California's fastest-growing cities — home to UC Merced, a booming logistics sector, and a housing market that's attracting investors from the Bay Area. But many Merced homeowners still need to sell fast: probate properties, homes with deferred maintenance, landlords tired of problem tenants, or families facing foreclosure. Alder Heritage Homes buys Merced houses directly for cash — any condition, any situation, close in 7–14 days."
       sections={[
@@ -98,7 +98,7 @@ export default function SellHouseFastMerced() {
       ctaTitle="Get Your Merced Cash Offer Today"
       ctaBody="Call or text Connor at (559) 281-8016, or submit your address below. We'll research your Merced property and send a written cash offer within 24 hours — along with a free Broker Opinion of Value so you can verify it's fair. No obligation, no pressure."
       relatedLinks={[
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell House Fast Modesto CA", href: "/sell-house-fast-modesto-ca" },
         { label: "Sell House Fast Stockton CA", href: "/sell-house-fast-stockton-ca" },
         { label: "Sell House Fast Turlock CA", href: "/sell-my-house-turlock-ca" },

@@ -13,7 +13,7 @@ export default function SellMyHousePorterville() {
       subtitle="Direct cash buyer serving Porterville and surrounding Tulare County. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80"
       heroImageAlt="Sell my house Porterville CA cash buyer"
-      slug="/sell-my-house-porterville-ca"
+      slug="/we-buy-houses-porterville"
       metaDescription="Sell your house in Porterville CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Porterville is a close-knit community in the foothills of Tulare County. Many Porterville homes have deferred maintenance or were built decades ago and need significant updates to sell on the open market. Alder Heritage Homes buys Porterville houses directly for cash — any condition, any situation, no repairs required."
       sections={[
@@ -63,7 +63,7 @@ export default function SellMyHousePorterville() {
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
         { label: "We Buy Houses Porterville", href: "/we-buy-houses-porterville" },
-        { label: "Sell My House Tulare", href: "/sell-my-house-tulare-ca" },
+        { label: "Sell My House Tulare", href: "/we-buy-houses-tulare" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}

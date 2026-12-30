@@ -13,7 +13,7 @@ export default function SellHouseFastSanger() {
       intro="Alder Heritage Homes is Sanger's trusted cash home buyer. We purchase homes throughout Sanger, Reedley, Parlier, Del Rey, and all surrounding Fresno County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80"
       heroImageAlt="Sell house fast Sanger CA — cash home buyer"
-      slug="/sell-house-fast-sanger-ca"
+      slug="/we-buy-houses-sanger"
       metaDescription="Sell your Sanger CA home for cash. Alder Heritage Homes buys houses throughout Sanger and the Sierra Foothills gateway. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",
@@ -66,7 +66,7 @@ export default function SellHouseFastSanger() {
         { label: "We Buy Houses in Sanger", href: "/we-buy-houses-sanger" },
         { label: "We Buy Houses in Reedley", href: "/we-buy-houses-reedley" },
         { label: "We Buy Houses in Selma", href: "/we-buy-houses-selma" },
-        { label: "Sell House Fast in Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast in Fresno", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
       ]}

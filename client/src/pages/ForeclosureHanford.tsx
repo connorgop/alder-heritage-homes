@@ -9,8 +9,8 @@ export default function ForeclosureHanford() {
       nearby="Hanford, Armona, Lemoore, Home Garden, Grangeville, and rural Kings County"
       slug="/stop-foreclosure-hanford"
       citySlug="hanford"
-      fastSaleHref="/sell-house-fast-hanford-ca"
-      sellMyHouseHref="/sell-my-house-hanford-ca"
+      fastSaleHref="/we-buy-houses-hanford"
+      sellMyHouseHref="/we-buy-houses-hanford"
       marketNote="Hanford sellers facing a sale date may not have time for buyer financing, appraisal repairs, or repeated showings, especially when the home needs work or has tenant issues."
     />
   );

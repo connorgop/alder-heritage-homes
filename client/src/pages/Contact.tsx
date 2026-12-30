@@ -8,7 +8,7 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 const PRIMARY_EMAIL = "connor@primeinvestpartners.com";
-const SECONDARY_EMAIL = "connor@heritagecapcollective.com";
+const SECONDARY_EMAIL = "connor@primeinvestpartners.com";
 
 
 

@@ -39,7 +39,7 @@ export default function ForeclosureSeller() {
       relatedLinks={[
         { label: "Foreclosure help", href: "/foreclosure-help" },
         { label: "Behind on mortgage", href: "/behind-on-mortgage" },
-        { label: "Sell house fast Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell house fast Fresno", href: "/we-buy-houses-fresno" },
         { label: "Cash buyer comparison", href: "/compare-cash-buyers-fresno" },
       ]}
       situationDefault="I am behind on payments or facing foreclosure and need to understand my cash sale options."

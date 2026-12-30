@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w
 export default function SellMyHouseVisalia() {
   return (
     <ServicePage
-      slug="/sell-my-house-visalia-ca"
+      slug="/we-buy-houses-visalia"
       badge="Visalia's Trusted Cash Home Buyer · Tulare County"
       title="Sell My House in Visalia, CA"
       subtitle="Ready to sell your Visalia home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -240,7 +240,7 @@ export default function SellMyHouseVisalia() {
       ctaTitle="Ready to Sell Your Visalia Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
+        { label: "Sell House Fast Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "We Buy Houses Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "Visalia Housing Market 2026", href: "/visalia-housing-market" },
         { label: "Tulare County Hub", href: "/tulare-county" },

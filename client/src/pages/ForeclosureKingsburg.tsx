@@ -8,8 +8,8 @@ export default function ForeclosureKingsburg() {
       nearby="Kingsburg, Selma, Fowler, Reedley, and the Swedish Colony area"
       slug="/stop-foreclosure-kingsburg"
       citySlug="kingsburg"
-      fastSaleHref="/sell-house-fast-kingsburg-ca"
-      sellMyHouseHref="/sell-my-house-kingsburg-ca"
+      fastSaleHref="/we-buy-houses-kingsburg"
+      sellMyHouseHref="/we-buy-houses-kingsburg"
       marketNote="Kingsburg homeowners facing foreclosure often have equity in well-maintained properties that can be protected with a fast cash sale before the lender completes the trustee sale process."
     />
   );

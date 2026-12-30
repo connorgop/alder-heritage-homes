@@ -14,7 +14,7 @@ export default function SellHouseFastLemoore() {
       subtitle="Direct cash buyer serving Lemoore, Hanford, and all of Kings County. PCS orders? We close in 7 days. Connor Morris, DRE #02237359."
       heroImage="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80"
       heroImageAlt="Sell house fast Lemoore CA near NAS Lemoore"
-      slug="/sell-house-fast-lemoore-ca"
+      slug="/we-buy-houses-lemoore"
       metaDescription="Sell your house fast in Lemoore CA for cash. PCS orders from NAS Lemoore? We close in 7 days. Direct end buyer — not a wholesaler. Licensed CA agent DRE #02237359."
       intro="Lemoore is home to Naval Air Station Lemoore — the Navy's largest Master Jet Base on the West Coast. The city's real estate market is shaped by military demand, and military families face unique selling challenges: PCS orders with 30–60 days' notice, VA-titled properties, and the need to close before reporting to a new duty station. Alder Heritage Homes specializes in fast closings for Lemoore homeowners — military and civilian alike."
       sections={[
@@ -87,11 +87,11 @@ export default function SellHouseFastLemoore() {
       ctaTitle="Get Your Lemoore Cash Offer Today"
       ctaBody="Call or text Connor at (559) 281-8016, or submit your address below. We'll research your Lemoore property and send a written cash offer within 24 hours — along with a free Broker Opinion of Value. No obligation, no pressure. PCS orders? We can close in 7 days."
       relatedLinks={[
-        { label: "Sell House Fast Hanford CA", href: "/sell-house-fast-hanford-ca" },
+        { label: "Sell House Fast Hanford CA", href: "/we-buy-houses-hanford" },
         { label: "Kings County Hub", href: "/kings-county" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Military PCS Home Sale", href: "/military-pcs-sell-house" },
-        { label: "We Buy Houses Lemoore", href: "/sell-my-house-lemoore-ca" },
+        { label: "We Buy Houses Lemoore", href: "/we-buy-houses-lemoore" },
       ]}
     />
   );

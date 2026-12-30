@@ -68,7 +68,7 @@ export default function TaxDelinquent() {
       ctaTitle="Owe Back Property Taxes in Fresno? Let's Talk."
       ctaBody="We'll give you a fair written offer within 24 hours and pay off all back taxes at closing. Don't let the county take your equity. Call (559) 281-8016 or fill out the form below."
       relatedLinks={[
-        { label: "Sell My House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell My House Fast Fresno", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
         { label: "Why Choose Us", href: "/why-choose-us" },

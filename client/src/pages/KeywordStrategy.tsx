@@ -17,29 +17,29 @@ interface Keyword {
 
 const keywords: Keyword[] = [
   // ── TRANSACTIONAL — SELL FAST ──
-  { keyword: "sell my house fast Fresno CA", intent: "transactional", difficulty: "Medium", volume: "320/mo", why: "Primary money keyword. Highest buyer intent in the market. Competitors spend thousands on ads for this.", hasPage: true, url: "/sell-house-fast-fresno-ca" },
-  { keyword: "sell my house fast Clovis CA", intent: "transactional", difficulty: "Low", volume: "110/mo", why: "Clovis is Fresno's affluent suburb. Sellers here often have equity and want speed over max price.", hasPage: true, url: "/sell-house-fast-clovis-ca" },
-  { keyword: "sell my house fast Visalia CA", intent: "transactional", difficulty: "Low", volume: "90/mo", why: "Tulare County seat. Growing market with limited cash buyer competition.", hasPage: true, url: "/sell-house-fast-visalia-ca" },
-  { keyword: "sell my house fast Bakersfield CA", intent: "transactional", difficulty: "Medium", volume: "210/mo", why: "Kern County's largest city. Oil industry volatility creates motivated sellers.", hasPage: false, url: "/sell-house-fast-bakersfield-ca" },
-  { keyword: "sell my house fast Hanford CA", intent: "transactional", difficulty: "Low", volume: "70/mo", why: "Kings County seat. NAS Lemoore PCS moves create urgent sellers. Very low competition.", hasPage: true, url: "/sell-house-fast-hanford-ca" },
+  { keyword: "sell my house fast Fresno CA", intent: "transactional", difficulty: "Medium", volume: "320/mo", why: "Primary money keyword. Highest buyer intent in the market. Competitors spend thousands on ads for this.", hasPage: true, url: "/we-buy-houses-fresno" },
+  { keyword: "sell my house fast Clovis CA", intent: "transactional", difficulty: "Low", volume: "110/mo", why: "Clovis is Fresno's affluent suburb. Sellers here often have equity and want speed over max price.", hasPage: true, url: "/we-buy-houses-clovis" },
+  { keyword: "sell my house fast Visalia CA", intent: "transactional", difficulty: "Low", volume: "90/mo", why: "Tulare County seat. Growing market with limited cash buyer competition.", hasPage: true, url: "/we-buy-houses-visalia" },
+  { keyword: "sell my house fast Bakersfield CA", intent: "transactional", difficulty: "Medium", volume: "210/mo", why: "Kern County's largest city. Oil industry volatility creates motivated sellers.", hasPage: false, url: "/we-buy-houses-bakersfield" },
+  { keyword: "sell my house fast Hanford CA", intent: "transactional", difficulty: "Low", volume: "70/mo", why: "Kings County seat. NAS Lemoore PCS moves create urgent sellers. Very low competition.", hasPage: true, url: "/we-buy-houses-hanford" },
   { keyword: "sell my house fast Stockton CA", intent: "transactional", difficulty: "Medium", volume: "180/mo", why: "San Joaquin County. High foreclosure rates historically. Strong motivated seller pool.", hasPage: true, url: "/sell-house-fast-stockton-ca" },
   { keyword: "sell my house fast Modesto CA", intent: "transactional", difficulty: "Medium", volume: "140/mo", why: "Stanislaus County. Agricultural economy creates seasonal motivated sellers.", hasPage: true, url: "/sell-house-fast-modesto-ca" },
-  { keyword: "sell my house fast Madera CA", intent: "transactional", difficulty: "Low", volume: "60/mo", why: "Madera County. Underserved market. Almost no dedicated cash buyer pages exist.", hasPage: true, url: "/sell-house-fast-madera-ca" },
-  { keyword: "sell my house fast Kingsburg CA", intent: "transactional", difficulty: "Low", volume: "30/mo", why: "Small Fresno County city. Zero competition. Long-tail gold — easy page 1.", hasPage: true, url: "/sell-house-fast-kingsburg-ca" },
-  { keyword: "sell my house fast Kerman CA", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Agricultural community. Farmworker families, estate situations. Zero cash buyer competition.", hasPage: false, url: "/sell-house-fast-kerman-ca" },
-  { keyword: "sell my house fast Lemoore CA", intent: "transactional", difficulty: "Low", volume: "40/mo", why: "NAS Lemoore military base. PCS orders create urgent sellers who need to close in days.", hasPage: false, url: "/sell-house-fast-lemoore-ca" },
-  { keyword: "sell my house fast Chowchilla CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Madera County. Tiny market, zero competition. Easy ranking for long-tail.", hasPage: false, url: "/sell-house-fast-chowchilla-ca" },
+  { keyword: "sell my house fast Madera CA", intent: "transactional", difficulty: "Low", volume: "60/mo", why: "Madera County. Underserved market. Almost no dedicated cash buyer pages exist.", hasPage: true, url: "/we-buy-houses-madera" },
+  { keyword: "sell my house fast Kingsburg CA", intent: "transactional", difficulty: "Low", volume: "30/mo", why: "Small Fresno County city. Zero competition. Long-tail gold — easy page 1.", hasPage: true, url: "/we-buy-houses-kingsburg" },
+  { keyword: "sell my house fast Kerman CA", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Agricultural community. Farmworker families, estate situations. Zero cash buyer competition.", hasPage: false, url: "/we-buy-houses-kerman" },
+  { keyword: "sell my house fast Lemoore CA", intent: "transactional", difficulty: "Low", volume: "40/mo", why: "NAS Lemoore military base. PCS orders create urgent sellers who need to close in days.", hasPage: false, url: "/we-buy-houses-lemoore" },
+  { keyword: "sell my house fast Chowchilla CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Madera County. Tiny market, zero competition. Easy ranking for long-tail.", hasPage: false, url: "/we-buy-houses-chowchilla" },
 
   // ── TRANSACTIONAL — SELL MY HOUSE ──
-  { keyword: "sell my house Fresno CA", intent: "transactional", difficulty: "Medium", volume: "260/mo", why: "Broader intent than 'fast' — captures sellers who want options, not just speed. High conversion.", hasPage: true, url: "/sell-my-house-fresno-ca" },
-  { keyword: "sell my house Clovis CA", intent: "transactional", difficulty: "Low", volume: "90/mo", why: "Clovis sellers often have equity. Dual agent+buyer pitch resonates strongly here.", hasPage: true, url: "/sell-my-house-clovis-ca" },
-  { keyword: "sell my house Visalia CA", intent: "transactional", difficulty: "Low", volume: "80/mo", why: "Tulare County. Growing population, limited cash buyer presence.", hasPage: true, url: "/sell-my-house-visalia-ca" },
-  { keyword: "sell my house Bakersfield CA", intent: "transactional", difficulty: "Medium", volume: "170/mo", why: "Kern County. Oil industry job losses create motivated sellers year-round.", hasPage: true, url: "/sell-my-house-bakersfield-ca" },
-  { keyword: "sell my house Hanford CA", intent: "transactional", difficulty: "Low", volume: "55/mo", why: "Kings County. Military and agricultural sellers. Very low competition.", hasPage: true, url: "/sell-my-house-hanford-ca" },
-  { keyword: "sell my house Madera CA", intent: "transactional", difficulty: "Low", volume: "50/mo", why: "Madera County seat. Almost no dedicated pages from competitors.", hasPage: true, url: "/sell-my-house-madera-ca" },
-  { keyword: "sell my house Kingsburg CA", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Tiny market, zero competition. Page 1 in weeks.", hasPage: true, url: "/sell-my-house-kingsburg-ca" },
-  { keyword: "sell my house Kerman CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Agricultural community. Estate and foreclosure situations. Zero competition.", hasPage: true, url: "/sell-my-house-kerman-ca" },
-  { keyword: "sell my house Chowchilla CA", intent: "transactional", difficulty: "Low", volume: "18/mo", why: "Madera County. Easy page 1 ranking. Underserved market.", hasPage: true, url: "/sell-my-house-chowchilla-ca" },
+  { keyword: "sell my house Fresno CA", intent: "transactional", difficulty: "Medium", volume: "260/mo", why: "Broader intent than 'fast' — captures sellers who want options, not just speed. High conversion.", hasPage: true, url: "/we-buy-houses-fresno" },
+  { keyword: "sell my house Clovis CA", intent: "transactional", difficulty: "Low", volume: "90/mo", why: "Clovis sellers often have equity. Dual agent+buyer pitch resonates strongly here.", hasPage: true, url: "/we-buy-houses-clovis" },
+  { keyword: "sell my house Visalia CA", intent: "transactional", difficulty: "Low", volume: "80/mo", why: "Tulare County. Growing population, limited cash buyer presence.", hasPage: true, url: "/we-buy-houses-visalia" },
+  { keyword: "sell my house Bakersfield CA", intent: "transactional", difficulty: "Medium", volume: "170/mo", why: "Kern County. Oil industry job losses create motivated sellers year-round.", hasPage: true, url: "/we-buy-houses-bakersfield" },
+  { keyword: "sell my house Hanford CA", intent: "transactional", difficulty: "Low", volume: "55/mo", why: "Kings County. Military and agricultural sellers. Very low competition.", hasPage: true, url: "/we-buy-houses-hanford" },
+  { keyword: "sell my house Madera CA", intent: "transactional", difficulty: "Low", volume: "50/mo", why: "Madera County seat. Almost no dedicated pages from competitors.", hasPage: true, url: "/we-buy-houses-madera" },
+  { keyword: "sell my house Kingsburg CA", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Tiny market, zero competition. Page 1 in weeks.", hasPage: true, url: "/we-buy-houses-kingsburg" },
+  { keyword: "sell my house Kerman CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Agricultural community. Estate and foreclosure situations. Zero competition.", hasPage: true, url: "/we-buy-houses-kerman" },
+  { keyword: "sell my house Chowchilla CA", intent: "transactional", difficulty: "Low", volume: "18/mo", why: "Madera County. Easy page 1 ranking. Underserved market.", hasPage: true, url: "/we-buy-houses-chowchilla" },
 
   // ── TRANSACTIONAL — WE BUY HOUSES ──
   { keyword: "we buy houses Fresno CA", intent: "transactional", difficulty: "High", volume: "390/mo", why: "Highest-competition cash buyer keyword. Dominated by national wholesalers. Target with GBP + backlinks.", hasPage: true, url: "/we-buy-houses-fresno" },
@@ -66,7 +66,7 @@ const keywords: Keyword[] = [
   { keyword: "sell vacant house Fresno CA", intent: "transactional", difficulty: "Low", volume: "40/mo", why: "Vacant homes cost money every month. Sellers are motivated. Security risk adds urgency.", hasPage: true, url: "/vacant-property-warning" },
   { keyword: "sell house with tenants Fresno", intent: "transactional", difficulty: "Low", volume: "35/mo", why: "Tenant-occupied properties are hard to sell on MLS. Cash buyers buy with tenants in place.", hasPage: false, url: "/sell-house-with-tenants-fresno" },
   { keyword: "sell mobile home Fresno CA", intent: "transactional", difficulty: "Low", volume: "55/mo", why: "Mobile homes are excluded from most MLS listings. Cash buyers are often the only option.", hasPage: false, url: "/sell-mobile-home-fresno" },
-  { keyword: "sell house fast cash offer Fresno", intent: "transactional", difficulty: "Medium", volume: "90/mo", why: "Long-tail combining speed + cash. High conversion intent.", hasPage: true, url: "/sell-house-fast-fresno-ca" },
+  { keyword: "sell house fast cash offer Fresno", intent: "transactional", difficulty: "Medium", volume: "90/mo", why: "Long-tail combining speed + cash. High conversion intent.", hasPage: true, url: "/we-buy-houses-fresno" },
 
   // ── TRANSACTIONAL — NEAR ME ──
   { keyword: "we buy houses near me", intent: "transactional", difficulty: "High", volume: "1,600/mo", why: "Massive volume. Google uses device location. GBP map pack is the primary ranking factor.", hasPage: false, url: undefined },
@@ -131,19 +131,19 @@ const keywords: Keyword[] = [
 
   // ── LONG-TAIL — HIGH CONVERSION ──
   { keyword: "sell my house fast no repairs Fresno", intent: "transactional", difficulty: "Low", volume: "30/mo", why: "Long-tail with very high intent. Sellers who've already decided. Easy page 1.", hasPage: false, url: "/sell-house-as-is-fresno" },
-  { keyword: "sell my house fast no fees Fresno", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Fee-conscious sellers. Highlight zero agent fees in content.", hasPage: false, url: "/sell-house-fast-fresno-ca" },
-  { keyword: "sell my house in 7 days Fresno", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Specific timeline intent. Very high conversion. Long-tail target.", hasPage: false, url: "/sell-house-fast-fresno-ca" },
+  { keyword: "sell my house fast no fees Fresno", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Fee-conscious sellers. Highlight zero agent fees in content.", hasPage: false, url: "/we-buy-houses-fresno" },
+  { keyword: "sell my house in 7 days Fresno", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Specific timeline intent. Very high conversion. Long-tail target.", hasPage: false, url: "/we-buy-houses-fresno" },
   { keyword: "cash offer for my house today Fresno", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Urgent same-day intent. Highest urgency of any keyword variant.", hasPage: false, url: "/contact" },
   { keyword: "sell my house fast avoid foreclosure Fresno", intent: "transactional", difficulty: "Low", volume: "30/mo", why: "Combines two high-intent situations. Stop Foreclosure page target.", hasPage: true, url: "/stop-foreclosure-fresno" },
   { keyword: "sell house fast probate Fresno CA", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Probate + speed combo. Very specific, very high intent.", hasPage: true, url: "/probate-real-estate-fresno" },
   { keyword: "sell house fast divorce Fresno CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Divorce + speed combo. Divorce home sale page target.", hasPage: true, url: "/divorce-home-sale-fresno" },
   { keyword: "sell house fast inherited Fresno CA", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "Inherited + speed combo. Inherited property page target.", hasPage: true, url: "/sell-inherited-property-fresno" },
-  { keyword: "I need to sell my house fast Fresno", intent: "transactional", difficulty: "Low", volume: "35/mo", why: "Conversational long-tail. Voice search variant. Captures mobile/voice queries.", hasPage: true, url: "/sell-house-fast-fresno-ca" },
+  { keyword: "I need to sell my house fast Fresno", intent: "transactional", difficulty: "Low", volume: "35/mo", why: "Conversational long-tail. Voice search variant. Captures mobile/voice queries.", hasPage: true, url: "/we-buy-houses-fresno" },
   { keyword: "who buys houses for cash in Fresno", intent: "transactional", difficulty: "Low", volume: "40/mo", why: "Question-format. Featured snippet opportunity. FAQ section target.", hasPage: true, url: "/we-buy-houses-fresno" },
   { keyword: "best cash home buyer Fresno CA", intent: "transactional", difficulty: "Medium", volume: "50/mo", why: "Comparison intent. Choosing a Cash Buyer blog post + reviews page target.", hasPage: true, url: "/blog/choosing-cash-home-buyer-fresno" },
   { keyword: "legitimate cash home buyer Fresno", intent: "transactional", difficulty: "Low", volume: "30/mo", why: "Trust-seeking. Wholesaler Warning + Our Deals pages target this.", hasPage: true, url: "/wholesaler-warning" },
   { keyword: "sell house fast no inspection Fresno", intent: "transactional", difficulty: "Low", volume: "20/mo", why: "No-inspection sellers. As-Is page and sell-fast pages target this.", hasPage: true, url: "/sell-house-as-is-fresno" },
-  { keyword: "sell my house fast Fresno 2026", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Year-specific variant. Update page titles and meta descriptions annually.", hasPage: true, url: "/sell-house-fast-fresno-ca" },
+  { keyword: "sell my house fast Fresno 2026", intent: "transactional", difficulty: "Low", volume: "25/mo", why: "Year-specific variant. Update page titles and meta descriptions annually.", hasPage: true, url: "/we-buy-houses-fresno" },
 ];
 
 const intentColors: Record<Intent, { bg: string; text: string; label: string }> = {
@@ -378,8 +378,8 @@ export default function KeywordStrategy() {
                 color: "border-red-400 bg-red-50",
                 titleColor: "text-red-800",
                 items: [
-                  { url: "/sell-house-fast-lemoore-ca", kw: "sell my house fast Lemoore CA", vol: "40/mo" },
-                  { url: "/sell-house-fast-bakersfield-ca", kw: "sell my house fast Bakersfield CA", vol: "210/mo" },
+                  { url: "/we-buy-houses-lemoore", kw: "sell my house fast Lemoore CA", vol: "40/mo" },
+                  { url: "/we-buy-houses-bakersfield", kw: "sell my house fast Bakersfield CA", vol: "210/mo" },
                   { url: "/sell-house-code-violations-fresno", kw: "sell house with code violations Fresno", vol: "30/mo" },
                   { url: "/sell-house-tax-liens-fresno", kw: "sell house with tax liens Fresno", vol: "25/mo" },
                 ],

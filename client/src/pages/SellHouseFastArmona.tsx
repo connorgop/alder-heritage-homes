@@ -75,7 +75,7 @@ export default function SellHouseFastArmona() {
       relatedLinks={[
         { label: "Armona Case Study", href: "/case-studies/armona-ca" },
         { label: "We Buy Houses in Hanford", href: "/we-buy-houses-hanford" },
-        { label: "Sell House Fast Hanford", href: "/sell-house-fast-hanford-ca" },
+        { label: "Sell House Fast Hanford", href: "/we-buy-houses-hanford" },
         { label: "Kings County Cash Buyer", href: "/kings-county" },
         { label: "Title Issues Help", href: "/sell-house-title-issues-fresno" }
       ]}

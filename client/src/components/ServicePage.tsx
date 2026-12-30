@@ -18,7 +18,7 @@ import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
 /**
- * Auto-detect a CityFacts slug from a page slug like "/sell-my-house-clovis-ca".
+ * Auto-detect a CityFacts slug from a page slug like "/we-buy-houses-clovis".
  * Returns the matched city slug if found in client/src/data/cities.ts, else undefined.
  *
  * Strips known action prefixes ("sell-my-house-", "we-buy-houses-", etc.) and

@@ -9,8 +9,8 @@ export default function TitleIssuesSelma() {
       slug="/sell-house-title-issues-selma"
       citySlug="selma"
       marketNote="Selma title issues often involve older family properties, inherited homes, unpaid taxes, rural parcels, and ownership paperwork that was never updated after a death, divorce, or family transfer."
-      relatedFastSaleHref="/sell-house-fast-selma-ca"
-      relatedSellMyHouseHref="/sell-my-house-selma-ca"
+      relatedFastSaleHref="/we-buy-houses-selma"
+      relatedSellMyHouseHref="/we-buy-houses-selma"
     />
   );
 }

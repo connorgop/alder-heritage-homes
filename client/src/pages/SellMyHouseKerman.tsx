@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=14
 export default function SellMyHouseKerman() {
   return (
     <ServicePage
-      slug="/sell-my-house-kerman-ca"
+      slug="/we-buy-houses-kerman"
       badge="Kerman's Trusted Cash Home Buyer"
       title="Sell My House in Kerman, CA"
       subtitle="Ready to sell your Kerman home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -168,7 +168,7 @@ export default function SellMyHouseKerman() {
       ctaTitle="Ready to Sell Your Kerman Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

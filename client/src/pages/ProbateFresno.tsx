@@ -9,7 +9,7 @@ export default function ProbateFresno() {
       slug="/probate-home-buyer-fresno-ca"
       citySlug="fresno"
       fastSaleHref="/sell-house-fast"
-      sellMyHouseHref="/sell-my-house-fresno-ca"
+      sellMyHouseHref="/we-buy-houses-fresno"
       marketNote="Fresno estate homes span every neighborhood from Tower District to Fig Garden to Southeast Fresno. We work with probate attorneys throughout Fresno County and can close on any timeline the court requires."
     />
   );

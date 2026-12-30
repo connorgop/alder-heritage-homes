@@ -97,16 +97,16 @@ const gapAnalysisSteps = [
 ];
 
 const keywordMatrix = [
-  { keyword: "sell my house fast Fresno CA", volume: "High", competition: "High", ourPage: "/sell-house-fast-fresno-ca", status: "Live ✓" },
+  { keyword: "sell my house fast Fresno CA", volume: "High", competition: "High", ourPage: "/we-buy-houses-fresno", status: "Live ✓" },
   { keyword: "cash home buyer Fresno CA", volume: "High", competition: "High", ourPage: "/we-buy-houses-fresno", status: "Live ✓" },
-  { keyword: "sell my house Fresno CA", volume: "High", competition: "Medium", ourPage: "/sell-my-house-fresno-ca", status: "Live ✓" },
+  { keyword: "sell my house Fresno CA", volume: "High", competition: "Medium", ourPage: "/we-buy-houses-fresno", status: "Live ✓" },
   { keyword: "sell house as is Fresno", volume: "Medium", competition: "Low", ourPage: "/sell-house-as-is-fresno", status: "Live ✓" },
   { keyword: "sell inherited house Fresno", volume: "Medium", competition: "Low", ourPage: "/sell-inherited-property-fresno", status: "Live ✓" },
   { keyword: "hoarder house buyer Fresno", volume: "Low", competition: "Very Low", ourPage: "/hoarder-home-buyer-fresno", status: "Live ✓" },
   { keyword: "sell house probate Fresno", volume: "Medium", competition: "Low", ourPage: "/california-probate-home-sale", status: "Live ✓" },
-  { keyword: "sell my house Clovis CA", volume: "Medium", competition: "Low", ourPage: "/sell-my-house-clovis-ca", status: "Live ✓" },
-  { keyword: "sell my house Visalia CA", volume: "Medium", competition: "Low", ourPage: "/sell-my-house-visalia-ca", status: "Live ✓" },
-  { keyword: "sell my house Hanford CA", volume: "Low", competition: "Very Low", ourPage: "/sell-my-house-hanford-ca", status: "Live ✓" },
+  { keyword: "sell my house Clovis CA", volume: "Medium", competition: "Low", ourPage: "/we-buy-houses-clovis", status: "Live ✓" },
+  { keyword: "sell my house Visalia CA", volume: "Medium", competition: "Low", ourPage: "/we-buy-houses-visalia", status: "Live ✓" },
+  { keyword: "sell my house Hanford CA", volume: "Low", competition: "Very Low", ourPage: "/we-buy-houses-hanford", status: "Live ✓" },
   { keyword: "sell my house Bakersfield CA", volume: "High", competition: "Medium", ourPage: "—", status: "Build Next" },
   { keyword: "sell my house Stockton CA", volume: "High", competition: "Medium", ourPage: "—", status: "Build Next" },
   { keyword: "sell my house Modesto CA", volume: "Medium", competition: "Low", ourPage: "—", status: "Build Next" },

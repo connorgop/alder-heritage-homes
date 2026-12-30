@@ -9,8 +9,8 @@ export default function ForeclosureVisalia() {
       nearby="Visalia, Goshen, Farmersville, Tulare, Exeter, and nearby Tulare County communities"
       slug="/stop-foreclosure-visalia"
       citySlug="visalia"
-      fastSaleHref="/sell-house-fast-visalia-ca"
-      sellMyHouseHref="/sell-my-house-visalia-ca"
+      fastSaleHref="/we-buy-houses-visalia"
+      sellMyHouseHref="/we-buy-houses-visalia"
       marketNote="Visalia has a larger buyer pool than many Valley towns, but foreclosure timelines do not wait for repairs, open houses, buyer financing, or appraisal conditions."
     />
   );

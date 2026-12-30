@@ -15,7 +15,7 @@ const PHONE_HREF = "tel:5592818016";
 const cities = [
   {
     name: "Fresno",
-    href: "/sell-house-fast-fresno-ca",
+    href: "/we-buy-houses-fresno",
     county: "Fresno County",
     pop: "545,000+",
     desc: "California's 5th largest city. We buy homes in all 40+ Fresno neighborhoods — Tower District, Fig Garden, Sunnyside, Woodward Park, and more.",
@@ -23,7 +23,7 @@ const cities = [
   },
   {
     name: "Clovis",
-    href: "/sell-house-fast-clovis-ca",
+    href: "/we-buy-houses-clovis",
     county: "Fresno County",
     pop: "125,000+",
     desc: "One of the fastest-growing cities in the Central Valley. We buy homes in Clovis North, Old Town Clovis, Loma Vista, and all surrounding neighborhoods.",
@@ -31,7 +31,7 @@ const cities = [
   },
   {
     name: "Visalia",
-    href: "/sell-house-fast-visalia-ca",
+    href: "/we-buy-houses-visalia",
     county: "Tulare County",
     pop: "145,000+",
     desc: "Tulare County's largest city. We serve all Visalia neighborhoods including Mooney Grove, Mineral King, Sequoia, and NAS Lemoore area sellers.",
@@ -39,7 +39,7 @@ const cities = [
   },
   {
     name: "Bakersfield",
-    href: "/sell-house-fast-bakersfield-ca",
+    href: "/we-buy-houses-bakersfield",
     county: "Kern County",
     pop: "415,000+",
     desc: "Kern County's seat and California's 9th largest city. We buy homes in Oleander, Stockdale, Seven Oaks, East Bakersfield, and all surrounding areas.",
@@ -47,7 +47,7 @@ const cities = [
   },
   {
     name: "Madera",
-    href: "/sell-house-fast-madera-ca",
+    href: "/we-buy-houses-madera",
     county: "Madera County",
     pop: "68,000+",
     desc: "Madera County's largest city. We buy homes throughout Madera including Bonadelle Ranchos, Madera Ranchos, Chowchilla, and all surrounding areas.",
@@ -55,7 +55,7 @@ const cities = [
   },
   {
     name: "Tulare",
-    href: "/sell-house-fast-tulare-ca",
+    href: "/we-buy-houses-tulare",
     county: "Tulare County",
     pop: "70,000+",
     desc: "Home of the World Ag Expo. We buy homes throughout Tulare including Porterville, Lindsay, Dinuba, Exeter, and all of Tulare County.",

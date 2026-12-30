@@ -55,7 +55,7 @@ const sections = [
       { label: "We Buy Houses Sanger", href: "/we-buy-houses-sanger" },
       { label: "We Buy Houses Selma", href: "/we-buy-houses-selma" },
       { label: "We Buy Houses Kingsburg", href: "/we-buy-houses-kingsburg" },
-      { label: "Sell My House Chowchilla", href: "/sell-my-house-chowchilla-ca" },
+      { label: "Sell My House Chowchilla", href: "/we-buy-houses-chowchilla" },
       { label: "We Buy Houses Central Valley", href: "/we-buy-houses-central-valley" },
     ],
   },

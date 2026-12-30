@@ -13,7 +13,7 @@ export default function SellHouseFastMadera() {
       subtitle="Get a fair cash offer in 24 hours. Close in 7–14 days. No repairs, no commissions, no hassle — we buy Madera homes in any condition."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1400&q=80"
       heroImageAlt="Madera CA residential neighborhood"
-      slug="/sell-house-fast-madera-ca"
+      slug="/we-buy-houses-madera"
       metaDescription="Sell your house fast in Madera, CA. Alder Heritage Homes buys homes in any condition for cash — no repairs, no commissions. Get your offer in 24 hours."
       intro="Madera homeowners trust Alder Heritage Homes when they need to sell quickly and without hassle. Whether you're facing foreclosure, dealing with an inherited property, going through a divorce, or simply need to move fast, we provide a straightforward cash offer and can close on your timeline. We're local — based in Fresno and serving all of Madera County — and we've bought homes in every condition and situation throughout the Central Valley."
       sections={[
@@ -120,10 +120,10 @@ export default function SellHouseFastMadera() {
       ctaTitle="Get Your Free Cash Offer for Your Madera Home"
       ctaBody="Call us at (559) 281-8016 or fill out our form. We'll get back to you within 24 hours with a fair, no-obligation cash offer. No repairs, no commissions, no stress."
       relatedLinks={[
-        { label: "Sell House Fast — Fresno", href: "/sell-house-fast-fresno-ca" },
-        { label: "Sell House Fast — Clovis", href: "/sell-house-fast-clovis-ca" },
-        { label: "Sell House Fast — Visalia", href: "/sell-house-fast-visalia-ca" },
-        { label: "Sell House Fast — Bakersfield", href: "/sell-house-fast-bakersfield-ca" },
+        { label: "Sell House Fast — Fresno", href: "/we-buy-houses-fresno" },
+        { label: "Sell House Fast — Clovis", href: "/we-buy-houses-clovis" },
+        { label: "Sell House Fast — Visalia", href: "/we-buy-houses-visalia" },
+        { label: "Sell House Fast — Bakersfield", href: "/we-buy-houses-bakersfield" },
         { label: "Madera City Page", href: "/we-buy-houses-madera" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },

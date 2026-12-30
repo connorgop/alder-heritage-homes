@@ -58,6 +58,9 @@ const footerCities = [
   { label: "Madera", href: "/we-buy-houses-madera" },
   { label: "Coarsegold", href: "/we-buy-houses-coarsegold-ca" },
   { label: "Hanford", href: "/we-buy-houses-hanford" },
+  { label: "Selma", href: "/we-buy-houses-selma" },
+  { label: "Tulare", href: "/we-buy-houses-tulare" },
+  { label: "Oakhurst", href: "/we-buy-houses-oakhurst" },
   { label: "Stockton", href: "/we-buy-houses-stockton" },
   { label: "Modesto", href: "/we-buy-houses-modesto" },
   { label: "Delano", href: "/sell-house-fast-delano-ca" },
@@ -65,9 +68,9 @@ const footerCities = [
   { label: "Corcoran", href: "/sell-house-fast-corcoran-ca" },
   { label: "McFarland", href: "/sell-house-fast-mcfarland-ca" },
   { label: "Shafter", href: "/sell-house-fast-shafter-ca" },
-  { label: "Sanger", href: "/sell-house-fast-sanger-ca" },
-  { label: "Reedley", href: "/sell-house-fast-reedley-ca" },
-  { label: "Kingsburg", href: "/sell-house-fast-kingsburg-ca" },
+  { label: "Sanger", href: "/we-buy-houses-sanger" },
+  { label: "Reedley", href: "/we-buy-houses-reedley" },
+  { label: "Kingsburg", href: "/we-buy-houses-kingsburg" },
   { label: "All Central Valley →", href: "/we-buy-houses-central-valley" },
 ];
 
@@ -364,8 +367,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <a href="mailto:connor@primeinvestpartners.com" className="block text-sm mb-1 hover:text-white transition-colors" style={{ color: "oklch(0.75 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
                 connor@primeinvestpartners.com
               </a>
-              <a href="mailto:connor@heritagecapcollective.com" className="block text-sm mb-2 hover:text-white transition-colors" style={{ color: "oklch(0.65 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
-                connor@heritagecapcollective.com
+              <a href="mailto:connor@primeinvestpartners.com" className="block text-sm mb-2 hover:text-white transition-colors" style={{ color: "oklch(0.65 0.01 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                connor@primeinvestpartners.com
               </a>
               <p className="text-xs" style={{ color: "oklch(0.50 0.01 60)", fontFamily: "'DM Mono', monospace" }}>
                 CA DRE License #02219124

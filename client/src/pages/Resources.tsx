@@ -79,7 +79,7 @@ const resourceCategories = [
       { title: "Divorce and Your Fresno Home: A Complete Guide", href: "/blog", type: "blog" },
       { title: "Got a Job Offer in Another City? Sell Fast and Move With Confidence", href: "/blog/sell-house-job-relocation-fresno-california", type: "blog" },
       { title: "Military PCS Orders — Sell Your NAS Lemoore Home Fast", href: "/military-pcs-sell-house", type: "service" },
-      { title: "NAS Lemoore PCS: BAH, Timeline, and Your Housing Options", href: "/blog/nas-lemoore-pcs-sell-house-fast", type: "blog" },
+      { title: "NAS Lemoore PCS: BAH, Timeline, and Your Housing Options", href: "/we-buy-houses-lemoore", type: "blog" },
     ],
   },
   {

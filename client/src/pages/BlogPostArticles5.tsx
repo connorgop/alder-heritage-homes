@@ -55,7 +55,7 @@ const articleChunk5: Record<string, React.ReactNode> = {
       <h2>Which Option Is Right for You?</h2>
       <p>If your home is in excellent condition and you have 60–90 days to wait, a traditional listing will likely net you the most money. If your home needs repairs, you're in a time-sensitive situation, or you're dealing with a complex circumstance like foreclosure, probate, or divorce, a direct cash sale is almost always the better option. The key is being honest about your situation and choosing the path that fits your actual needs, not the theoretical maximum sale price.</p>
       <p>Alder Heritage Homes is a licensed California real estate agent (DRE #02219124) and a real cash buyer serving Fresno and the entire Central Valley. Call (559) 281-8016 for a free, no-obligation cash offer within 24 hours.</p>
-      <p>See also: <a href="/sell-house-fast">Sell House Fast Fresno</a> · <a href="/fresno-housing-market">Fresno Housing Market 2026</a> · <a href="/sell-your-home-fresno">Sell Your Home Fresno CA</a> · <a href="/fresno-real-estate-resources">Fresno Real Estate Resources</a></p>
+      <p>See also: <a href="/sell-house-fast">Sell House Fast Fresno</a> · <a href="/fresno-housing-market">Fresno Housing Market 2026</a> · <a href="/we-buy-houses-fresno">Sell Your Home Fresno CA</a> · <a href="/fresno-real-estate-resources">Fresno Real Estate Resources</a></p>
     </div>
   ),
   "cash-offer-calculator-fresno-how-it-works": (

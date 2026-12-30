@@ -930,7 +930,7 @@ export default function Home() {
               <div className="space-y-2 text-sm">
                 <div><a href="tel:+15592818016" className="hover:text-orange-400 transition-colors">(559) 281-8016</a></div>
                 <div><a href="mailto:connor@primeinvestpartners.com" className="hover:text-orange-400 transition-colors">connor@primeinvestpartners.com</a></div>
-                <div><a href="mailto:connor@heritagecapcollective.com" className="hover:text-orange-400 transition-colors">connor@heritagecapcollective.com</a></div>
+                <div><a href="mailto:connor@primeinvestpartners.com" className="hover:text-orange-400 transition-colors">connor@primeinvestpartners.com</a></div>
                 <div>Fresno, CA 93650</div>
               </div>
             </div>

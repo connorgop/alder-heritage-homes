@@ -15,7 +15,7 @@ export default function SellHouseFastChowchilla() {
       subtitle="Written cash offer in 24 hours. Close in 7–21 days or on your schedule. No repairs, no commissions, no wholesalers. Licensed CA Agent DRE #02219124."
       heroImage={HERO_IMG}
       heroImageAlt="Sell your house fast in Chowchilla CA — Alder Heritage Homes"
-      slug="/sell-house-fast-chowchilla-ca"
+      slug="/we-buy-houses-chowchilla"
       metaDescription="Sell your Chowchilla CA house fast for cash. Local licensed buyer serving Madera County. No repairs, no commissions, close in 7–21 days."
       intro="If you need to sell a house fast in Chowchilla, Alder Heritage Homes buys homes directly for cash throughout Madera County. We buy older homes, inherited properties, vacant houses, rentals with tenant issues, homes needing repairs, and properties with liens, unpaid taxes, deed problems, or title complications. Connor Morris is a licensed California real estate agent, and Alder Heritage Homes is the buyer — not a wholesaler."
       sections={[
@@ -72,8 +72,8 @@ export default function SellHouseFastChowchilla() {
       ctaTitle="Ready to Sell Your Chowchilla Home Fast?"
       ctaBody="Call Connor at (559) 281-8016 for a written cash offer within 24 hours. No repairs, no commissions, no obligation."
       relatedLinks={[
-        { label: "Sell My House Chowchilla", href: "/sell-my-house-chowchilla-ca" },
-        { label: "Sell House Fast Madera", href: "/sell-house-fast-madera-ca" },
+        { label: "Sell My House Chowchilla", href: "/we-buy-houses-chowchilla" },
+        { label: "Sell House Fast Madera", href: "/we-buy-houses-madera" },
         { label: "We Buy Houses Madera", href: "/we-buy-houses-madera" },
         { label: "Title Issues Help", href: "/sell-house-title-issues-fresno" },
         { label: "Unpaid Property Taxes", href: "/sell-house-unpaid-property-taxes-fresno" }

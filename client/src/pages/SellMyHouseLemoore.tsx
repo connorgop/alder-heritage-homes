@@ -13,7 +13,7 @@ export default function SellMyHouseLemoore() {
       subtitle="Direct cash buyer serving Lemoore and Kings County. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80"
       heroImageAlt="Sell my house Lemoore CA cash buyer"
-      slug="/sell-my-house-lemoore-ca"
+      slug="/we-buy-houses-lemoore"
       metaDescription="Sell your house in Lemoore CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Lemoore is home to Naval Air Station Lemoore, and many homeowners here face PCS moves, deployment-related sales, or inherited properties that need to sell quickly. Alder Heritage Homes understands military timelines and buys Lemoore houses directly for cash — any condition, any situation, on your schedule."
       sections={[
@@ -63,7 +63,7 @@ export default function SellMyHouseLemoore() {
       ctaBody="Free, no-obligation offer within 24 hours. Works with military timelines."
       relatedLinks={[
         { label: "We Buy Houses Lemoore", href: "/we-buy-houses-lemoore" },
-        { label: "Sell My House Hanford", href: "/sell-my-house-hanford-ca" },
+        { label: "Sell My House Hanford", href: "/we-buy-houses-hanford" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}

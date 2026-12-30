@@ -9,8 +9,8 @@ export default function ForeclosureMadera() {
       nearby="Madera, Parkwood, Bonadelle Ranchos, Fairmead, Chowchilla, and rural Madera County"
       slug="/stop-foreclosure-madera"
       citySlug="madera"
-      fastSaleHref="/sell-house-fast-madera-ca"
-      sellMyHouseHref="/sell-my-house-madera-ca"
+      fastSaleHref="/we-buy-houses-madera"
+      sellMyHouseHref="/we-buy-houses-madera"
       marketNote="Madera homes with repairs, tenants, rural title issues, or older systems can take longer to sell through the MLS, which is risky when a trustee sale clock is running."
     />
   );

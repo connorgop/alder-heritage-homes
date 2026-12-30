@@ -33,6 +33,7 @@ const VIDEO_OUTPUT = join(ROOT, "client", "public", "video-sitemap.xml");
 const BASE_URL = "https://www.alderheritagehomes.com";
 
 const EXCLUDE_PREFIXES = ["/admin", "/lp/", "/ads/"];
+const REDIRECTED_BLOG = new Set(["nas-lemoore-pcs-sell-house-fast", "stop-foreclosure-sell-house-fast-fresno-2026", "sell-house-fast-fresno-without-realtor", "how-to-sell-house-fast-fresno-2026", "fresno-neighborhoods-to-sell-house-fast", "sell-house-fast-visalia-ca-guide", "sell-house-fast-bakersfield-ca-guide", "sell-house-fast-merced-ca", "sell-house-fast-porterville-ca", "sell-house-fast-reedley-ca", "sell-house-fast-selma-ca", "sell-house-fast-sanger-ca", "sell-house-fast-dinuba-ca", "sell-house-fast-kingsburg-ca", "sell-house-fast-fowler-ca", "sell-house-fast-lindsay-ca", "sell-house-fast-exeter-ca", "sell-house-fast-hanford-ca", "sell-house-fast-lemoore-ca", "sell-house-fast-fresno-complete-guide", "sell-house-fast-visalia-ca", "sell-house-fast-fresno-7-days", "sunnyside-fresno-sell-house-fast", "sell-house-fast-north-fresno", "sell-house-fast-tulare-ca", "sell-house-fast-merced-ca-guide", "sell-house-fast-hanford-ca-guide", "sell-house-fast-lemoore-ca-guide", "sell-house-fast-madera-ca-distress", "sell-house-fast-porterville-ca-guide", "sell-house-fast-hanford-ca-dedicated", "sell-house-fast-madera-ca-guide", "sell-house-fast-visalia-ca-2026", "sell-house-fast-clovis-ca-2026", "sell-house-fast-tulare-ca-2026", "sell-house-fast-hanford-ca-2026", "sell-house-fast-bakersfield-ca-2026", "sell-house-fast-merced-ca-2026", "sell-house-fast-madera-ca", "sell-house-fast-kings-county-hanford-lemoore"]);
 const EXCLUDE_EXACT = new Set(["/404", "/seo-roadmap", "/site-architecture", "/90-day-roadmap", "/url-structure"]);
 const INDEXABLE_LP_PATHS = new Set([
   "/lp/title-deed-issues",
@@ -273,6 +274,7 @@ function main() {
   const blogPosts = parseBlogPosts(blogSource);
   for (const p of blogPosts) {
     const loc = `${BASE_URL}/blog/${p.slug}`;
+    if (REDIRECTED_BLOG.has(p.slug)) continue;
     if (urls.some(u => u.loc === loc)) continue; // already added via static route
     urls.push({
       loc,

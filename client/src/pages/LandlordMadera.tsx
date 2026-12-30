@@ -9,8 +9,8 @@ export default function LandlordMadera() {
       nearby="Madera, Parkwood, Bonadelle Ranchos, Fairmead, Chowchilla, and rural Madera County"
       slug="/sell-rental-property-madera"
       citySlug="madera"
-      fastSaleHref="/sell-house-fast-madera-ca"
-      sellMyHouseHref="/sell-my-house-madera-ca"
+      fastSaleHref="/we-buy-houses-madera"
+      sellMyHouseHref="/we-buy-houses-madera"
       marketNote="Madera rentals can become tough to manage when repairs, older systems, tenants, insurance, taxes, and distance from the owner all stack up at once."
     />
   );

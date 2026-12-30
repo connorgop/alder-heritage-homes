@@ -13,7 +13,7 @@ export default function SellMyHouseMerced() {
       subtitle="Direct cash buyer serving all Merced neighborhoods. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80"
       heroImageAlt="Sell my house Merced CA cash buyer"
-      slug="/sell-my-house-merced-ca"
+      slug="/we-buy-houses-merced"
       metaDescription="Sell your house in Merced CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Merced is home to UC Merced and a growing population, but many older homes in the city need significant work to qualify for conventional financing. Whether you're dealing with deferred maintenance, a probate property, or simply need to sell fast, Alder Heritage Homes buys Merced houses directly for cash — any condition, any situation."
       sections={[

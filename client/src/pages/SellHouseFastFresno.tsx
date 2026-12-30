@@ -12,7 +12,7 @@ const HERO_IMG = "/media/hero-home.webp";
 export default function SellHouseFastFresno() {
   return (
     <ServicePage
-      slug="/sell-house-fast-fresno-ca"
+      slug="/we-buy-houses-fresno"
       badge="Fresno's Fastest Cash Home Sale"
       title="Sell Your House Fast in Fresno, CA"
       subtitle="Get a fair cash offer in 24 hours. Close in 3 days — or on your timeline. No repairs, no agent commissions, no wholesalers."

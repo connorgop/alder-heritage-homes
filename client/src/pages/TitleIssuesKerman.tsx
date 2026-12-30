@@ -9,8 +9,8 @@ export default function TitleIssuesKerman() {
       slug="/sell-house-title-issues-kerman"
       citySlug="kerman"
       marketNote="Kerman sellers often deal with older family homes, rural parcels, inherited ownership, and properties where a normal buyer may struggle to get financing."
-      relatedFastSaleHref="/sell-house-fast-kerman-ca"
-      relatedSellMyHouseHref="/sell-my-house-kerman-ca"
+      relatedFastSaleHref="/we-buy-houses-kerman"
+      relatedSellMyHouseHref="/we-buy-houses-kerman"
     />
   );
 }

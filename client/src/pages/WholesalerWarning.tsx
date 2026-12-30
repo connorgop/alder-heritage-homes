@@ -464,9 +464,9 @@ noIndex={true}         title="We Buy Houses Fresno — How to Spot a Wholesaler 
             {[
               { label: "Our Deals — Real Properties", href: "/our-deals" },
               { label: "Both Options: Cash or Agent", href: "/sell-home-fresno-options" },
-              { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
+              { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
               { label: "How Cash Offers Work", href: "/blog" },
-              { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+              { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
               { label: "Choosing a Cash Buyer", href: "/blog" },
               { label: "California Probate Guide", href: "/california-probate-home-sale" },
               { label: "Contact Connor", href: "/contact" },

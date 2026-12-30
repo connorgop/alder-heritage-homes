@@ -9,8 +9,8 @@ export default function ProbateHanford() {
       nearby="Hanford, Armona, Lemoore, Home Garden, Grangeville, and rural Kings County"
       slug="/probate-home-buyer-hanford"
       citySlug="hanford"
-      fastSaleHref="/sell-house-fast-hanford-ca"
-      sellMyHouseHref="/sell-my-house-hanford-ca"
+      fastSaleHref="/we-buy-houses-hanford"
+      sellMyHouseHref="/we-buy-houses-hanford"
       marketNote="Hanford probate homes often come with long-term ownership, multiple heirs, deferred maintenance, personal property left inside, and title paperwork that needs escrow or attorney coordination."
     />
   );

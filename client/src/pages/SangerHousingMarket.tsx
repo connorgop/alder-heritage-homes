@@ -250,7 +250,7 @@ export default function SangerHousingMarket() {
           <div className="flex flex-wrap gap-4 justify-center">
             {[
               { label: "We Buy Houses Sanger", href: "/we-buy-houses-sanger" },
-              { label: "Sell House Fast Sanger", href: "/sell-house-fast-sanger-ca" },
+              { label: "Sell House Fast Sanger", href: "/we-buy-houses-sanger" },
               { label: "Sanger Neighborhoods", href: "/sanger-neighborhoods" },
               { label: "We Buy Houses Reedley", href: "/we-buy-houses-reedley" },
               { label: "We Buy Houses Selma", href: "/we-buy-houses-selma" },
