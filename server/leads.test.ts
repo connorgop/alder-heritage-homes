@@ -1,4 +1,5 @@
 import { describe, expect, it, vi, beforeEach } from "vitest";
+import { resetLeadGuardsForTests } from "./leadGuard";
 import { appRouter } from "./routers";
 import { deliverLead } from "./leadDelivery";
 import type { TrpcContext } from "./_core/context";
@@ -52,6 +53,7 @@ function createAdminContext(): TrpcContext {
 describe("leads.submit", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    resetLeadGuardsForTests();
   });
 
   it("accepts a valid lead submission and returns success", async () => {

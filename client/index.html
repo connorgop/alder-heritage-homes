@@ -50,6 +50,15 @@
           t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
           y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       })(window, document, "clarity", "script", "wwzrnpr852");
+      (function maskLeadFields() {
+        function mask(root) {
+          root.querySelectorAll("input, textarea, select, [contenteditable='true']").forEach(function (el) {
+            el.setAttribute("data-clarity-mask", "True");
+          });
+        }
+        mask(document);
+        new MutationObserver(function () { mask(document); }).observe(document.documentElement, { childList: true, subtree: true });
+      })();
     </script>
 
     <!-- Preload the homepage LCP image and keep CDN connections warm -->

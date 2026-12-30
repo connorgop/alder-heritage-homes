@@ -30,14 +30,10 @@ export function authenticateAdmin(req: Request): User | null {
   const expected = process.env.ADMIN_ACCESS_TOKEN?.trim() ?? "";
   const provided = bearerToken(req);
 
-  if (expected !== "" && provided !== "" && provided === expected) {
-    return ADMIN_USER;
+  // Fail closed: a missing secret or a missing published-host marker never grants admin.
+  if (!isPublishedHost() || expected === "" || provided === "" || provided !== expected) {
+    return null;
   }
 
-  // Local/dev preview: no published host and no token configured.
-  if (!isPublishedHost() && expected === "") {
-    return ADMIN_USER;
-  }
-
-  return null;
+  return ADMIN_USER;
 }

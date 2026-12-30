@@ -9,6 +9,8 @@ import { createContext } from "./context";
 import { serveStatic, setupVite } from "./vite";
 import { startCronJobs } from "../cron";
 import { deliverLead } from "../leadDelivery";
+import { allowLeadRequest, clientIp, honeypotFilled } from "../leadGuard";
+import { autocompleteAddress, geocodeAddress } from "../placesLookup";
 
 const leadBody = z.object({
   firstName: z.string().min(1).optional(),
@@ -21,6 +23,7 @@ const leadBody = z.object({
   situation: z.string().optional(),
   source: z.string().optional(),
   _source: z.string().optional(),
+  company_website: z.string().optional(),
 });
 
 function splitName(name: string): { firstName: string; lastName: string } {
@@ -52,16 +55,46 @@ async function findAvailablePort(startPort: number = 3000): Promise<number> {
 
 export async function createApp() {
   const app = express();
+  app.set("trust proxy", 1);
   app.use(express.json({ limit: "1mb" }));
   app.use(express.urlencoded({ limit: "1mb", extended: true }));
 
+  app.get("/api/places/autocomplete", async (req, res) => {
+    const ip = clientIp(req.headers as Record<string, unknown>, req.ip || "unknown");
+    const result = await autocompleteAddress(ip, String(req.query.input ?? ""));
+    if (!result.ok) {
+      res.status(result.status).json({ ok: false, error: result.error });
+      return;
+    }
+    res.json({ ok: true, predictions: result.predictions });
+  });
+
+  app.get("/api/places/geocode", async (req, res) => {
+    const ip = clientIp(req.headers as Record<string, unknown>, req.ip || "unknown");
+    const result = await geocodeAddress(ip, String(req.query.address ?? ""));
+    if (!result.ok) {
+      res.status(result.status).json({ ok: false, error: result.error });
+      return;
+    }
+    res.json({ ok: true, result: result.result });
+  });
+
   app.post("/api/leads", async (req, res) => {
+    const ip = clientIp(req.headers as Record<string, unknown>, req.ip || "unknown");
+    if (!allowLeadRequest(ip)) {
+      res.status(429).json({ ok: false, error: "Too many requests. Please call (559) 281-8016." });
+      return;
+    }
     const parsed = leadBody.safeParse(req.body ?? {});
     if (!parsed.success) {
       res.status(400).json({ ok: false, error: "Please complete the required fields." });
       return;
     }
     const input = parsed.data;
+    if (honeypotFilled(input.company_website)) {
+      res.json({ ok: true });
+      return;
+    }
     const names = input.firstName
       ? { firstName: input.firstName, lastName: input.lastName || "Not provided" }
       : splitName(input.name || "Unknown");

@@ -1,5 +1,6 @@
+import { readHoneypot } from "@/lib/honeypot";
+
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xdaplywz";
-const NTFY_TOPIC = "alder-heritage-leads-cv2026";
 
 export type LeadPayload = {
   firstName: string;
@@ -10,43 +11,36 @@ export type LeadPayload = {
   city: string;
   situation: string;
   source?: string;
+  company_website?: string;
 };
 
 async function fallbackDelivery(lead: LeadPayload): Promise<boolean> {
-  const [formResult] = await Promise.allSettled([
-    fetch(FORMSPREE_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
-        ...lead,
-        _subject: `New Cash Offer Request - ${lead.firstName} ${lead.lastName} - ${lead.city}`,
-        _replyto: lead.email || "",
-      }),
+  const formResult = await fetch(FORMSPREE_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      ...lead,
+      _subject: `New Cash Offer Request - ${lead.firstName} ${lead.lastName} - ${lead.city}`,
+      _replyto: lead.email || "",
     }),
-    fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
-      method: "POST",
-      headers: {
-        Title: `New Lead — ${lead.firstName} ${lead.lastName}`,
-        Priority: "urgent",
-        Tags: "house,bell,rotating_light",
-        "Content-Type": "text/plain",
-      },
-      body: `${lead.firstName} ${lead.lastName}\n${lead.phone}\n${lead.address}, ${lead.city}\n${lead.situation}`,
-    }).catch(() => null),
-  ]);
-  return formResult.status === "fulfilled" && formResult.value.ok;
+  }).catch(() => null);
+  return Boolean(formResult?.ok);
 }
 
 export async function submitLeadDurable(lead: LeadPayload): Promise<void> {
+  const payload = { ...lead, company_website: lead.company_website || readHoneypot() };
   const server = await fetch("/api/leads", {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(lead),
+    body: JSON.stringify(payload),
   }).catch(() => null);
 
   if (server?.ok) return;
+  if (server && server.status !== 502 && server.status !== 503) {
+    throw new Error("Lead delivery failed");
+  }
 
-  const fallbackOk = await fallbackDelivery(lead);
+  const fallbackOk = await fallbackDelivery(payload);
   if (!fallbackOk) {
     throw new Error("Lead delivery failed");
   }

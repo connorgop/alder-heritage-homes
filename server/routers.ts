@@ -2,6 +2,7 @@ import { systemRouter } from "./_core/systemRouter";
 import { protectedProcedure, publicProcedure, router } from "./_core/trpc";
 import { getAllLeads, updateLeadStatus, getGoogleReviews, getLastReviewSync, setLastReviewSync, seedGoogleReviews, upsertGoogleReviews } from "./db";
 import { deliverLead } from "./leadDelivery";
+import { allowLeadRequest, clientIp, honeypotFilled } from "./leadGuard";
 import { runSeoAudit, scheduleGbpPost, pingSitemaps, GBP_POSTS } from "./cron";
 import { generateMetaDescriptions, generateTitleTags, generateFaqPairs, optimizeForAnswerEngines, generateContentBrief, getPageSeoScorecard, PAGE_REGISTRY } from "./seoAi";
 import { z } from "zod";
@@ -43,8 +44,16 @@ export const appRouter = router({
         city: z.string().min(1),
         situation: z.string().min(1),
         source: z.string().optional(),
+        company_website: z.string().optional(),
       }))
-      .mutation(async ({ input }) => {
+      .mutation(async ({ ctx, input }) => {
+        const ip = clientIp(ctx.req.headers as Record<string, unknown>, "unknown");
+        if (!allowLeadRequest(ip)) {
+          throw new Error("Too many requests. Please call (559) 281-8016.");
+        }
+        if (honeypotFilled(input.company_website)) {
+          return { success: true, delivery: { stored: false, formspree: false, ntfy: false } };
+        }
         const delivery = await deliverLead({
           firstName: input.firstName,
           lastName: input.lastName,

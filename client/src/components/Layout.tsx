@@ -122,6 +122,15 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen flex flex-col" style={{ background: "oklch(0.97 0.015 85)" }}>
+      <input
+        type="text"
+        name="company_website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        defaultValue=""
+        style={{ position: "absolute", left: "-10000px", width: "1px", height: "1px", opacity: 0 }}
+      />
       {/* Global structured data — aggregateRating is ONLY on Home and Reviews pages to avoid duplicate schema errors */}
       <SchemaMarkup schema={localBusinessSchema()} id="local-business" />
       <SchemaMarkup schema={websiteSchema()} id="website" />

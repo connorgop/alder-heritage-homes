@@ -1,4 +1,5 @@
 import { deliverLead } from "../server/leadDelivery";
+import { allowLeadRequest, clientIp, honeypotFilled } from "../server/leadGuard";
 
 function splitName(name: string): { firstName: string; lastName: string } {
   const parts = name.trim().split(/\s+/);
@@ -9,7 +10,14 @@ function splitName(name: string): { firstName: string; lastName: string } {
 }
 
 export async function POST(request: Request) {
+  const ip = clientIp(request.headers);
+  if (!allowLeadRequest(ip)) {
+    return Response.json({ ok: false, error: "Too many requests. Please call (559) 281-8016." }, { status: 429 });
+  }
   const body = await request.json().catch(() => ({})) as Record<string, string>;
+  if (honeypotFilled(body.company_website)) {
+    return Response.json({ ok: true });
+  }
   const phone = (body.phone || "").trim();
   const address = (body.address || "").trim();
   if (phone.length < 7 || !address) {

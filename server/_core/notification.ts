@@ -72,12 +72,12 @@ export async function notifyOwner(payload: NotificationPayload): Promise<boolean
     fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
       method: "POST",
       headers: {
-        Title: title.slice(0, 200),
+        Title: "New lead",
         Priority: "default",
         Tags: "house",
         "Content-Type": "text/plain",
       },
-      body: content,
+      body: "New lead, check email",
     }),
   ]);
 

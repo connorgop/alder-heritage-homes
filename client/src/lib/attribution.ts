@@ -21,6 +21,16 @@ export type LeadAttribution = Partial<Record<TrackedParam, string>> & {
   capturedAt?: string;
 };
 
+function pagePathOnly(value: string | undefined): string | undefined {
+  if (!value) return value;
+  try {
+    const url = new URL(value, "https://www.alderheritagehomes.com");
+    return url.pathname;
+  } catch {
+    return value.split("?")[0]?.split("#")[0] || "/";
+  }
+}
+
 function readStoredAttribution(): LeadAttribution {
   if (typeof window === "undefined") return {};
 
@@ -49,10 +59,10 @@ export function captureAttribution() {
   const stored = readStoredAttribution();
   const next: LeadAttribution = {
     ...stored,
-    firstLandingPage: stored.firstLandingPage || `${url.pathname}${url.search}`,
-    landingPage: `${url.pathname}${url.search}`,
-    currentPage: `${url.pathname}${url.search}`,
-    referrer: stored.referrer || document.referrer || "",
+    firstLandingPage: pagePathOnly(stored.firstLandingPage) || url.pathname,
+    landingPage: url.pathname,
+    currentPage: url.pathname,
+    referrer: pagePathOnly(stored.referrer || document.referrer || "") || "",
     capturedAt: new Date().toISOString(),
   };
 
@@ -70,7 +80,7 @@ export function getLeadAttribution(): LeadAttribution {
   const url = new URL(window.location.href);
   return {
     ...readStoredAttribution(),
-    currentPage: `${url.pathname}${url.search}`,
+    currentPage: url.pathname,
   };
 }
 
@@ -139,8 +149,8 @@ export function getAnalyticsAttributionParams() {
     utm_campaign: attribution.utm_campaign,
     utm_term: attribution.utm_term,
     utm_content: attribution.utm_content,
-    landing_page: attribution.firstLandingPage || attribution.landingPage,
-    current_page: attribution.currentPage,
-    referrer: attribution.referrer,
+    landing_page: pagePathOnly(attribution.firstLandingPage || attribution.landingPage),
+    current_page: pagePathOnly(attribution.currentPage),
+    referrer: pagePathOnly(attribution.referrer),
   };
 }

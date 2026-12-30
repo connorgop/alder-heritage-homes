@@ -203,6 +203,7 @@ export default function LeadCapture() {
             {/* Step 2: Contact Info */}
             {step === 2 && (
               <form onSubmit={handleSubmit} className="space-y-6">
+                <input type="text" name="company_website" tabIndex={-1} autoComplete="off" aria-hidden="true" defaultValue="" style={{ position: "absolute", left: "-10000px", width: "1px", height: "1px", opacity: 0 }} />
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">
                   Where Should Connor Send the Offer?
                 </h2>

@@ -53,25 +53,16 @@ async function postFormspree(lead: LeadInput): Promise<boolean> {
   return true;
 }
 
-async function postNtfy(lead: LeadInput): Promise<boolean> {
-  const body = [
-    `${lead.firstName} ${lead.lastName}`,
-    `Phone: ${lead.phone}`,
-    `Email: ${lead.email || "Not provided"}`,
-    `Address: ${lead.address}, ${lead.city}`,
-    `Situation: ${lead.situation}`,
-    `Source: ${lead.source || "lead-capture"}`,
-  ].join("\n");
-
+async function postNtfy(_lead: LeadInput): Promise<boolean> {
   const response = await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
     method: "POST",
     headers: {
-      Title: `New Lead — ${lead.firstName} ${lead.lastName}`,
+      Title: "New lead",
       Priority: "urgent",
-      Tags: "house,bell,rotating_light",
+      Tags: "house,bell",
       "Content-Type": "text/plain",
     },
-    body,
+    body: "New lead, check email",
   });
   return response.ok;
 }

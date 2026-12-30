@@ -1,13 +1,7 @@
 /* ============================================================
    useFormSubmit — Alder Heritage Homes
    Posts form data to Formspree → connor@primeinvestpartners.com
-   Also fires ntfy.sh push notification to Connor's phone.
    On success, redirects to /thank-you for Google Ads conversion tracking.
-
-   NTFY SETUP (free, 2 min):
-   1. Download "ntfy" app (iOS or Android)
-   2. Subscribe to topic: alder-heritage-leads-cv2026
-   3. Every lead will instantly push to your phone
    ============================================================ */
 
 import { useState } from "react";
@@ -16,9 +10,9 @@ import {
   formatLeadAttribution,
   getLeadAttribution,
 } from "@/lib/attribution";
+import { readHoneypot } from "@/lib/honeypot";
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xdaplywz";
-const NTFY_TOPIC = "alder-heritage-leads-cv2026";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
@@ -39,10 +33,9 @@ export function useFormSubmit() {
     const attribution = getLeadAttribution();
     const attributionSummary = formatLeadAttribution(attribution);
     const conversionId = createLeadConversionId();
-    const notifBody = `📍 ${address}\n📞 ${phone}${situation}${timeline}\n📌 Source: ${source}\n🎯 ${attributionSummary}`;
-
     const payload = {
       ...data,
+      company_website: data.company_website || readHoneypot(),
       ...attribution,
       attribution: attributionSummary,
       conversionId,
@@ -67,23 +60,24 @@ export function useFormSubmit() {
       return;
     }
 
-    // Fallback: keep the original browser Formspree + ntfy path if the server is unreachable.
+    if (serverResult && serverResult.status !== 502 && serverResult.status !== 503) {
+      const json = await serverResult.json().catch(() => ({}));
+      setErrorMessage(
+        (json as { error?: string }).error ||
+          "Something went wrong. Please call us at (559) 281-8016."
+      );
+      setState("error");
+      return;
+    }
+
+    // Fallback: email the lead through Formspree if the server path is unreachable.
+    // Do not send lead details to a public notification topic.
     const [formResult] = await Promise.allSettled([
       fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(payload),
       }),
-      fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
-        method: "POST",
-        headers: {
-          "Title": `🏠 New Lead — ${name}`,
-          "Priority": "urgent",
-          "Tags": "house,bell,rotating_light",
-          "Content-Type": "text/plain",
-        },
-        body: notifBody,
-      }).catch(() => null),
     ]);
 
     try {
