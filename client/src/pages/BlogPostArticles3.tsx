@@ -1051,7 +1051,7 @@ const articleChunk3: Record<string, React.ReactNode> = {
       <p>If you have inherited a property in California — regardless of its condition, its history, or the circumstances surrounding it — you have options. You do not have to visit the property. You do not have to clean it out. You do not have to deal with squatters or deferred maintenance on your own.</p>
       <p>A cash sale through a licensed California agent means you can close on your timeline, receive a fair price, and move forward — without ever having to face the hardest parts of the process alone.</p>
       <p>Call Connor directly at <strong>(559) 281-8016</strong>. The conversation is free, confidential, and without any obligation.</p>
-      <p>See also: <a href="/we-buy-houses-clovis">We Buy Houses in Clovis</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property in California</a> · <a href="/blog/selling-house-with-squatters-california">How to Sell a House with Squatters in California</a></p>
+      <p>See also: <a href="/we-buy-houses-clovis">We Buy Houses in Clovis</a> · <a href="/blog">Selling an Inherited Property in California</a> · <a href="/blog/selling-house-with-squatters-california">How to Sell a House with Squatters in California</a></p>
     </div>
   ),
 

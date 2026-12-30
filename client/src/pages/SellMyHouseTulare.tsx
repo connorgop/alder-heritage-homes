@@ -64,7 +64,7 @@ export default function SellMyHouseTulare() {
       relatedLinks={[
         { label: "We Buy Houses Tulare", href: "/we-buy-houses-tulare" },
         { label: "Sell My House Visalia", href: "/sell-my-house-visalia-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />

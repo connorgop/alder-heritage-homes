@@ -84,12 +84,12 @@ export default function SellMyHouseKingsburg() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
                 { label: "Long-term homeowner ready to downsize", href: "/sell-home-retirement-fresno" },
-                { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+                { label: "Probate or inherited property", href: "/probate-homes" },
                 { label: "Foreclosure or pre-foreclosure", href: "/foreclosure-help" },
                 { label: "Divorce — sell and split proceeds", href: "/sell-house-divorce" },
                 { label: "Hoarder house or extreme cleanup", href: "/sell-hoarder-house" },
                 { label: "Home needs major updates", href: "/sell-house-as-is-fresno" },
-                { label: "Vacant or abandoned property", href: "/sell-vacant-house" },
+                { label: "Vacant or abandoned property", href: "/sell-vacant-house-fresno" },
                 { label: "Relocation — sell fast", href: "/sell-house-fast" },
                 { label: "Behind on mortgage payments", href: "/behind-on-mortgage" },
                 { label: "Rental with problem tenants", href: "/sell-rental-property-fresno" },
@@ -171,7 +171,7 @@ export default function SellMyHouseKingsburg() {
         { label: "Sell House Fast Kingsburg CA", href: "/sell-house-fast-kingsburg-ca" },
         { label: "We Buy Houses Kingsburg", href: "/we-buy-houses-kingsburg" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
         { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },

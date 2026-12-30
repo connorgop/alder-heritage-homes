@@ -15,25 +15,36 @@ interface SchemaMarkupProps {
  * Supports any schema.org type.
  */
 export default function SchemaMarkup({ schema, id }: SchemaMarkupProps) {
-  useEffect(() => {
-    const scriptId = `schema-${id}`;
-    // Remove existing script with same id to avoid duplicates on navigation
-    const existing = document.getElementById(scriptId);
-    if (existing) existing.remove();
+  const scriptId = `schema-${id}`;
+  const json = JSON.stringify(schema);
 
-    const script = document.createElement("script");
-    script.id = scriptId;
-    script.type = "application/ld+json";
-    script.text = JSON.stringify(schema);
-    document.head.appendChild(script);
+  useEffect(() => {
+    // Keep a head copy for client-side navigations and drop duplicates.
+    const existing = document.getElementById(scriptId);
+    if (existing && existing.getAttribute("data-ssr") !== "true") existing.remove();
+
+    if (!document.getElementById(scriptId)) {
+      const script = document.createElement("script");
+      script.id = scriptId;
+      script.type = "application/ld+json";
+      script.text = json;
+      document.head.appendChild(script);
+    }
 
     return () => {
       const el = document.getElementById(scriptId);
-      if (el) el.remove();
+      if (el && el.getAttribute("data-ssr") !== "true") el.remove();
     };
-  }, [schema, id]);
+  }, [json, scriptId]);
 
-  return null;
+  return (
+    <script
+      id={scriptId}
+      type="application/ld+json"
+      data-ssr="true"
+      dangerouslySetInnerHTML={{ __html: json }}
+    />
+  );
 }
 
 // ─── Pre-built schema factories ─────────────────────────────────────────────
@@ -50,7 +61,7 @@ export function localBusinessSchema() {
       "Alder Heritage Homes is a licensed California real estate agency (DRE #02219124) that buys houses for cash in Fresno and the Central Valley. We buy homes in any condition — no repairs, no commissions, close in 3 days.",
     url: "https://www.alderheritagehomes.com",
     telephone: "+15592818016",
-    email: "connor@alderheritagehomes.com",
+    email: "connor@primeinvestpartners.com",
     founder: {
       "@type": "Person",
       name: "Connor Morris",
@@ -503,7 +514,7 @@ export function cityLocalBusinessSchema(facts: {
     description: `Direct cash home buyer serving ${facts.name}, ${facts.county}, California. Licensed CA agent (DRE #02219124). Cash offer in 24 hours, close in 3 days. No fees, no wholesalers.`,
     url,
     telephone: "+15592818016",
-    email: "connor@alderheritagehomes.com",
+    email: "connor@primeinvestpartners.com",
     parentOrganization: { "@id": "https://www.alderheritagehomes.com/#business" },
     address: {
       "@type": "PostalAddress",

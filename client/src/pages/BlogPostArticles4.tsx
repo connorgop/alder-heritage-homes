@@ -136,7 +136,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Other common reasons Old Fig Garden sellers choose cash buyers: estate sales where heirs live out of state and want a fast resolution, divorce situations requiring a quick and equitable sale, and long-time owners who want to downsize without the disruption of months of showings.</p>
       <h2>Our Old Fig Garden Cash Offer Process</h2>
       <p>Connor Morris at Alder Heritage Homes has experience purchasing historic properties in Fresno. We understand the unique value and unique challenges of Old Fig Garden homes. Submit your address or call <strong>(559) 281-8016</strong> for a no-obligation cash offer within 24 hours. We can close in as few as 7 days, or on any timeline that works for you.</p>
-      <p>See also: <a href="/fresno-neighborhoods/old-fig-garden">Old Fig Garden Neighborhood Page</a> · <a href="/we-buy-houses-fresno">We Buy Houses Fresno</a> · <a href="/fresno-cash-offer-calculator">Fresno Cash Offer Calculator</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property in California</a></p>
+      <p>See also: <a href="/fresno-neighborhoods/old-fig-garden">Old Fig Garden Neighborhood Page</a> · <a href="/we-buy-houses-fresno">We Buy Houses Fresno</a> · <a href="/fresno-cash-offer-calculator">Fresno Cash Offer Calculator</a> · <a href="/blog">Selling an Inherited Property in California</a></p>
     </div>
   ),
 
@@ -167,7 +167,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes is a licensed California real estate agent (DRE #02219124) who has purchased homes throughout the Visalia area. The process is straightforward: call or submit your address, receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs. You receive the full offer amount at closing.</p>
       <h2>Homes We Buy Near Mooney Blvd</h2>
       <p>We purchase homes in any condition along the Mooney Blvd corridor: original 1960s–1980s kitchens and bathrooms, deferred maintenance, foundation issues, tenant-occupied properties, hoarder situations, fire or water damage, and inherited homes that need full renovation. If you've inherited a Mooney Blvd area property and don't want to manage the renovation process, we can close on your timeline without you ever lifting a hammer.</p>
-      <p>See also: <a href="/visalia-neighborhoods/mooney-blvd">Mooney Blvd Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property in California</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/mooney-blvd">Mooney Blvd Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a> · <a href="/blog">Selling an Inherited Property in California</a></p>
     </div>
   ),
 
@@ -212,7 +212,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout the Dinuba Ave corridor. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no commissions, and no closing costs.</p>
       <h2>Homes We Buy on Dinuba Ave</h2>
       <p>We buy homes in any condition: deferred maintenance, foundation issues, roof problems, tenant-occupied properties, inherited homes, and homes in financial distress. You don't need to do anything to the property before we buy it.</p>
-      <p>See also: <a href="/visalia-neighborhoods/dinuba-ave">Dinuba Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property in California</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/dinuba-ave">Dinuba Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog">Selling an Inherited Property in California</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
     </div>
   ),
 
@@ -257,7 +257,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout the Mineral King area. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs.</p>
       <h2>Homes We Buy in the Mineral King Area</h2>
       <p>We buy original 1950s–1970s homes with deferred maintenance, inherited properties, estate sales, tenant-occupied rentals, and homes in any condition throughout the Mineral King area. No repairs, no cleaning, no staging required before closing.</p>
-      <p>See also: <a href="/visalia-neighborhoods/mineral-king">Mineral King Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property in California</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/mineral-king">Mineral King Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog">Selling an Inherited Property in California</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
     </div>
   ),
 
@@ -289,7 +289,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout East Bakersfield. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs charged to you.</p>
       <h2>Homes We Buy in East Bakersfield</h2>
       <p>We buy homes in any condition in East Bakersfield: early 20th-century craftsman homes with deferred maintenance, post-war bungalows with original systems, inherited properties, tenant-occupied rentals, homes facing foreclosure or tax liens, and properties in any stage of financial distress. No repairs, no cleaning, no staging required.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/east-bakersfield">East Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog/sell-house-fast-bakersfield-ca-guide">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/east-bakersfield">East Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -304,7 +304,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout Oildale. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs.</p>
       <h2>Homes We Buy in Oildale</h2>
       <p>We buy homes in any condition in Oildale: post-war construction with deferred maintenance, inherited properties, homes facing oil-industry-related financial hardship, tenant-occupied rentals, and properties with foundation or structural issues. No repairs or cleaning required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/oildale">Oildale Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog/sell-house-fast-bakersfield-ca-guide">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/oildale">Oildale Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -349,7 +349,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout Kern City. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs.</p>
       <h2>Homes We Buy in Kern City</h2>
       <p>We buy original 1950s–1970s mid-century homes, estate sales, inherited properties, and any Kern City home in any condition. No repairs, no cleaning, no staging required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/kern-city">Kern City Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/kern-city">Kern City Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog">Selling an Inherited Property</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -364,7 +364,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout Southwest Bakersfield. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs.</p>
       <h2>Homes We Buy in Southwest Bakersfield</h2>
       <p>We buy homes in any condition in Southwest Bakersfield: 1960s–1980s ranch homes with deferred maintenance, inherited properties, estate sales, tenant-occupied rentals, and homes in any stage of financial distress. No repairs or cleaning required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/southwest-bakersfield">Southwest Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog/selling-inherited-property-california">Selling an Inherited Property</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/southwest-bakersfield">Southwest Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog">Selling an Inherited Property</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -394,7 +394,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout the Oleander and Sunset neighborhoods. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs.</p>
       <h2>Homes We Buy in Oleander / Sunset</h2>
       <p>We buy mid-century homes with deferred maintenance, estate sales, inherited properties, tenant-occupied rentals, and any home in any condition throughout the Oleander and Sunset neighborhoods. No repairs, no cleaning, no staging required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/oleander-sunset">Oleander / Sunset Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/blog/sell-house-fast-bakersfield-ca-guide">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/oleander-sunset">Oleander / Sunset Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -648,7 +648,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>For inherited properties in good condition with no complications, a traditional listing may yield a higher gross price. However, most inherited properties in Fresno County have some combination of: deferred maintenance, outdated systems, tenant complications, title issues, or family disagreements. A cash sale eliminates all of these complications and closes in 7–14 days after probate is complete.</p>
       <h2>Step 5: Work With a Buyer Who Understands Probate</h2>
       <p>Not all cash buyers understand probate. We have purchased dozens of probate properties throughout Fresno County and work directly with estate attorneys, probate referees, and the court. We can provide a written offer before probate is complete so the family has certainty about the outcome. Call (559) 281-8016 for a free consultation.</p>
-      <p>See also: <a href="/probate-inherited-homes">Probate &amp; Inherited Homes</a> · <a href="/we-buy-houses-fresno">We Buy Houses Fresno</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/probate-homes">Probate &amp; Inherited Homes</a> · <a href="/we-buy-houses-fresno">We Buy Houses Fresno</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
   "sell-house-bad-tenants-california": (

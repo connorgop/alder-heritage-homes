@@ -180,7 +180,7 @@ export default function SellHouseAsIsFresno() {
         { label: "Sell Hoarder House Fresno", href: "/sell-hoarder-house" },
         { label: "Sell House With Mold", href: "/sell-house-mold" },
         { label: "Sell House With Roof Damage", href: "/sell-house-roof-damage" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
       ]}

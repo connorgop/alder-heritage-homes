@@ -68,7 +68,7 @@ export default function SellHouseFastSelma() {
         { label: "We Buy Houses in Sanger", href: "/we-buy-houses-sanger" },
         { label: "Sell House Fast in Fresno", href: "/sell-house-fast-fresno-ca" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
       ]}
     />
   );

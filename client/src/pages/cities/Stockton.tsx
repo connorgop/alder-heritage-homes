@@ -7,7 +7,7 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 import CashOfferForm from "@/components/CashOfferForm";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 const faqs = [
   { q: "Do you actually buy homes in Stockton, CA?", a: "Yes. Connor Morris is the actual buyer — a licensed California real estate agent (DRE #02219124) who purchases with his own capital. Not a wholesaler, not a middleman. His name is on every contract and he closes what he opens." },
   { q: "How fast can you close on a Stockton home?", a: "We can typically close in 5–14 days once we have a signed contract and clear title. We have closed in as few as 5 days for sellers facing imminent foreclosure." },
@@ -95,7 +95,7 @@ export default function Stockton() {
               <div className="p-6 rounded-2xl" style={{ background: "oklch(0.97 0.015 85)", border: "1px solid oklch(0.88 0.02 85)" }}>
                 <h3 className="font-bold mb-4" style={{ fontFamily: "'Lora', serif", color: "oklch(0.22 0.01 60)" }}>Situations We Help With</h3>
                 <ul className="space-y-2">
-                  {[{ label: "Foreclosure Help", href: "/foreclosure-help" },{ label: "Behind on Mortgage", href: "/behind-on-mortgage" },{ label: "Probate / Inherited", href: "/probate-inherited-homes" },{ label: "Divorce Home Sale", href: "/sell-house-divorce" },{ label: "Tired Landlord", href: "/sell-house-with-tenants-fresno" },{ label: "Sell House Fast", href: "/sell-house-fast" }].map((s) => (
+                  {[{ label: "Foreclosure Help", href: "/foreclosure-help" },{ label: "Behind on Mortgage", href: "/behind-on-mortgage" },{ label: "Probate / Inherited", href: "/probate-homes" },{ label: "Divorce Home Sale", href: "/sell-house-divorce" },{ label: "Tired Landlord", href: "/sell-house-with-tenants-fresno" },{ label: "Sell House Fast", href: "/sell-house-fast" }].map((s) => (
                     <li key={s.href}><Link href={s.href} className="flex items-center gap-2 text-sm font-medium" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}><ArrowRight size={13} /> {s.label}</Link></li>
                   ))}
                 </ul>

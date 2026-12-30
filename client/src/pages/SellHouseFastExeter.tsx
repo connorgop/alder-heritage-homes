@@ -127,7 +127,7 @@ We also buy in nearby communities including Porterville, Visalia, Tulare, Lindsa
         { label: "Sell House Fast Porterville CA", href: "/sell-house-fast-porterville-ca" },
         { label: "Tulare County Hub", href: "/tulare-county" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
       ]}
     />

@@ -5,9 +5,9 @@
    Usage: <PageMeta title="..." description="..." path="/..." />
    ============================================================ */
 import { useEffect } from "react";
+import { absoluteCanonical } from "@/lib/canonical";
 
-const BASE_URL = "https://www.alderheritagehomes.com";
-const DEFAULT_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const DEFAULT_IMAGE = "/media/hero-home.webp";
 const SITE_NAME = "Alder Heritage Homes";
 const DEFAULT_DESCRIPTION_SUFFIX = " Get a written cash offer from a licensed Fresno direct buyer. No repairs, commissions, or wholesaling.";
 
@@ -77,22 +77,16 @@ export default function PageMeta({
   type = "website",
   noIndex = false,
 }: PageMetaProps) {
+  const fullTitle = normalizeTitle(title);
+  const metaDescription = normalizeDescription(description);
+  const canonicalUrl = absoluteCanonical(path);
+  const robots = noIndex ? "noindex, nofollow" : "index, follow";
+
   useEffect(() => {
-    const fullTitle = normalizeTitle(title);
-    const metaDescription = normalizeDescription(description);
-    const canonicalUrl = `${BASE_URL}${path}`;
-
-    // <title>
     document.title = fullTitle;
-
-    // Basic meta
     setMeta("description", metaDescription, true);
-    setMeta("robots", noIndex ? "noindex, nofollow" : "index, follow", true);
-
-    // Canonical
+    setMeta("robots", robots, true);
     setCanonical(canonicalUrl);
-
-    // Open Graph
     setMeta("og:title", fullTitle);
     setMeta("og:description", metaDescription);
     setMeta("og:url", canonicalUrl);
@@ -101,13 +95,28 @@ export default function PageMeta({
     setMeta("og:image", image);
     setMeta("og:image:width", "1200");
     setMeta("og:image:height", "630");
-
-    // Twitter Card
     setMeta("twitter:card", "summary_large_image", true);
     setMeta("twitter:title", fullTitle, true);
     setMeta("twitter:description", metaDescription, true);
     setMeta("twitter:image", image, true);
-  }, [title, description, path, image, type, noIndex]);
+  }, [fullTitle, metaDescription, canonicalUrl, image, type, robots]);
 
-  return null;
+  return (
+    <>
+      <title>{fullTitle}</title>
+      <meta name="description" content={metaDescription} />
+      <meta name="robots" content={robots} />
+      <link rel="canonical" href={canonicalUrl} />
+      <meta property="og:title" content={fullTitle} />
+      <meta property="og:description" content={metaDescription} />
+      <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:type" content={type} />
+      <meta property="og:site_name" content={SITE_NAME} />
+      <meta property="og:image" content={image} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={fullTitle} />
+      <meta name="twitter:description" content={metaDescription} />
+      <meta name="twitter:image" content={image} />
+    </>
+  );
 }

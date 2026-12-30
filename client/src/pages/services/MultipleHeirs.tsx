@@ -67,7 +67,7 @@ export default function MultipleHeirs() {
       relatedLinks={[
         { label: "Inherited Deed Was Never Transferred", href: "/sell-inherited-house-deed-not-transferred" },
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Divorce Home Sale", href: "/sell-house-divorce" },
         { label: "Second Mortgage Help", href: "/second-mortgage-help" },
       ]}

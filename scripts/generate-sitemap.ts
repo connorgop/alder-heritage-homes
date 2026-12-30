@@ -33,7 +33,7 @@ const VIDEO_OUTPUT = join(ROOT, "client", "public", "video-sitemap.xml");
 const BASE_URL = "https://www.alderheritagehomes.com";
 
 const EXCLUDE_PREFIXES = ["/admin", "/lp/", "/ads/"];
-const EXCLUDE_EXACT = new Set(["/404"]);
+const EXCLUDE_EXACT = new Set(["/404", "/seo-roadmap", "/site-architecture", "/90-day-roadmap", "/url-structure"]);
 const INDEXABLE_LP_PATHS = new Set([
   "/lp/title-deed-issues",
   "/lp/probate-home-buyer-fresno",
@@ -56,9 +56,9 @@ const VIDEO_ENTRIES = [
     description:
       "Connor Morris explains how Fresno homeowners can verify proof of funds, avoid wholesalers, and confirm they are working with a direct cash buyer.",
     thumbnail:
-      "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/alder-yard-sign_ffeaeadb.webp",
+      "/media/yard-sign.webp",
     content:
-      "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-ad-video_ba6eba0e.mp4",
+      "/media/connor-ad.mp4",
     publicationDate: "2026-05-28",
     durationSeconds: 62,
   },
@@ -74,6 +74,10 @@ function parseImports(appSource: string): Map<string, string> {
     if (!name) continue;
     if (!path.startsWith(".")) continue;
     map.set(name, path);
+  }
+  const lazyRe = /const\s+(\w+)\s*=\s*lazy\(\(\)\s*=>\s*import\(["']([^"']+)["']\)\)/g;
+  for (const m of appSource.matchAll(lazyRe)) {
+    map.set(m[1], m[2]);
   }
   return map;
 }

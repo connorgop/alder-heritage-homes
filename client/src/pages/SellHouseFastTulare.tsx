@@ -81,8 +81,8 @@ export default function SellHouseFastTulare() {
         { label: "We Buy Houses in Visalia", href: "/we-buy-houses-visalia" },
         { label: "Sell House Fast in Visalia", href: "/sell-house-fast-visalia-ca" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
-        { label: "Sell House As-Is", href: "/sell-house-as-is" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
+        { label: "Sell House As-Is", href: "/sell-house-as-is-fresno" },
         { label: "All Situations", href: "/sell-my-house" },
       ]}    />
   );

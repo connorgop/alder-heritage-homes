@@ -102,7 +102,7 @@ export default function SellHouseFastMerced() {
         { label: "Sell House Fast Modesto CA", href: "/sell-house-fast-modesto-ca" },
         { label: "Sell House Fast Stockton CA", href: "/sell-house-fast-stockton-ca" },
         { label: "Sell House Fast Turlock CA", href: "/sell-my-house-turlock-ca" },
-        { label: "Merced Probate Properties", href: "/probate-real-estate" },
+        { label: "Merced Probate Properties", href: "/probate-real-estate-fresno" },
       ]}
     />
   );

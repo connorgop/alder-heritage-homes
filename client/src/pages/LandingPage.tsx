@@ -11,7 +11,7 @@ import SchemaMarkup, { localBusinessSchema } from "@/components/SchemaMarkup";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 const TRUST_BADGES = [
   { icon: Shield, text: "Licensed CA Buyer · DRE #02219124" },

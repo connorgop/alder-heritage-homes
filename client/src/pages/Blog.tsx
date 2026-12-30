@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { ArrowRight, Clock } from "lucide-react";
 import PageMeta from "@/components/PageMeta";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 export type BlogPostEntry = {
   slug: string;
@@ -109,7 +109,7 @@ const _blogPostsRaw = [
     category: "Rent-Back",
     date: "March 15, 2025",
     readTime: "6 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-inherited-house-fresno-probate",
@@ -118,7 +118,7 @@ const _blogPostsRaw = [
     category: "Probate",
     date: "March 5, 2025",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "behind-on-mortgage-options-california",
@@ -145,7 +145,7 @@ const _blogPostsRaw = [
     category: "Fast Sale",
     date: "January 28, 2025",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "probate-process-california-real-estate",
@@ -154,7 +154,7 @@ const _blogPostsRaw = [
     category: "Probate",
     date: "January 15, 2025",
     readTime: "10 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "probate-process-fresno-sell-house-guide",
@@ -163,7 +163,7 @@ const _blogPostsRaw = [
     category: "Probate",
     date: "April 2, 2026",
     readTime: "11 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "sell-hoarder-house-fresno-no-cleanout",
@@ -172,7 +172,7 @@ const _blogPostsRaw = [
     category: "Selling Tips",
     date: "April 2, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "dont-get-wholesaled-fresno-cash-buyer-warning",
@@ -181,7 +181,7 @@ const _blogPostsRaw = [
     category: "Consumer Warning",
     date: "April 2, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "dont-hire-friend-family-realtor-fresno",
@@ -208,7 +208,7 @@ const _blogPostsRaw = [
     category: "Property Security",
     date: "April 2, 2026",
     readTime: "6 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-bakersfield-cash-buyer-guide",
@@ -217,7 +217,7 @@ const _blogPostsRaw = [
     category: "Bakersfield",
     date: "April 2, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "arm-adjustable-rate-mortgage-options-california",
@@ -235,7 +235,7 @@ const _blogPostsRaw = [
     category: "Northern Valley",
     date: "April 2, 2026",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "probate-home-sale-merced-madera-tulare",
@@ -244,7 +244,7 @@ const _blogPostsRaw = [
     category: "Probate",
     date: "April 2, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "sell-hoarder-house-fresno",
@@ -253,7 +253,7 @@ const _blogPostsRaw = [
     category: "Property Condition",
     date: "April 3, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-mold-fresno",
@@ -262,7 +262,7 @@ const _blogPostsRaw = [
     category: "Property Condition",
     date: "April 3, 2026",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-squatter-fresno",
@@ -271,7 +271,7 @@ const _blogPostsRaw = [
     category: "Property Condition",
     date: "April 3, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-fire-damaged-house-fresno",
@@ -280,7 +280,7 @@ const _blogPostsRaw = [
     category: "Property Condition",
     date: "April 3, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-bad-tenants-fresno",
@@ -298,7 +298,7 @@ const _blogPostsRaw = [
     category: "Property Condition",
     date: "April 3, 2026",
     readTime: "7 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "nas-lemoore-pcs-sell-house-fast",
@@ -307,7 +307,7 @@ const _blogPostsRaw = [
     category: "Military",
     date: "April 3, 2026",
     readTime: "6 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "illinois-ave-fresno-flip-story",
@@ -316,7 +316,7 @@ const _blogPostsRaw = [
     category: "Real Deals",
     date: "April 3, 2026",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   // ── BOOMER / SENIOR SELLER CLUSTER ──────────────────────────────────────
   {
@@ -1121,7 +1121,7 @@ const _blogPostsRaw = [
     category: "Probate & Inherited",
     date: "April 4, 2026",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "are-you-ready-to-be-a-landlord-fresno",
@@ -1166,7 +1166,7 @@ const _blogPostsRaw = [
     category: "Fast Sale",
     date: "April 4, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-mold-fresno-california",
@@ -1211,7 +1211,7 @@ const _blogPostsRaw = [
     category: "Probate & Inherited",
     date: "April 4, 2026",
     readTime: "8 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "fresno-neighborhoods-to-sell-house-fast",
@@ -1672,7 +1672,7 @@ const _blogPostsRaw = [
     category: "City Guides",
     date: "2026-04-05",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-fast-south-stockton",
@@ -1681,7 +1681,7 @@ const _blogPostsRaw = [
     category: "City Guides",
     date: "2026-04-05",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-fast-north-modesto",
@@ -1690,7 +1690,7 @@ const _blogPostsRaw = [
     category: "City Guides",
     date: "2026-04-05",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-fast-ceres-ca",
@@ -1699,7 +1699,7 @@ const _blogPostsRaw = [
     category: "City Guides",
     date: "2026-04-05",
     readTime: "5 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "how-to-sell-house-with-code-violations-california",
@@ -1708,7 +1708,7 @@ const _blogPostsRaw = [
     category: "Seller Guides",
     date: "2026-04-05",
     readTime: "9 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "selling-house-during-divorce-california-2026",
@@ -1726,7 +1726,7 @@ const _blogPostsRaw = [
     category: "City Guides",
     date: "2026-04-05",
     readTime: "6 min read",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp",
+    image: "/media/hero-home.webp",
   },
   {
     slug: "sell-house-fast-reedley-ca",
@@ -2699,7 +2699,7 @@ const _blogPostsRaw = [
     date: "April 13, 2026",
     readTime: "10 min read",
     category: "Probate",
-    image: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/probate-home-ZeanN6iaQ9xcreUKU8kCg3.webp",
+    image: "/media/probate-home.webp",
   },
   {
     slug: "sell-house-during-divorce-california",

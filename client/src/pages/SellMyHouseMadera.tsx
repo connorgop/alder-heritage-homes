@@ -85,12 +85,12 @@ export default function SellMyHouseMadera() {
               {[
                 { label: "Foreclosure or pre-foreclosure", href: "/foreclosure-help" },
                 { label: "Behind on mortgage payments", href: "/behind-on-mortgage" },
-                { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+                { label: "Probate or inherited property", href: "/probate-homes" },
                 { label: "Divorce — sell and split proceeds", href: "/sell-house-divorce" },
                 { label: "Multi-generational family home", href: "/sell-parents-house-fresno" },
                 { label: "Agricultural or rural property", href: "/sell-my-house" },
                 { label: "Hoarder house or extreme cleanup", href: "/sell-hoarder-house" },
-                { label: "Vacant or abandoned property", href: "/sell-vacant-house" },
+                { label: "Vacant or abandoned property", href: "/sell-vacant-house-fresno" },
                 { label: "Relocation — sell fast", href: "/sell-house-fast" },
                 { label: "Rental with problem tenants", href: "/sell-rental-property-fresno" },
               ].map(({ label, href }) => (
@@ -175,9 +175,9 @@ export default function SellMyHouseMadera() {
         { label: "Sell House Fast Madera CA", href: "/sell-house-fast-madera-ca" },
         { label: "We Buy Houses Madera", href: "/we-buy-houses-madera" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Madera County Hub", href: "/madera-county" },
+        { label: "Madera County Hub", href: "/we-buy-houses-madera" },
         { label: "Sell Hoarder House", href: "/sell-hoarder-house" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },
       ]}

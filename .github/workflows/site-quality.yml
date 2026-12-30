@@ -45,6 +45,8 @@ jobs:
 
       - name: SEO audit
         run: pnpm audit-seo
+        env:
+          CI: true
 
       - name: Upload SEO report
         if: always()

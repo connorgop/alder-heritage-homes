@@ -114,7 +114,7 @@ export default function SellMyHouseStockton() {
       relatedLinks={[
         { label: "We Buy Houses Stockton", href: "/we-buy-houses-stockton" },
         { label: "Sell House Fast Stockton", href: "/sell-house-fast-stockton-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
         { label: "Don't Get Wholesaled", href: "/dont-get-wholesaled" },
       ]}

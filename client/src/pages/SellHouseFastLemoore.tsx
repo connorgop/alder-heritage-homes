@@ -90,7 +90,7 @@ export default function SellHouseFastLemoore() {
         { label: "Sell House Fast Hanford CA", href: "/sell-house-fast-hanford-ca" },
         { label: "Kings County Hub", href: "/kings-county" },
         { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
-        { label: "Military PCS Home Sale", href: "/military-pcs" },
+        { label: "Military PCS Home Sale", href: "/military-pcs-sell-house" },
         { label: "We Buy Houses Lemoore", href: "/sell-my-house-lemoore-ca" },
       ]}
     />

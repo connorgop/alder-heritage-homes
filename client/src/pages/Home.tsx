@@ -4,10 +4,12 @@ import { CheckCircle2, Clock, DollarSign, AlertCircle, Award, Phone, Shield, Arr
 import { Link } from 'wouter';
 import { trpc } from '@/lib/trpc';
 import CashOfferForm from '@/components/CashOfferForm';
+import PageMeta from '@/components/PageMeta';
+import SchemaMarkup from '@/components/SchemaMarkup';
 
 const CONNOR_HUG_URL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-hug-seller_2e91e0b5.webp';
-const YARD_SIGN_URL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/alder-yard-sign_ffeaeadb.webp';
-const CONNOR_VIDEO_URL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-ad-video_ba6eba0e.mp4';
+const YARD_SIGN_URL = '/media/yard-sign.webp';
+const CONNOR_VIDEO_URL = '/media/connor-ad.mp4';
 
 const faqs = [
   {
@@ -312,7 +314,7 @@ export default function Home() {
       description: 'Licensed cash home buyer in Fresno, Clovis, and Central Valley. We buy houses fast - 24-hour cash offers, 3-day close, no fees. Specializing in probate homes, inherited properties, and distressed sales.',
       url: 'https://www.alderheritagehomes.com',
       telephone: '+15592818016',
-      email: 'connor@alderheritagehomes.com',
+      email: 'connor@primeinvestpartners.com',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Fresno, CA',
@@ -351,6 +353,25 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white font-sans">
+      <PageMeta
+        title="Fresno Cash Home Buyer & Real Estate Agent | Alder Heritage Homes"
+        description="Connor Morris is a licensed Fresno real estate agent and local investor. Compare a cash offer, listing option, or as-is sale. No wholesalers. DRE #02219124."
+        path="/"
+      />
+      <SchemaMarkup
+        id="homepage-local-business"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "@id": "https://www.alderheritagehomes.com",
+          name: "Alder Heritage Homes",
+          image: CONNOR_HUG_URL,
+          description: "Licensed cash home buyer in Fresno, Clovis, and Central Valley. We buy houses fast - 24-hour cash offers, 3-day close, no fees. Specializing in probate homes, inherited properties, and distressed sales.",
+          url: "https://www.alderheritagehomes.com",
+          telephone: "+15592818016",
+          email: "connor@primeinvestpartners.com",
+        }}
+      />
 
       {/* ── STICKY NAV ── */}
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-md' : 'bg-transparent'}`}>
@@ -652,6 +673,7 @@ export default function Home() {
                 src={CONNOR_VIDEO_URL}
                 controls
                 playsInline
+                preload="none"
                 className="w-full h-auto"
                 poster={YARD_SIGN_URL}
               />
@@ -907,7 +929,8 @@ export default function Home() {
               <h4 className="text-white font-bold mb-3">Contact</h4>
               <div className="space-y-2 text-sm">
                 <div><a href="tel:+15592818016" className="hover:text-orange-400 transition-colors">(559) 281-8016</a></div>
-                <div><a href="mailto:connor@alderheritagehomes.com" className="hover:text-orange-400 transition-colors">connor@alderheritagehomes.com</a></div>
+                <div><a href="mailto:connor@primeinvestpartners.com" className="hover:text-orange-400 transition-colors">connor@primeinvestpartners.com</a></div>
+                <div><a href="mailto:connor@heritagecapcollective.com" className="hover:text-orange-400 transition-colors">connor@heritagecapcollective.com</a></div>
                 <div>Fresno, CA 93650</div>
               </div>
             </div>

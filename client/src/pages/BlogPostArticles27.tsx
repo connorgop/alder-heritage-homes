@@ -26,7 +26,7 @@ const BlogPostArticles27: Record<string, React.ReactNode> = {
       <p><strong>Homes needing major repairs.</strong> Foundation issues, roof damage, outdated electrical — we buy as-is and handle repairs after purchase.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Merced property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Merced property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout Merced County?</strong> Yes. We buy in Merced, Atwater, Livingston, Los Banos, and all surrounding communities.</p>
@@ -54,7 +54,7 @@ const BlogPostArticles27: Record<string, React.ReactNode> = {
       <p><strong>Foreclosure situations.</strong> If you've received a Notice of Default, a cash sale can stop the foreclosure clock.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Modesto property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Modesto property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout Stanislaus County?</strong> Yes. We buy in Modesto, Turlock, Ceres, Riverbank, Oakdale, and all surrounding communities.</p>
@@ -82,7 +82,7 @@ const BlogPostArticles27: Record<string, React.ReactNode> = {
       <p><strong>Homes needing major repairs.</strong> We buy as-is and handle repairs after purchase.</p>
 
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Stockton property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Stockton property, explain your options honestly, and provide a written cash offer within 24 hours.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes throughout San Joaquin County?</strong> Yes. We buy in Stockton, Lodi, Tracy, Manteca, Ripon, and all surrounding communities.</p>
@@ -190,7 +190,7 @@ const BlogPostArticles27: Record<string, React.ReactNode> = {
 
       <h3>How to Get an Honest Comparison</h3>
       <p>The best way to evaluate a cash offer is to get a Broker Opinion of Value — a professional assessment of what your home would sell for on the open market — and then run the math yourself. At Alder Heritage Homes, we provide a free BOV with every cash offer so you can make a fully informed decision.</p>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll provide both numbers — the cash offer and the estimated net from a traditional listing — and let you decide which path makes sense for your situation.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll provide both numbers — the cash offer and the estimated net from a traditional listing — and let you decide which path makes sense for your situation.</p>
 
       <h3>Frequently Asked Questions</h3>
       <p><strong>Is a cash offer always lower than a listing price?</strong> The cash offer is typically lower than the listing price, but the net proceeds after all costs are often comparable — and sometimes higher for distressed properties.</p>

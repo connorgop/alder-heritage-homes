@@ -7,7 +7,7 @@ import ServicePage from "@/components/ServicePage";
 
 export default function SellMyHouseSanger() {
   const problemLinks = [
-    { label: "Probate or inherited house", href: "/probate-inherited-homes" },
+    { label: "Probate or inherited house", href: "/probate-homes" },
     { label: "Title, deed, or lien issue", href: "/sell-house-title-issues-fresno" },
     { label: "Behind on payments or foreclosure", href: "/foreclosure-help" },
     { label: "Tenants or tired landlord", href: "/sell-house-with-tenants-fresno" },
@@ -114,7 +114,7 @@ export default function SellMyHouseSanger() {
         { label: "Sell My House Selma", href: "/sell-my-house-selma-ca" },
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
         { label: "Sell House With Squatters", href: "/sell-house-with-squatters-fresno" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
       ]}
     />
   );

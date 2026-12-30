@@ -43,7 +43,7 @@ const BlogPostArticles23: Record<string, React.ReactNode> = {
 
       <h3>Getting Started</h3>
       <p>If you have a probate property in Fresno, Madera, Tulare, Kings, or Kern County, call Connor at {PHONE}. He'll review your situation, explain your options, and provide a written cash offer within 24 hours of a walkthrough. No pressure, no obligation — just a clear picture of what your options are and what the property is worth.</p>
-      <p>For more on the probate process in California, read our detailed guide: <a href="/blog/probate-real-estate-fresno" style={{color:"oklch(0.55 0.13 42)"}}>The California Probate Process for Real Estate</a>. You can also learn about <a href="/probate-inherited-homes" style={{color:"oklch(0.55 0.13 42)"}}>selling inherited property in Fresno</a> or get a free cash offer by visiting our <a href="/we-buy-houses-fresno" style={{color:"oklch(0.55 0.13 42)"}}>Fresno home buying page</a>.</p>
+      <p>For more on the probate process in California, read our detailed guide: <a href="/blog/probate-real-estate-fresno" style={{color:"oklch(0.55 0.13 42)"}}>The California Probate Process for Real Estate</a>. You can also learn about <a href="/probate-homes" style={{color:"oklch(0.55 0.13 42)"}}>selling inherited property in Fresno</a> or get a free cash offer by visiting our <a href="/we-buy-houses-fresno" style={{color:"oklch(0.55 0.13 42)"}}>Fresno home buying page</a>.</p>
     </div>
   ),
 

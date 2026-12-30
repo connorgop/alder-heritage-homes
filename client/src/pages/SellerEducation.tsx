@@ -256,7 +256,7 @@ export default function SellerEducation() {
               <a href={PHONE_HREF} className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-white text-sm" style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                 <Phone size={15} /> Talk to Connor — {PHONE}
               </a>
-              <Link href="/get-offer" className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm" style={{ background: "oklch(0.28 0.02 60)", color: "white", border: "1px solid oklch(0.38 0.02 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
+              <Link href="/contact" className="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm" style={{ background: "oklch(0.28 0.02 60)", color: "white", border: "1px solid oklch(0.38 0.02 60)", fontFamily: "'Nunito Sans', sans-serif" }}>
                 Get a Free Cash Offer <ArrowRight size={15} />
               </Link>
             </div>
@@ -368,7 +368,7 @@ export default function SellerEducation() {
                     <a href={PHONE_HREF} className="flex items-center justify-center gap-2 w-full py-3 rounded-lg font-semibold text-white text-sm" style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                       <Phone size={15} /> {PHONE}
                     </a>
-                    <Link href="/get-offer" className="flex items-center justify-center gap-2 w-full py-3 rounded-lg font-semibold text-sm" style={{ background: "oklch(0.30 0.02 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
+                    <Link href="/contact" className="flex items-center justify-center gap-2 w-full py-3 rounded-lg font-semibold text-sm" style={{ background: "oklch(0.30 0.02 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
                       Get My Cash Offer <ArrowRight size={15} />
                     </Link>
                   </div>
@@ -442,7 +442,7 @@ export default function SellerEducation() {
               <a href={PHONE_HREF} className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-white" style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                 <Phone size={16} /> {PHONE}
               </a>
-              <Link href="/get-offer" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold" style={{ background: "oklch(0.22 0.01 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
+              <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold" style={{ background: "oklch(0.22 0.01 60)", color: "white", fontFamily: "'Nunito Sans', sans-serif" }}>
                 Get My Free Cash Offer <ArrowRight size={16} />
               </Link>
             </div>

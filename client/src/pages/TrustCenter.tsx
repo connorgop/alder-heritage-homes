@@ -47,7 +47,7 @@ const situations = [
   { label: "Multiple heirs or co-owner dispute", href: "/sell-house-multiple-heirs-fresno" },
   { label: "Unpaid property taxes", href: "/sell-house-unpaid-property-taxes-fresno" },
   { label: "Tax liens", href: "/sell-house-tax-liens-fresno" },
-  { label: "Probate or inherited house", href: "/probate-inherited-homes" },
+  { label: "Probate or inherited house", href: "/probate-homes" },
   { label: "Foreclosure deadline", href: "/foreclosure-help" },
   { label: "Wholesaler second opinion", href: "/dont-get-wholesaled" },
   { label: "Seller protection checklist", href: "/seller-protection-checklist" },

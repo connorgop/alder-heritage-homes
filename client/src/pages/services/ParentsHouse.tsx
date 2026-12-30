@@ -109,8 +109,8 @@ export default function ParentsHouse() {
       ctaTitle="Selling Your Parents' Fresno Home? We Can Help."
       ctaBody="Get a fair cash offer and a third-party broker opinion within 48 hours. No pressure, no obligation — just clarity on your options."
       relatedLinks={[
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
-        { label: "Sell House With Contents Included", href: "/sell-house-hoarder-estate" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
+        { label: "Sell House With Contents Included", href: "/sell-hoarder-house" },
         { label: "Sell Your House Fast", href: "/sell-house-fast" },
         { label: "Why We're Different", href: "/why-choose-us" },
       ]}

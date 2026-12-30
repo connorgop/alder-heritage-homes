@@ -50,7 +50,7 @@ export default function ForProbateAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> Call Connor: (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>
@@ -116,7 +116,7 @@ export default function ForProbateAttorneys() {
           <div className="space-y-6">
             {[
               { step: "1", title: "You Identify a Client Who Needs to Sell", desc: "Your client has inherited a property and wants a fast, clean sale — no listing, no showings, no waiting." },
-              { step: "2", title: "You Make a Simple Introduction", desc: "Call or text me directly at (559) 281-8016, or email connor@alderheritagehomes.com. A brief introduction is all I need." },
+              { step: "2", title: "You Make a Simple Introduction", desc: "Call or text me directly at (559) 281-8016, or email connor@primeinvestpartners.com. A brief introduction is all I need." },
               { step: "3", title: "I Contact Your Client Within Hours", desc: "I'll reach out to your client promptly, review the property details, and provide a written cash offer within 24 hours." },
               { step: "4", title: "We Close on the Estate's Timeline", desc: "Whether the court requires 30 days or the heirs want to close in 3 days, I accommodate the schedule. You stay informed throughout." },
             ].map((item) => (
@@ -184,8 +184,8 @@ export default function ForProbateAttorneys() {
                 <a href="tel:5592818016" className="flex items-center justify-center gap-2 text-lg font-semibold text-orange-600 hover:text-orange-700">
                   <Phone className="w-5 h-5" /> (559) 281-8016
                 </a>
-                <a href="mailto:connor@alderheritagehomes.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
-                  <Mail className="w-4 h-4" /> connor@alderheritagehomes.com
+                <a href="mailto:connor@primeinvestpartners.com" className="flex items-center justify-center gap-2 text-gray-700 hover:text-gray-900">
+                  <Mail className="w-4 h-4" /> connor@primeinvestpartners.com
                 </a>
               </div>
               <p className="text-sm text-gray-600 mb-4">
@@ -250,7 +250,7 @@ export default function ForProbateAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>

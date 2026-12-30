@@ -258,6 +258,7 @@ export default function SiteArchitecture() {
         title="Site Architecture — Alder Heritage Homes SEO Structure"
         description="Complete site architecture for Alder Heritage Homes: exact URL structure, page types, silo organization, and internal linking plan for maximum SEO authority."
         path="/site-architecture"
+        noIndex
       />
 
       {/* Hero */}

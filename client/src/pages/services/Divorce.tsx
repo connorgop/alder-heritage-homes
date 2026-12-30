@@ -98,12 +98,12 @@ export default function Divorce() {
       ctaBody="One call, one offer, one closing. Let's get both of you to the other side of this. Call (559) 281-8016 or submit your address below for a confidential cash offer."
       relatedLinks={[
         { href: "/sell-house-fast-fresno", label: "Sell House Fast Fresno" },
-        { href: "/probate-inherited-homes", label: "Probate & Inherited Homes" },
+        { href: "/probate-homes", label: "Probate & Inherited Homes" },
         { href: "/blog/sell-house-divorce-california-guide", label: "Divorce Home Sale Guide" },
         { href: "/blog/how-to-read-a-cash-offer-california", label: "How to Read a Cash Offer" },
       ]}
       metaDescription="Selling your Fresno home during a divorce? Alder Heritage Homes buys homes fast for cash — no repairs, no showings, close in 7 days. Licensed CA agent DRE #02219124. Call (559) 281-8016."
-      slug="sell-house-divorce-fresno"
+      slug="/sell-house-divorce"
     />
   );
 }

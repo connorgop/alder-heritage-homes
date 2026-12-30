@@ -80,7 +80,7 @@ const BlogPostArticles25: Record<string, React.ReactNode> = {
       <h3>How We Help Fresno Heirs</h3>
       <p>We've purchased multiple inherited properties in Fresno and the Central Valley. We understand the probate process, work with estate attorneys, and can close on your timeline — whether that's 2 weeks or 6 months. We buy as-is, so you don't need to clean out the house, make repairs, or manage showings.</p>
       <p>We'll also be honest with you: if listing with an agent would net your estate significantly more money, we'll tell you. Our goal is your best outcome, not just our next deal.</p>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. We'll assess the property, explain your options, and give you a written offer within 24 hours — no obligation.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. We'll assess the property, explain your options, and give you a written offer within 24 hours — no obligation.</p>
       <h3>Frequently Asked Questions</h3>
       <p><strong>Can you buy a house that's still in probate?</strong> Yes. We can make an offer now and close after probate is complete. We'll work with your estate attorney to coordinate the timeline.</p>
       <p><strong>What if there are multiple heirs who can't agree?</strong> We've navigated this before. We can work with all parties separately and structure the transaction to accommodate different timelines and needs. In some cases, a partition action may be necessary — we can refer you to an attorney who handles these.</p>
@@ -108,7 +108,7 @@ const BlogPostArticles25: Record<string, React.ReactNode> = {
       <p><strong>Homes needing major repairs.</strong> Foundation issues, roof damage, outdated electrical — we buy as-is and handle repairs after purchase.</p>
       <p><strong>Vacant properties.</strong> Vacant homes are a liability — vandalism, squatters, insurance complications. We can close quickly and take the property off your hands.</p>
       <h3>Getting Started</h3>
-      <p>Call Connor at {PHONE} or <a href="/get-offer">request a written offer online</a>. He'll assess your Porterville property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Tulare County agent.</p>
+      <p>Call Connor at {PHONE} or <a href="/contact">request a written offer online</a>. He'll assess your Porterville property, explain your options honestly, and provide a written cash offer within 24 hours. If listing with an agent would genuinely net you more money, he'll tell you — and refer you to a top-producing Tulare County agent.</p>
       <h3>Frequently Asked Questions</h3>
       <p><strong>Do you buy homes in all Porterville neighborhoods?</strong> Yes. We buy throughout Porterville, including older neighborhoods, newer subdivisions, and rural properties on the city's outskirts.</p>
       <p><strong>How fast can you close?</strong> Typically 14–21 days. For straightforward transactions with clear title, sometimes faster.</p>

@@ -4,7 +4,8 @@
    Sticky mobile phone bar added for conversion optimization
    ============================================================ */
 import { useState, useEffect } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
+import { normalizePath } from "@/lib/canonical";
 import Layout from "@/components/Layout";
 import { Phone, ArrowRight, CheckCircle2 } from "lucide-react";
 import VacantPropertyBanner from "@/components/VacantPropertyBanner";
@@ -56,8 +57,8 @@ function detectCitySlug(pageSlug?: string): string | undefined {
   return findCityFactsInPath(cleaned)?.slug;
 }
 
-const PROOF_VIDEO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-ad-video_ba6eba0e.mp4";
-const PROOF_VIDEO_POSTER = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/alder-yard-sign_ffeaeadb.webp";
+const PROOF_VIDEO_URL = "/media/connor-ad.mp4";
+const PROOF_VIDEO_POSTER = "/media/yard-sign.webp";
 
 interface ServicePageProps {
   badge: string;
@@ -132,7 +133,8 @@ export default function ServicePage({
   }, []);
 
   const faqId = title.toLowerCase().replace(/[^a-z0-9]/g, "-").slice(0, 40);
-  const canonicalPath = slug || `/${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+  const [location] = useLocation();
+  const canonicalPath = normalizePath(slug || location);
   const metaDesc = metaDescription || `${subtitle} Get a fair cash offer in 24 hours. No repairs, no commissions. Licensed CA buyer DRE #02219124.`;
   const schemaId = canonicalPath.replace(/[^a-z0-9]/gi, "-").replace(/^-|-$/g, "").slice(0, 64) || "service-page";
 
@@ -205,7 +207,7 @@ export default function ServicePage({
       {/* Hero */}
       <section className="relative py-24 overflow-hidden" style={{ background: "oklch(0.22 0.01 60)" }}>
         <div className="absolute inset-0">
-          <img src={heroImage} alt={heroImageAlt} className="w-full h-full object-cover opacity-25" />
+          <img src={heroImage} alt={heroImageAlt} className="w-full h-full object-cover opacity-25" fetchPriority="high" />
           <div className="absolute inset-0" style={{ background: "linear-gradient(to right, oklch(0.22 0.01 60 / 0.95) 40%, oklch(0.22 0.01 60 / 0.6) 100%)" }} />
         </div>
         <div className="container relative z-10">

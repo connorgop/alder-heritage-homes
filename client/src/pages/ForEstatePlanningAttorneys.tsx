@@ -50,7 +50,7 @@ export default function ForEstatePlanningAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> Call Connor: (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-slate-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>
@@ -218,9 +218,9 @@ export default function ForEstatePlanningAttorneys() {
                     <Phone className="w-4 h-4 mr-2" /> (559) 281-8016
                   </Button>
                 </a>
-                <a href="mailto:connor@alderheritagehomes.com">
+                <a href="mailto:connor@primeinvestpartners.com">
                   <Button variant="outline">
-                    <Mail className="w-4 h-4 mr-2" /> connor@alderheritagehomes.com
+                    <Mail className="w-4 h-4 mr-2" /> connor@primeinvestpartners.com
                   </Button>
                 </a>
               </div>
@@ -312,7 +312,7 @@ export default function ForEstatePlanningAttorneys() {
                 <Phone className="w-4 h-4 mr-2" /> Call (559) 281-8016
               </Button>
             </a>
-            <a href="mailto:connor@alderheritagehomes.com">
+            <a href="mailto:connor@primeinvestpartners.com">
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-orange-700 font-semibold px-8">
                 <Mail className="w-4 h-4 mr-2" /> Email Connor
               </Button>

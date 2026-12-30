@@ -3,7 +3,7 @@
    "we buy houses Fresno", "cash home buyer Fresno" */
 import AdsLandingPage from "@/components/AdsLandingPage";
 import { Shield, Clock, Award } from "lucide-react";
-const HERO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO = "/media/hero-home.webp";
 export default function SellFastAd() {
   return (
     <AdsLandingPage

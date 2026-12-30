@@ -116,7 +116,7 @@ export default function TaxLiens() {
       ctaBody="Don't let back taxes cost you your home. Call (559) 281-8016 or submit your address below for a free, no-obligation cash offer within 24 hours. We handle the tax lien payoff through escrow."
       relatedLinks={[
         { label: "Code Violations — Sell As-Is", href: "/sell-house-code-violations-fresno" },
-        { label: "Foreclosure Help", href: "/sell-house-foreclosure" },
+        { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Sell Inherited Property Fresno", href: "/sell-inherited-property-fresno" },
         { label: "Probate Home Sale", href: "/california-probate-home-sale" },
         { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },

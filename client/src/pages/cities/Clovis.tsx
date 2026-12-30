@@ -40,7 +40,7 @@ const neighborhoods = [
 
 const situations = [
   { icon: Clock, label: "Facing Foreclosure", href: "/foreclosure-help", desc: "We close before the auction date and protect your credit." },
-  { icon: Home, label: "Inherited a Home", href: "/probate-inherited-homes", desc: "Probate, trust, or direct inheritance — we handle the complexity." },
+  { icon: Home, label: "Inherited a Home", href: "/probate-homes", desc: "Probate, trust, or direct inheritance — we handle the complexity." },
   { icon: DollarSign, label: "Behind on Mortgage", href: "/behind-on-mortgage", desc: "Stop the calls and letters. We pay off your balance at closing." },
   { icon: Shield, label: "Tired Landlord", href: "/sell-house-with-tenants-fresno", desc: "Sell your rental with tenants in place. No evictions required." },
   { icon: MapPin, label: "Relocating Fast", href: "/sell-house-fast", desc: "Job transfer, military PCS, or life change — we close on your schedule." },
@@ -354,7 +354,7 @@ export default function ClovisPage() {
                 { label: "Sell My House Fast Clovis CA", href: "/sell-house-fast-clovis-ca" },
                 { label: "Sell My House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
                 { label: "Stop Foreclosure in California", href: "/foreclosure-help" },
-                { label: "Sell an Inherited Home in Fresno", href: "/probate-inherited-homes" },
+                { label: "Sell an Inherited Home in Fresno", href: "/probate-homes" },
                 { label: "Sell a House in Divorce", href: "/sell-house-divorce" },
                 { label: "Sell a House With Tenants", href: "/sell-house-with-tenants-fresno" },
                 { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

@@ -76,7 +76,7 @@ export default function SellHouseFastKerman() {
         { label: "Fresno County Cash Buyer", href: "/fresno-county" },
         { label: "Title Issues Help", href: "/sell-house-title-issues-fresno" },
         { label: "Unpaid Property Taxes", href: "/sell-house-unpaid-property-taxes-fresno" },
-        { label: "Inherited Property", href: "/probate-inherited-homes" }
+        { label: "Inherited Property", href: "/probate-homes" }
       ]}
     />
   );

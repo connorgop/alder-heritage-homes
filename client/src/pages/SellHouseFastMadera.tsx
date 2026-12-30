@@ -124,9 +124,9 @@ export default function SellHouseFastMadera() {
         { label: "Sell House Fast — Clovis", href: "/sell-house-fast-clovis-ca" },
         { label: "Sell House Fast — Visalia", href: "/sell-house-fast-visalia-ca" },
         { label: "Sell House Fast — Bakersfield", href: "/sell-house-fast-bakersfield-ca" },
-        { label: "Madera City Page", href: "/madera" },
+        { label: "Madera City Page", href: "/we-buy-houses-madera" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Probate Real Estate Fresno", href: "/probate-real-estate-fresno" },
         { label: "Sell My House — All Options", href: "/sell-my-house" },
       ]}

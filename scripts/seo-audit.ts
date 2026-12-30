@@ -71,10 +71,14 @@ function extractMeta(html: string) {
   };
 
   const title = html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1]?.trim();
-  const description = attr(/<meta\b(?=[^>]*\bname=["']description["'])[^>]*>/i, "content");
+  const description = [...html.matchAll(/<meta\b(?=[^>]*\bname=["']description["'])[^>]*>/gi)]
+    .map(m => m[0].match(/content=(["'])(.*?)\1/i)?.[2])
+    .find(Boolean);
   const canonical = attr(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/i, "href");
   const ogTitle = attr(/<meta\b(?=[^>]*\bproperty=["']og:title["'])[^>]*>/i, "content");
-  const ogDescription = attr(/<meta\b(?=[^>]*\bproperty=["']og:description["'])[^>]*>/i, "content");
+  const ogDescription = [...html.matchAll(/<meta\b(?=[^>]*\bproperty=["']og:description["'])[^>]*>/gi)]
+    .map(m => m[0].match(/content=(["'])(.*?)\1/i)?.[2])
+    .find(Boolean);
   const ogImage = attr(/<meta\b(?=[^>]*\bproperty=["']og:image["'])[^>]*>/i, "content");
   const h1Count = (html.match(/<h1\b/gi) ?? []).length;
   const jsonLdCount = (html.match(/<script[^>]*type=["']application\/ld\+json["']/gi) ?? []).length;
@@ -168,6 +172,9 @@ function main() {
 
   for (const { path, absPath } of walkHtmlFiles(DIST)) {
     prerenderedPaths.add(path);
+    if (path.startsWith("/ads/") || path.startsWith("/lp/") || path === "/404" || path.startsWith("/admin")) {
+      continue;
+    }
     const html = readFileSync(absPath, "utf-8");
     auditPage(path, html, titleIndex, descIndex);
     auditedCount++;

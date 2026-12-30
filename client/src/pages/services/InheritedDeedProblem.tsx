@@ -67,7 +67,7 @@ export default function InheritedDeedProblem() {
       relatedLinks={[
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
         { label: "Multiple Heirs or Co-Owner Dispute", href: "/sell-house-multiple-heirs-fresno" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Sell Inherited Property Fresno", href: "/sell-inherited-property-fresno" },
         { label: "Sell House With Tax Liens", href: "/sell-house-tax-liens-fresno" },
       ]}

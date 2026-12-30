@@ -12,7 +12,7 @@ import { Link } from "wouter";
 const COMPANY = "Alder Heritage Homes";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const EMAIL = "connor@alderheritagehomes.com";
+const EMAIL = "connor@primeinvestpartners.com";
 
 export default function SmsConsent() {
   const [form, setForm] = useState({ name: "", phone: "", consent: false });

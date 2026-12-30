@@ -100,9 +100,9 @@ export default function SeniorSeller() {
       ctaTitle="Ready to Sell Your Fresno Home and Start Your Next Chapter?"
       ctaBody="Get a fair cash offer and a third-party broker opinion within 48 hours. No pressure, no obligation — just a clear picture of your options."
       relatedLinks={[
-        { label: "Sell House With Contents Included", href: "/sell-house-hoarder-estate" },
-        { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
-        { label: "Sell & Stay (Rent-Back)", href: "/sell-and-stay" },
+        { label: "Sell House With Contents Included", href: "/sell-hoarder-house" },
+        { label: "Probate & Inherited Homes", href: "/probate-homes" },
+        { label: "Sell & Stay (Rent-Back)", href: "/sell-and-stay-rent-back" },
         { label: "Why We're Different", href: "/why-choose-us" },
       ]}
     />

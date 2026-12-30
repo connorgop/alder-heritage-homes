@@ -7,7 +7,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-home-nZTcWEfhePrYwEAzcFVusA.webp";
+const HERO_IMG = "/media/hero-home.webp";
 
 export default function SellMyHouseBakersfield() {
   return (
@@ -114,12 +114,12 @@ export default function SellMyHouseBakersfield() {
               {[
                 { label: "Foreclosure or pre-foreclosure", href: "/foreclosure-help" },
                 { label: "Behind on mortgage payments", href: "/behind-on-mortgage" },
-                { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+                { label: "Probate or inherited property", href: "/probate-homes" },
                 { label: "Divorce — sell and split proceeds", href: "/sell-house-divorce" },
                 { label: "Hoarder house or extreme cleanup", href: "/sell-hoarder-house" },
                 { label: "Fire damage or mold", href: "/sell-house-mold" },
                 { label: "Oil industry job loss or relocation", href: "/sell-house-fast" },
-                { label: "Vacant or abandoned property", href: "/sell-vacant-house" },
+                { label: "Vacant or abandoned property", href: "/sell-vacant-house-fresno" },
                 { label: "Military PCS from Edwards AFB", href: "/military-pcs-sell-house" },
                 { label: "Rental with problem tenants", href: "/sell-rental-property-fresno" },
                 { label: "Downsizing or retirement", href: "/sell-home-retirement-fresno" },
@@ -215,7 +215,7 @@ export default function SellMyHouseBakersfield() {
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Sell My House Visalia CA", href: "/sell-my-house-visalia-ca" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },

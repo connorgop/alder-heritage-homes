@@ -220,15 +220,15 @@ export default function CentralValleyHub() {
             {[
               { label: "Foreclosure / Pre-Foreclosure", href: "/foreclosure-help" },
               { label: "Probate & Inherited Properties", href: "/probate-homes" },
-              { label: "Divorce Home Sales", href: "/divorce-home" },
+              { label: "Divorce Home Sales", href: "/sell-house-divorce" },
               { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
-              { label: "Fire or Flood Damage", href: "/sell-house-fire-damage-fresno" },
+              { label: "Fire or Flood Damage", href: "/sell-house-fire-damage" },
               { label: "Code Violations", href: "/sell-house-code-violations-fresno" },
-              { label: "Hoarder / As-Is Condition", href: "/hoarder-house" },
+              { label: "Hoarder / As-Is Condition", href: "/sell-hoarder-house" },
               { label: "Tired Landlords", href: "/sell-house-with-tenants-fresno" },
-              { label: "Squatters or Problem Tenants", href: "/tenant-issues" },
-              { label: "Tax Liens or HOA Liens", href: "/sell-house-with-lien-california" },
-              { label: "Bankruptcy", href: "/cant-afford-home" },
+              { label: "Squatters or Problem Tenants", href: "/sell-house-with-tenants-fresno" },
+              { label: "Tax Liens or HOA Liens", href: "/sell-house-tax-liens-fresno" },
+              { label: "Bankruptcy", href: "/cant-afford-my-home" },
               { label: "Relocation / Moving Out of State", href: "/sell-my-house" },
             ].map((item) => (
               <Link key={item.href} href={item.href}>

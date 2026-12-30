@@ -7,6 +7,8 @@ import PageMeta from "@/components/PageMeta";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
+const PRIMARY_EMAIL = "connor@primeinvestpartners.com";
+const SECONDARY_EMAIL = "connor@heritagecapcollective.com";
 
 
 
@@ -281,13 +283,14 @@ export default function Contact() {
                       <div className="font-bold" style={{ fontFamily: "'DM Mono', monospace" }}>{PHONE}</div>
                     </div>
                   </a>
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-start gap-3">
                     <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ background: "oklch(0.35 0.05 155)" }}>
                       <Mail size={18} className="text-white" />
                     </div>
                     <div>
                       <div className="text-xs mb-0.5" style={{ color: "oklch(0.70 0.02 155)", fontFamily: "'DM Mono', monospace", textTransform: "uppercase", letterSpacing: "0.06em" }}>Email</div>
-                      <div className="font-medium text-sm">info@alderheritagehomes.com</div>
+                      <a href={`mailto:${PRIMARY_EMAIL}`} className="font-medium text-sm block hover:underline">{PRIMARY_EMAIL}</a>
+                      <a href={`mailto:${SECONDARY_EMAIL}`} className="font-medium text-sm block mt-1 hover:underline" style={{ color: "oklch(0.86 0.02 155)" }}>{SECONDARY_EMAIL}</a>
                     </div>
                   </div>
                   <div className="flex items-center gap-3">

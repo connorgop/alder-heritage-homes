@@ -143,12 +143,12 @@ export default function SellMyHouseVisalia() {
               {[
                 { label: "Foreclosure or pre-foreclosure", href: "/foreclosure-help" },
                 { label: "Behind on mortgage payments", href: "/behind-on-mortgage" },
-                { label: "Probate or inherited property", href: "/probate-inherited-homes" },
+                { label: "Probate or inherited property", href: "/probate-homes" },
                 { label: "Divorce — sell and split proceeds", href: "/sell-house-divorce" },
                 { label: "Hoarder house or extreme cleanup", href: "/sell-hoarder-house" },
                 { label: "Fire damage or mold", href: "/sell-house-mold" },
                 { label: "Roof damage or foundation issues", href: "/sell-house-roof-damage" },
-                { label: "Vacant or abandoned property", href: "/sell-vacant-house" },
+                { label: "Vacant or abandoned property", href: "/sell-vacant-house-fresno" },
                 { label: "Military PCS relocation", href: "/military-pcs-sell-house" },
                 { label: "Job relocation — sell fast", href: "/sell-house-fast" },
                 { label: "Downsizing or retirement", href: "/sell-home-retirement-fresno" },
@@ -240,11 +240,11 @@ export default function SellMyHouseVisalia() {
       ctaTitle="Ready to Sell Your Visalia Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia" },
+        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
         { label: "We Buy Houses Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "Visalia Housing Market 2026", href: "/visalia-housing-market" },
         { label: "Tulare County Hub", href: "/tulare-county" },
-        { label: "Sell Inherited House (Probate)", href: "/probate-inherited-homes" },
+        { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },

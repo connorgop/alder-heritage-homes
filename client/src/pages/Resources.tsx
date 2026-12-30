@@ -15,7 +15,7 @@ const resourceCategories = [
     guides: [
       { title: "How to Avoid Foreclosure in California: 6 Options", href: "/blog/how-to-avoid-foreclosure-california-2026", type: "blog" },
       { title: "Sell House Fast Fresno — Close in 7 Days", href: "/sell-house-fast", type: "service" },
-      { title: "Stop Foreclosure: Sell Your Home Before the Auction", href: "/stop-foreclosure", type: "service" },
+      { title: "Stop Foreclosure: Sell Your Home Before the Auction", href: "/foreclosure-help", type: "service" },
       { title: "Lost Your Job? Sell Fast and Protect Your Credit", href: "/blog/sell-house-job-loss-fresno-california", type: "blog" },
       { title: "Drowning in Medical Bills? Selling May Be Your Best Option", href: "/blog/sell-house-medical-bills-fresno-california", type: "blog" },
     ],
@@ -29,12 +29,12 @@ const resourceCategories = [
     guides: [
       { title: "Sell Your Fresno Home to Move to a Retirement Community", href: "/sell-home-retirement-fresno", type: "service" },
       { title: "Selling Your Parents' Home for Assisted Living", href: "/sell-parents-house-fresno", type: "service" },
-      { title: "Fairwinds Woodward Park: What Sellers Need to Know", href: "/blog/fairwinds-woodward-park-fresno-sell-home", type: "blog" },
-      { title: "The Terraces at San Joaquin Gardens — Seller's Guide", href: "/blog/terraces-san-joaquin-gardens-fresno-sell-home", type: "blog" },
+      { title: "Fairwinds Woodward Park: What Sellers Need to Know", href: "/blog", type: "blog" },
+      { title: "The Terraces at San Joaquin Gardens — Seller's Guide", href: "/blog", type: "blog" },
       { title: "Fresno Senior Living Guide 2026: Costs, Waitlists, and Timing", href: "/blog/fresno-senior-living-guide-2026", type: "blog" },
-      { title: "California Proposition 19: Property Tax Transfer for Seniors", href: "/blog/california-proposition-19-property-tax-transfer", type: "blog" },
-      { title: "Capital Gains Tax When Selling Your Fresno Home (2026)", href: "/blog/capital-gains-tax-selling-home-fresno-california", type: "blog" },
-      { title: "Downsizing Your Fresno Home: What to Keep, Sell, and Leave Behind", href: "/blog/downsizing-home-fresno-seniors-guide", type: "blog" },
+      { title: "California Proposition 19: Property Tax Transfer for Seniors", href: "/blog", type: "blog" },
+      { title: "Capital Gains Tax When Selling Your Fresno Home (2026)", href: "/blog", type: "blog" },
+      { title: "Downsizing Your Fresno Home: What to Keep, Sell, and Leave Behind", href: "/blog", type: "blog" },
     ],
   },
   {
@@ -44,14 +44,14 @@ const resourceCategories = [
     color: "oklch(0.42 0.14 25)",
     description: "Homes that won't sell on the MLS. We buy them all.",
     guides: [
-      { title: "Sell a Hoarder House in Fresno", href: "/sell-hoarder-house-fresno", type: "service" },
+      { title: "Sell a Hoarder House in Fresno", href: "/sell-hoarder-house", type: "service" },
       { title: "Sell a House With Mold in California", href: "/sell-house-mold", type: "service" },
       { title: "Sell a Fire-Damaged House in Fresno", href: "/sell-house-fire-damage", type: "service" },
       { title: "Sell a House With Foundation Problems", href: "/sell-house-foundation-problems", type: "service" },
       { title: "Selling a House With Code Violations in Fresno", href: "/blog/sell-house-code-violations-fresno-california", type: "blog" },
-      { title: "Sell a House With Bad Tenants — No Eviction Required", href: "/sell-house-bad-tenants", type: "service" },
-      { title: "Squatter in Your Home? Here's How to Sell Anyway", href: "/blog/squatter-in-house-fresno-how-to-sell", type: "blog" },
-      { title: "Hoarder House Fresno: What Buyers Actually Look For", href: "/blog/hoarder-house-fresno-what-buyers-want", type: "blog" },
+      { title: "Sell a House With Bad Tenants — No Eviction Required", href: "/sell-house-with-tenants-fresno", type: "service" },
+      { title: "Squatter in Your Home? Here's How to Sell Anyway", href: "/blog", type: "blog" },
+      { title: "Hoarder House Fresno: What Buyers Actually Look For", href: "/blog", type: "blog" },
     ],
   },
   {
@@ -61,11 +61,11 @@ const resourceCategories = [
     color: "oklch(0.40 0.05 155)",
     description: "Navigating a loved one's estate. We've helped dozens of families in Fresno.",
     guides: [
-      { title: "Sell Probate or Inherited Home in Fresno", href: "/probate-inherited-homes", type: "service" },
+      { title: "Sell Probate or Inherited Home in Fresno", href: "/probate-homes", type: "service" },
       { title: "California Probate Timeline: How Long Does It Take?", href: "/blog/probate-timeline-california-2026", type: "blog" },
-      { title: "Selling Your Parents' House for Assisted Living", href: "/blog/sell-parents-house-assisted-living-fresno", type: "blog" },
-      { title: "Power of Attorney Home Sale in California", href: "/blog/power-of-attorney-home-sale-california", type: "blog" },
-      { title: "Proposition 19 and Inherited Properties", href: "/blog/california-proposition-19-property-tax-transfer", type: "blog" },
+      { title: "Selling Your Parents' House for Assisted Living", href: "/blog", type: "blog" },
+      { title: "Power of Attorney Home Sale in California", href: "/blog", type: "blog" },
+      { title: "Proposition 19 and Inherited Properties", href: "/blog", type: "blog" },
     ],
   },
   {
@@ -76,7 +76,7 @@ const resourceCategories = [
     description: "Divorce, relocation, military PCS, and other major life transitions.",
     guides: [
       { title: "Sell Your House During Divorce in Fresno", href: "/sell-house-divorce", type: "service" },
-      { title: "Divorce and Your Fresno Home: A Complete Guide", href: "/blog/divorce-sell-house-fresno-california", type: "blog" },
+      { title: "Divorce and Your Fresno Home: A Complete Guide", href: "/blog", type: "blog" },
       { title: "Got a Job Offer in Another City? Sell Fast and Move With Confidence", href: "/blog/sell-house-job-relocation-fresno-california", type: "blog" },
       { title: "Military PCS Orders — Sell Your NAS Lemoore Home Fast", href: "/military-pcs-sell-house", type: "service" },
       { title: "NAS Lemoore PCS: BAH, Timeline, and Your Housing Options", href: "/blog/nas-lemoore-pcs-sell-house-fast", type: "blog" },
@@ -92,9 +92,9 @@ const resourceCategories = [
       { title: "Fresno Real Estate Market Update 2026", href: "/blog/fresno-real-estate-market-update-2026", type: "blog" },
       { title: "Central Valley Real Estate Outlook 2026–2027", href: "/blog/central-valley-real-estate-outlook-2026-2027", type: "blog" },
       { title: "Cash Buyer vs. Traditional Sale: A Complete Comparison", href: "/blog/cash-buyer-vs-traditional-sale-fresno", type: "blog" },
-      { title: "How to Read a Cash Offer: What Every Seller Should Know", href: "/blog/how-to-read-cash-offer-real-estate", type: "blog" },
-      { title: "What Happens at Closing? A Step-by-Step Guide for Sellers", href: "/blog/what-happens-at-closing-home-sale-california", type: "blog" },
-      { title: "Title Insurance Explained for California Sellers", href: "/blog/title-insurance-explained-california-sellers", type: "blog" },
+      { title: "How to Read a Cash Offer: What Every Seller Should Know", href: "/blog", type: "blog" },
+      { title: "What Happens at Closing? A Step-by-Step Guide for Sellers", href: "/blog", type: "blog" },
+      { title: "Title Insurance Explained for California Sellers", href: "/blog", type: "blog" },
     ],
   },
   {
@@ -105,8 +105,8 @@ const resourceCategories = [
     description: "Protect yourself from bad actors in the real estate industry.",
     guides: [
       { title: "Don't Hire Your Friend as Your Realtor", href: "/dont-hire-friend-realtor", type: "service" },
-      { title: "Wholesaler Red Flags: How to Spot a Bad Actor", href: "/blog/wholesaler-red-flags-fresno-cash-buyers", type: "blog" },
-      { title: "The Realtor Overpricing Trap: How to Avoid It", href: "/blog/realtor-overpricing-trap-fresno-sellers", type: "blog" },
+      { title: "Wholesaler Red Flags: How to Spot a Bad Actor", href: "/blog", type: "blog" },
+      { title: "The Realtor Overpricing Trap: How to Avoid It", href: "/blog", type: "blog" },
     ],
   },
   {
@@ -116,9 +116,9 @@ const resourceCategories = [
     color: "oklch(0.40 0.10 60)",
     description: "Capital gains, 1031 exchanges, and the financial side of selling.",
     guides: [
-      { title: "Capital Gains Tax When Selling Your Fresno Home", href: "/blog/capital-gains-tax-selling-home-fresno-california", type: "blog" },
-      { title: "1031 Exchange: How to Defer Taxes on Your Investment Property", href: "/blog/1031-exchange-fresno-investment-property", type: "blog" },
-      { title: "California Proposition 19: Property Tax Transfer Guide", href: "/blog/california-proposition-19-property-tax-transfer", type: "blog" },
+      { title: "Capital Gains Tax When Selling Your Fresno Home", href: "/blog", type: "blog" },
+      { title: "1031 Exchange: How to Defer Taxes on Your Investment Property", href: "/blog", type: "blog" },
+      { title: "California Proposition 19: Property Tax Transfer Guide", href: "/blog", type: "blog" },
     ],
   },
 ];

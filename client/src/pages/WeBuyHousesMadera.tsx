@@ -561,8 +561,8 @@ export default function WeBuyHousesMadera() {
               { label: "Sell House Fast — Hanford", href: "/sell-house-fast-hanford-ca" },
               { label: "We Buy Houses — Madera (City Page)", href: "/we-buy-houses-madera" },
               { label: "Foreclosure Help", href: "/foreclosure-help" },
-              { label: "Probate & Inherited Homes", href: "/probate-inherited-homes" },
-              { label: "Divorce Home Sale", href: "/divorce-home-sale" },
+              { label: "Probate & Inherited Homes", href: "/probate-homes" },
+              { label: "Divorce Home Sale", href: "/sell-house-divorce" },
               { label: "Downtown Madera", href: "/madera-neighborhoods/downtown-madera" },
               { label: "North Madera", href: "/madera-neighborhoods/north-madera" },
             ].map(l => (

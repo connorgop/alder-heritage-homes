@@ -193,7 +193,7 @@ export const articleChunk34 = {
       <p>Connor Morris is a licensed California real estate agent (DRE #02219124) and a direct cash buyer — not a wholesaler. We use our own capital to close, which means no financing contingencies, no assignment clauses, and no surprises at closing. We have proof of funds available immediately.</p>
       <h2>Referring Your Clients</h2>
       <p>If you have a client who needs to sell an estate property quickly, call us directly. We'll provide a written cash offer within 24 hours, proof of funds for court filings, and a closing timeline that works with the probate schedule. We're happy to meet with you and your client together to explain the process.</p>
-      <p><strong>Probate attorney in Fresno?</strong> Call Connor at (559) 281-8016 or email connor@alderheritagehomes.com. We make the real property portion of estate settlement simple.</p>
+      <p><strong>Probate attorney in Fresno?</strong> Call Connor at (559) 281-8016 or email connor@primeinvestpartners.com. We make the real property portion of estate settlement simple.</p>
     </div>
   ),
   "fresno-housing-market-2026-seller-guide": (

@@ -261,8 +261,8 @@ export default function SellHouseFastHub() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
               { label: "Foreclosure", href: "/foreclosure-help" },
-              { label: "Probate / Inherited", href: "/probate-inherited-homes" },
-              { label: "Divorce", href: "/divorce-home-sale" },
+              { label: "Probate / Inherited", href: "/probate-homes" },
+              { label: "Divorce", href: "/sell-house-divorce" },
               { label: "Behind on Mortgage", href: "/behind-on-mortgage" },
               { label: "Code Violations", href: "/sell-house-code-violations-fresno" },
               { label: "Fire Damage", href: "/sell-house-fire-damage" },

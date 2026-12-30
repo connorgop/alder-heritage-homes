@@ -403,7 +403,7 @@ export default function TulareCountyHub() {
               { label: "Fresno County Hub", href: "/fresno-county" },
               { label: "Stanislaus County Hub", href: "/stanislaus-county" },
               { label: "San Joaquin County Hub", href: "/san-joaquin-county" },
-              { label: "Central Valley Hub", href: "/central-valley" },
+              { label: "Central Valley Hub", href: "/we-buy-houses-central-valley" },
               { label: "Sell House Fast — All Cities", href: "/sell-house-fast" },
             ].map((link) => (
               <Link key={link.href} href={link.href}>

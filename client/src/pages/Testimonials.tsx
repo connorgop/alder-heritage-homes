@@ -258,7 +258,7 @@ export default function Testimonials() {
             </Link>
           </div>
           <p className="mt-6 text-sm" style={{ color: "oklch(0.65 0.03 80)", fontFamily: "'Nunito Sans', sans-serif" }}>
-            Also see our <Link href="/why-us"><span className="underline cursor-pointer">Why Choose Us</span></Link> page for more about how we work.
+            Also see our <Link href="/why-choose-us"><span className="underline cursor-pointer">Why Choose Us</span></Link> page for more about how we work.
           </p>
         </div>
       </section>

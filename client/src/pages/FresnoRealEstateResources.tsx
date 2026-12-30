@@ -87,13 +87,13 @@ const officialResources = [
 
 const sellerGuides = [
   { title: "How to Sell Your House Fast in Fresno (2026 Guide)", href: "/sell-house-fast", type: "service", desc: "Complete guide to selling your Fresno home in 3 days for cash." },
-  { title: "Cash Buyer vs. Traditional Listing: Which Is Right for You?", href: "/blog/cash-buyer-vs-traditional-listing-fresno", type: "blog", desc: "Side-by-side comparison of net proceeds, timeline, and risk." },
+  { title: "Cash Buyer vs. Traditional Listing: Which Is Right for You?", href: "/blog/cash-buyer-vs-listing", type: "blog", desc: "Side-by-side comparison of net proceeds, timeline, and risk." },
   { title: "How to Avoid Foreclosure in California: 6 Options", href: "/blog/how-to-avoid-foreclosure-california-2026", type: "blog", desc: "Practical steps to protect your credit and equity before the auction." },
   { title: "Selling an Inherited Home in Fresno: Probate Guide", href: "/sell-inherited-house-fresno", type: "service", desc: "Step-by-step guide to selling a probate or inherited property in Fresno County." },
-  { title: "Capital Gains Tax When Selling Your Fresno Home (2026)", href: "/blog/capital-gains-tax-selling-home-fresno-california", type: "blog", desc: "IRS exclusions, California state tax, and how to minimize your tax bill." },
+  { title: "Capital Gains Tax When Selling Your Fresno Home (2026)", href: "/blog", type: "blog", desc: "IRS exclusions, California state tax, and how to minimize your tax bill." },
   { title: "Fresno Housing Market Report 2026", href: "/fresno-housing-market", type: "resource", desc: "Current median prices, days on market, and neighborhood-by-neighborhood data." },
   { title: "Selling a House With Code Violations in Fresno", href: "/blog/sell-house-code-violations-fresno-california", type: "blog", desc: "What violations matter, what buyers overlook, and how to sell as-is." },
-  { title: "California Proposition 19: Property Tax Transfer for Seniors", href: "/blog/california-proposition-19-property-tax-transfer", type: "blog", desc: "How Prop 19 affects your decision to sell and transfer your tax base." },
+  { title: "California Proposition 19: Property Tax Transfer for Seniors", href: "/blog", type: "blog", desc: "How Prop 19 affects your decision to sell and transfer your tax base." },
   { title: "Selling Your Home During Divorce in California", href: "/blog/selling-house-during-divorce-california-2026", type: "blog", desc: "Legal requirements, timeline, and how to split proceeds cleanly." },
   { title: "Don't Get Wholesaled: Protect Yourself in Fresno", href: "/dont-get-wholesaled", type: "service", desc: "How to spot wholesalers posing as buyers and protect your equity." },
 ];
@@ -355,7 +355,7 @@ export default function FresnoRealEstateResources() {
                   {PHONE}
                 </a>
                 <Link
-                  href="/get-offer"
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded font-semibold"
                   style={{ background: "oklch(0.42 0.08 155)", color: "white" }}
                 >

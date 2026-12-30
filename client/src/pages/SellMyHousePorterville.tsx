@@ -64,7 +64,7 @@ export default function SellMyHousePorterville() {
       relatedLinks={[
         { label: "We Buy Houses Porterville", href: "/we-buy-houses-porterville" },
         { label: "Sell My House Tulare", href: "/sell-my-house-tulare-ca" },
-        { label: "Cash Offer Calculator", href: "/calculator" },
+        { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}
     />
