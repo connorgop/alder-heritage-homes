@@ -13,7 +13,7 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:+15592818016";
 
-const LVN_VIDEO = "/__cursor/assets/media/lake-van-ness-500k_2b87a0f3.mov";
+const LVN_VIDEO = "/__cursor/assets/media/lake-van-ness-500k_2b87a0f3.mp4";
 const LVN_STILL = "/media/lake-van-ness-500k-still_a00583f6.webp";
 
 const schema = {

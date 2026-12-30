@@ -14,7 +14,7 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:+15592818016";
 
-const VIDEO_URL = "/__cursor/assets/media/indianapolis-clovis_b4a0fc46.mov";
+const VIDEO_URL = "/__cursor/assets/media/indianapolis-clovis_b4a0fc46.mp4";
 const STILL_URL = "/media/indianapolis-clovis-still_e61dd547.webp";
 
 const schema = {

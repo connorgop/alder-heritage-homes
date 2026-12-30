@@ -19,7 +19,7 @@ const SELLER_HUG_PHOTO = "/media/connor-seller-clovis-hug_80f9b3b4.webp";
 const SELLER_SIDE_PHOTO = "/media/connor-seller-clovis-side_d912ee39.webp";
 
 // Illinois Ave flip video
-const ILLINOIS_FLIP_VIDEO = "/__cursor/assets/media/illinois-ave-flip-fresno_924b59f9.mov";
+const ILLINOIS_FLIP_VIDEO = "/__cursor/assets/media/illinois-ave-flip-fresno_924b59f9.mp4";
 
 const schema = {
   "@context": "https://schema.org",

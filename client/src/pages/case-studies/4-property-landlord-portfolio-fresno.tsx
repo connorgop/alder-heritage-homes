@@ -13,7 +13,7 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:+15592818016";
 
-const REMODEL_VIDEO = "/__cursor/assets/media/4-property-remodel_6b46d929.mov";
+const REMODEL_VIDEO = "/__cursor/assets/media/4-property-remodel_6b46d929.mp4";
 const REMODEL_STILL = "/media/4-property-remodel-still_5b41ce3c.webp";
 
 const schema = {

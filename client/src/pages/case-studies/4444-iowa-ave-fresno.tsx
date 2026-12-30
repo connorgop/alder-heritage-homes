@@ -107,7 +107,7 @@ export default function IowaAveCaseStudy() {
               {/* Real video from moving day */}
               <div className="rounded-2xl overflow-hidden shadow-xl">
                 <video
-                  src="/__cursor/assets/media/iowa-ave-seller-moving-day_6488ed00.mov"
+                  src="/__cursor/assets/media/iowa-ave-seller-moving-day_6488ed00.mp4"
                   poster="/media/iowa-ave-seller-still_f0f6ba66.webp"
                   controls
                   playsInline

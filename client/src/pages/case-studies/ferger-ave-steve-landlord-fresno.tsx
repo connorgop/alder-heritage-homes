@@ -12,7 +12,7 @@ import PageMeta from "@/components/PageMeta";
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:+15592818016";
-const VIDEO_URL = "/__cursor/assets/media/ferger-steve-landlord_3e7cc5e6.mov";
+const VIDEO_URL = "/__cursor/assets/media/ferger-steve-landlord_3e7cc5e6.mp4";
 
 const schema = {
   "@context": "https://schema.org",
