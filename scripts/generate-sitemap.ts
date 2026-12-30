@@ -58,7 +58,7 @@ const VIDEO_ENTRIES = [
     thumbnail:
       "/media/yard-sign.webp",
     content:
-      "/manus-storage/public/connor-ad_fb470479.mp4",
+      "/__cursor/assets/media/connor-ad.mp4",
     publicationDate: "2026-05-28",
     durationSeconds: 62,
   },

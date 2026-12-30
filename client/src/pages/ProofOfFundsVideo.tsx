@@ -6,7 +6,7 @@ import SchemaMarkup from "@/components/SchemaMarkup";
 import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
-const VIDEO_URL = "/manus-storage/public/connor-ad_fb470479.mp4";
+const VIDEO_URL = "/__cursor/assets/media/connor-ad.mp4";
 const POSTER_URL = "/media/yard-sign.webp";
 const CANONICAL_PATH = "/watch/proof-of-funds-fresno";
 
