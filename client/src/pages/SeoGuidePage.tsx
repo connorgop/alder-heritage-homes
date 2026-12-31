@@ -36,7 +36,7 @@ export default function SeoGuidePage() {
           })),
         }}
       />
-      <article className="max-w-3xl mx-auto px-4 py-10">
+      <article className="max-w-3xl mx-auto px-4 py-10 break-words">
         <nav aria-label="Breadcrumb" className="text-sm mb-6">
           <Link href="/">Home</Link>
           <span> / </span>
@@ -49,8 +49,8 @@ export default function SeoGuidePage() {
         {guide.sections.map((section) => (
           <section key={section.heading} className="mb-8">
             <h2 className="text-2xl font-bold mb-3" style={{ fontFamily: "'Lora', serif" }}>{section.heading}</h2>
-            {section.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 40)} className="mb-3 leading-relaxed">{paragraph}</p>
+            {section.paragraphs.map((paragraph, index) => (
+              <p key={`${section.heading}-${index}`} className="mb-3 leading-relaxed">{paragraph}</p>
             ))}
           </section>
         ))}
@@ -77,13 +77,13 @@ export default function SeoGuidePage() {
         </section>
         {guide.sources && (
           <section className="mb-8">
-            <h2 className="text-2xl font-bold mb-3" style={{ fontFamily: "'Lora', serif" }}>Public sources used</h2>
+            <h2 className="text-2xl font-bold mb-3" style={{ fontFamily: "'Lora', serif" }}>Sources</h2>
             <ul className="list-disc pl-6 space-y-1">
               {guide.sources.map((source) => (
-                <li key={source}><a href={source}>{source}</a></li>
+                <li key={source} className="break-all"><a href={source}>{source}</a></li>
               ))}
             </ul>
-            <p className="mt-3 text-sm">Facts on this page come from those public pages. If a detail was not on a public page, it was left out. Company names are used only to identify the business a seller may be comparing.</p>
+            <p className="mt-3 text-sm">This page is general information, not legal advice. Company names are used only to identify a business a seller may be comparing. If a detail was not on a cited public page, it was left out.</p>
           </section>
         )}
         <p>Alder Heritage Homes, Connor Morris, licensed California real estate agent DRE #02219124. Call (559) 281-8016 or email connor@primeinvestpartners.com. Fresno, CA 93650.</p>
