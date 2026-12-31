@@ -92,6 +92,13 @@ export default function LocalCountyHub() {
             </li>
           ))}
         </ul>
+        <p>
+          <Link href="/how-to-choose-a-cash-home-buyer-fresno">How to choose a cash home buyer</Link>
+          {" · "}
+          <Link href="/sell-house-as-is-central-valley">Sell a house as-is</Link>
+          {" · "}
+          <Link href="/avoid-foreclosure-central-valley">Avoid foreclosure</Link>
+        </p>
         <p>Call (559) 281-8016 or email connor@primeinvestpartners.com. The business location used on this site is Fresno, CA 93650.</p>
       </article>
     </Layout>

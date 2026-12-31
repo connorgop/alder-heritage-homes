@@ -138,6 +138,10 @@ export default function LocalCityPage() {
             {city.landlordPath && <li><Link href={city.landlordPath}>Selling a rental in {city.name}</Link></li>}
             {city.guidePath && <li><Link href={city.guidePath}>{city.name} seller guide</Link></li>}
             <li><Link href={city.countyPath}>{city.county} hub</Link></li>
+            <li><Link href="/how-to-choose-a-cash-home-buyer-fresno">How to choose a cash home buyer</Link></li>
+            <li><Link href="/sell-house-as-is-central-valley">Sell a house as-is</Link></li>
+            <li><Link href="/sell-house-without-a-realtor-central-valley">Sell without a realtor</Link></li>
+            <li><Link href="/how-much-will-a-cash-buyer-pay">How much a cash buyer may pay</Link></li>
           </ul>
         </section>
 

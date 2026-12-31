@@ -53,6 +53,13 @@ export default function LocalArticlePage() {
         </nav>
         <h1 className="text-4xl font-bold mb-6" style={{ fontFamily: "'Lora', serif" }}>{meta.title}</h1>
         <div className="prose max-w-none leading-relaxed">{body}</div>
+        <p className="mt-8">
+          Related: <Link href="/probate-home-buyer-fresno-ca">probate home sales</Link>
+          {" · "}
+          <Link href="/stop-foreclosure-fresno">foreclosure help in Fresno</Link>
+          {" · "}
+          <Link href="/how-to-choose-a-cash-home-buyer-fresno">how to choose a cash buyer</Link>
+        </p>
       </article>
     </Layout>
   );

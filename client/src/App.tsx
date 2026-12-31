@@ -18,6 +18,7 @@ const LocalCountyHub = lazy(() => import("./pages/LocalCountyHub"));
 const SellMobileHomeCash = lazy(() => import("./pages/SellMobileHomeCash"));
 const SellLandCash = lazy(() => import("./pages/SellLandCash"));
 const LocalArticlePage = lazy(() => import("./pages/LocalArticlePage"));
+const SeoGuidePage = lazy(() => import("./pages/SeoGuidePage"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const DontGetWholesaled = lazy(() => import("./pages/DontGetWholesaled"));
@@ -991,6 +992,32 @@ function Router() {
       <Route path="/merced-county" component={LocalCountyHub} />
       <Route path="/sell-mobile-home-for-cash-fresno" component={SellMobileHomeCash} />
       <Route path="/sell-land-for-cash-fresno" component={SellLandCash} />
+      <Route path="/how-to-choose-a-cash-home-buyer-fresno" component={SeoGuidePage} />
+      <Route path="/cash-home-buyers-ca-alternative" component={SeoGuidePage} />
+      <Route path="/559-home-buyers-reviews" component={SeoGuidePage} />
+      <Route path="/osborne-homes-alternative" component={SeoGuidePage} />
+      <Route path="/ko-homes-alternative" component={SeoGuidePage} />
+      <Route path="/greimagined-alternative" component={SeoGuidePage} />
+      <Route path="/pinnacle-investments-alternative" component={SeoGuidePage} />
+      <Route path="/home-helpers-group-alternative" component={SeoGuidePage} />
+      <Route path="/romine-group-reviews" component={SeoGuidePage} />
+      <Route path="/webuyhouses-com-alternative" component={SeoGuidePage} />
+      <Route path="/opendoor-alternative-fresno" component={SeoGuidePage} />
+      <Route path="/homevestors-alternative-fresno" component={SeoGuidePage} />
+      <Route path="/sell-house-as-is-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-foundation-problems-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-code-violations-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-after-a-death-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-rental-with-tenants-central-valley" component={SeoGuidePage} />
+      <Route path="/avoid-foreclosure-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-tax-lien-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-divorce-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-relocating-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-needs-cleanout-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-fire-damaged-house-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-without-a-realtor-central-valley" component={SeoGuidePage} />
+      <Route path="/how-much-will-a-cash-buyer-pay" component={SeoGuidePage} />
+      <Route path="/cash-offer-calculator-guide" component={SeoGuidePage} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>

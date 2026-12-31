@@ -3,6 +3,216 @@
   "outputDirectory": "dist/public",
   "redirects": [
     {
+      "source": "/blog/sell-house-fast-ceres-ca",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-ceres-ca/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-coarsegold-ca",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-coarsegold-ca/",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kern-county-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kern-county-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-ca",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-ca/",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-2026",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-2026/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-guide",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-guide/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-modesto",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-modesto/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-stockton",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-stockton/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-oildale-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-oildale-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-orange-cove-ca",
+      "destination": "/we-buy-houses-orange-cove",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-orange-cove-ca/",
+      "destination": "/we-buy-houses-orange-cove",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county-ca",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county-ca/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-south-stockton",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-south-stockton/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-2026",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-2026/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-guide",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-guide/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-strathmore-ca",
+      "destination": "/we-buy-houses-strathmore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-strathmore-ca/",
+      "destination": "/we-buy-houses-strathmore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-2026",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-2026/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-guide",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-guide/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
       "source": "/we-buy-houses-coarsegold-ca",
       "destination": "/we-buy-houses-coarsegold",
       "permanent": true
