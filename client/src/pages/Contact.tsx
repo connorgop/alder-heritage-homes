@@ -8,7 +8,7 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 const PRIMARY_EMAIL = "connor@primeinvestpartners.com";
-const SECONDARY_EMAIL = "connor@heritagecapcollective.com";
+const SECONDARY_EMAIL = "connor@primeinvestpartners.com";
 
 
 
@@ -24,18 +24,35 @@ export default function Contact() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const incomingAddress = params.get("address") || "";
-    const incomingPhone = params.get("phone") || "";
-    const incomingName = params.get("name") || "";
-    const incomingSituation = params.get("situation") || "";
-
-    if (incomingAddress) {
-      setAddress(incomingAddress);
-      setStep(2);
+    const piiKeys = ["address", "phone", "name", "situation", "email"];
+    let stripped = false;
+    for (const key of piiKeys) {
+      if (params.has(key)) {
+        params.delete(key);
+        stripped = true;
+      }
     }
-    if (incomingPhone) setPhone(incomingPhone);
-    if (incomingName) setName(incomingName);
-    if (incomingSituation) setSituation(incomingSituation);
+    if (stripped) {
+      const next = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ""}`;
+      window.history.replaceState({}, "", next);
+    }
+
+    try {
+      const raw = sessionStorage.getItem("alder_contact_draft");
+      if (raw) {
+        const draft = JSON.parse(raw) as { address?: string; phone?: string; name?: string; situation?: string };
+        sessionStorage.removeItem("alder_contact_draft");
+        if (draft.address) {
+          setAddress(draft.address);
+          setStep(2);
+        }
+        if (draft.phone) setPhone(draft.phone);
+        if (draft.name) setName(draft.name);
+        if (draft.situation) setSituation(draft.situation);
+      }
+    } catch {
+      // Ignore a missing or unreadable draft.
+    }
   }, []);
 
   const inputStyle = {

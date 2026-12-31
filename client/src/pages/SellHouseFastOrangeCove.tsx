@@ -83,7 +83,7 @@ export default function SellHouseFastOrangeCove() {
         { label: "We Buy Houses in Orange Cove", href: "/we-buy-houses-orange-cove" },
         { label: "We Buy Houses in Reedley", href: "/we-buy-houses-reedley" },
         { label: "We Buy Houses in Sanger", href: "/we-buy-houses-sanger" },
-        { label: "Sell House Fast in Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast in Fresno", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Fresno County Hub", href: "/fresno-county" },

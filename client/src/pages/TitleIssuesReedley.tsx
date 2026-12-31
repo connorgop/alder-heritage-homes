@@ -9,8 +9,8 @@ export default function TitleIssuesReedley() {
       slug="/sell-house-title-issues-reedley"
       citySlug="reedley"
       marketNote="Reedley title issues often show up in older family homes, downtown properties, inherited houses, multigenerational ownership, unpaid taxes, and homes that have not been transferred cleanly after a death."
-      relatedFastSaleHref="/sell-house-fast-reedley-ca"
-      relatedSellMyHouseHref="/sell-my-house-reedley-ca"
+      relatedFastSaleHref="/we-buy-houses-reedley"
+      relatedSellMyHouseHref="/we-buy-houses-reedley"
     />
   );
 }

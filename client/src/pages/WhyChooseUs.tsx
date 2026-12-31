@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 const PHONE = "(559) 281-8016";
-const VIDEO_REALTORS = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/Realtorsv12_2fbd7b05.MP4";
+const VIDEO_REALTORS = "/__cursor/assets/media/Realtorsv12_2fbd7b05.mp4";
 const PHONE_HREF = "tel:5592818016";
 
 const warningSignsData = [

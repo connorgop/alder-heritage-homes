@@ -8,8 +8,8 @@ export default function ProbateClovis() {
       nearby="Clovis, Old Town Clovis, Loma Vista, Copper River, Harlan Ranch, and northeast Fresno"
       slug="/probate-home-buyer-clovis"
       citySlug="clovis"
-      fastSaleHref="/sell-house-fast-clovis-ca"
-      sellMyHouseHref="/sell-my-house-clovis-ca"
+      fastSaleHref="/we-buy-houses-clovis"
+      sellMyHouseHref="/we-buy-houses-clovis"
       marketNote="Clovis estate homes often include well-maintained properties in established neighborhoods where heirs live out of state and need a fast, uncomplicated sale without repairs or showings."
     />
   );

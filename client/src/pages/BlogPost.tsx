@@ -162,7 +162,7 @@ export default function BlogPost() {
       { label: "Code Violations", href: "/sell-house-code-violations-fresno" },
     ],
     "Market & Timing": [
-      { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+      { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
     ],
     "Relocation": [
@@ -178,17 +178,17 @@ export default function BlogPost() {
       { label: "Probate Homes", href: "/probate-homes" },
     ],
     "Seller Guides": [
-      { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
+      { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
       { label: "Why Choose Us", href: "/why-choose-us" },
     ],
     "Consumer Warning": [
       { label: "Don't Get Wholesaled", href: "/dont-get-wholesaled" },
       { label: "Why Choose Us", href: "/why-choose-us" },
-      { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
+      { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
     ],
     "Fast Sale": [
-      { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+      { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
       { label: "We Buy Houses Fresno", href: "/we-buy-houses-fresno" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
     ],
@@ -198,7 +198,7 @@ export default function BlogPost() {
       { label: "Tenant Issues", href: "/sell-house-with-tenants-fresno" },
     ],
     "Bakersfield": [
-      { label: "Sell My House Bakersfield", href: "/sell-my-house-bakersfield-ca" },
+      { label: "Sell My House Bakersfield", href: "/we-buy-houses-bakersfield" },
       { label: "We Buy Houses Bakersfield", href: "/we-buy-houses-bakersfield" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
     ],
@@ -235,16 +235,16 @@ export default function BlogPost() {
     "Probate": [
       { label: "Probate Real Estate Fresno", href: "/probate-real-estate-fresno" },
       { label: "Sell Inherited House", href: "/probate-homes" },
-      { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+      { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
     ],
     "Merced": [
-      { label: "Sell House Fast Merced", href: "/sell-house-fast-merced-ca" },
-      { label: "Sell My House Merced", href: "/sell-my-house-merced-ca" },
+      { label: "Sell House Fast Merced", href: "/we-buy-houses-merced" },
+      { label: "Sell My House Merced", href: "/we-buy-houses-merced" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
     ],
     "Kings County": [
-      { label: "Sell House Fast Hanford", href: "/sell-house-fast-hanford-ca" },
-      { label: "Sell House Fast Lemoore", href: "/sell-house-fast-lemoore-ca" },
+      { label: "Sell House Fast Hanford", href: "/we-buy-houses-hanford" },
+      { label: "Sell House Fast Lemoore", href: "/we-buy-houses-lemoore" },
       { label: "Kings County Hub", href: "/kings-county" },
     ],
     "Turlock": [
@@ -258,7 +258,7 @@ export default function BlogPost() {
       { label: "Why Choose Us", href: "/why-choose-us" },
     ],
     "Market Updates": [
-      { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
+      { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
       { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
       { label: "Compare Cash Buyers", href: "/compare-cash-buyers-fresno" },
     ],
@@ -273,7 +273,7 @@ export default function BlogPost() {
       { label: "Get My Cash Offer", href: "/contact" },
     ],
     "Difficult Situations": [
-      { label: "Sell My House Madera", href: "/sell-my-house-madera-ca" },
+      { label: "Sell My House Madera", href: "/we-buy-houses-madera" },
       { label: "Foreclosure Help", href: "/foreclosure-help" },
       { label: "Get My Cash Offer", href: "/contact" },
     ],

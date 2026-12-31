@@ -4,7 +4,7 @@
 import AdsLandingPage from "@/components/AdsLandingPage";
 import { Shield, Clock, Award } from "lucide-react";
 
-const HERO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
+const HERO = "/media/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
 
 export default function CantAffordAd() {
   return (

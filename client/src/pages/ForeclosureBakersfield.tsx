@@ -8,8 +8,8 @@ export default function ForeclosureBakersfield() {
       nearby="Bakersfield, Oildale, Shafter, Wasco, Delano, and Kern County"
       slug="/stop-foreclosure-bakersfield"
       citySlug="bakersfield"
-      fastSaleHref="/sell-house-fast-bakersfield-ca"
-      sellMyHouseHref="/sell-my-house-bakersfield-ca"
+      fastSaleHref="/we-buy-houses-bakersfield"
+      sellMyHouseHref="/we-buy-houses-bakersfield"
       marketNote="Bakersfield homeowners behind on payments have options before the trustee sale. A fast cash sale can sometimes preserve equity and protect credit if there is enough time in the foreclosure timeline."
     />
   );

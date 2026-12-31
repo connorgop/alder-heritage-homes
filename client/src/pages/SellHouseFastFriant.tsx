@@ -16,7 +16,7 @@ export default function SellHouseFastFriant() {
       subtitle="Cash offer in 24 hours. Close in 7–21 days. No repairs, no commissions, no wholesalers. Licensed CA Agent DRE #02219124."
       heroImage={HERO_IMG}
       heroImageAlt="Sell your house fast in Friant CA — Alder Heritage Homes"
-      slug="/sell-house-fast-friant-ca"
+      slug="/we-buy-houses-friant"
       metaDescription="Sell your Friant CA home for cash in 7–21 days. Local Fresno County cash buyer for homes near Friant, Millerton Lake, Copper River, and the foothills. No repairs or commissions."
       intro="If you need to sell a house fast in Friant, California, Alder Heritage Homes is a licensed California real estate agent (DRE #02219124) and direct cash buyer serving Friant, North Fresno, Clovis, Copper River, Millerton Lake, and the surrounding Fresno County foothills. We buy homes as-is, including inherited properties, rural homes, vacant houses, rentals, and homes with repair, title, tax, or access complications."
       sections={[
@@ -75,7 +75,7 @@ export default function SellHouseFastFriant() {
       relatedLinks={[
         { label: "We Buy Houses in Fresno", href: "/we-buy-houses-fresno" },
         { label: "We Buy Houses in Clovis", href: "/we-buy-houses-clovis" },
-        { label: "Sell House Fast Clovis", href: "/sell-house-fast-clovis-ca" },
+        { label: "Sell House Fast Clovis", href: "/we-buy-houses-clovis" },
         { label: "North Fresno", href: "/fresno-neighborhoods/north-fresno" },
         { label: "Title Issues Help", href: "/sell-house-title-issues-fresno" }
       ]}

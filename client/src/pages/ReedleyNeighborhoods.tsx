@@ -92,7 +92,7 @@ export default function ReedleyNeighborhoods() {
                 <Link href="/we-buy-houses-reedley" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   → We Buy Houses in Reedley
                 </Link>
-                <Link href="/sell-house-fast-reedley-ca" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                <Link href="/we-buy-houses-reedley" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   → Sell House Fast in Reedley
                 </Link>
                 <Link href="/we-buy-houses-sanger" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>

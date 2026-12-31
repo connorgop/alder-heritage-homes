@@ -9,8 +9,8 @@ export default function TitleIssuesVisalia() {
       slug="/sell-house-title-issues-visalia"
       citySlug="visalia"
       marketNote="Visalia title issues often show up in inherited homes, older rentals, properties with tax balances, multiple heirs, and homes that need too much work for a normal financed buyer."
-      relatedFastSaleHref="/sell-house-fast-visalia-ca"
-      relatedSellMyHouseHref="/sell-my-house-visalia-ca"
+      relatedFastSaleHref="/we-buy-houses-visalia"
+      relatedSellMyHouseHref="/we-buy-houses-visalia"
     />
   );
 }

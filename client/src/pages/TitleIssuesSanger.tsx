@@ -9,8 +9,8 @@ export default function TitleIssuesSanger() {
       slug="/sell-house-title-issues-sanger"
       citySlug="sanger"
       marketNote="Sanger title issues often come from inherited ownership, rural property records, old liens, family transfers, tax balances, and homes where paperwork is messier than the property itself."
-      relatedFastSaleHref="/sell-house-fast-sanger-ca"
-      relatedSellMyHouseHref="/sell-my-house-sanger-ca"
+      relatedFastSaleHref="/we-buy-houses-sanger"
+      relatedSellMyHouseHref="/we-buy-houses-sanger"
     />
   );
 }

@@ -13,7 +13,7 @@ export default function SellHouseFastKingsburg() {
       intro="Alder Heritage Homes is Kingsburg's trusted cash home buyer. We purchase homes throughout Kingsburg, Selma, Fowler, Reedley, Dinuba, and all surrounding Fresno County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1400&q=80"
       heroImageAlt="Sell house fast Kingsburg CA — cash home buyer"
-      slug="/sell-house-fast-kingsburg-ca"
+      slug="/we-buy-houses-kingsburg"
       metaDescription="Sell your Kingsburg CA home for cash. Alder Heritage Homes buys houses throughout Kingsburg and the southern Fresno County corridor. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",

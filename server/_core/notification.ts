@@ -1,5 +1,5 @@
 import { TRPCError } from "@trpc/server";
-import { ENV } from "./env";
+import { FORMSPREE_ENDPOINT, NTFY_TOPIC, OWNER_EMAIL } from "../leadDelivery";
 
 export type NotificationPayload = {
   title: string;
@@ -12,16 +12,6 @@ const CONTENT_MAX_LENGTH = 20000;
 const trimValue = (value: string): string => value.trim();
 const isNonEmptyString = (value: unknown): value is string =>
   typeof value === "string" && value.trim().length > 0;
-
-const buildEndpointUrl = (baseUrl: string): string => {
-  const normalizedBase = baseUrl.endsWith("/")
-    ? baseUrl
-    : `${baseUrl}/`;
-  return new URL(
-    "webdevtoken.v1.WebDevService/SendNotification",
-    normalizedBase
-  ).toString();
-};
 
 const validatePayload = (input: NotificationPayload): NotificationPayload => {
   if (!isNonEmptyString(input.title)) {
@@ -58,57 +48,42 @@ const validatePayload = (input: NotificationPayload): NotificationPayload => {
 };
 
 /**
- * Dispatches a project-owner notification through the Manus Notification Service.
- * Returns `true` if the request was accepted, `false` when the upstream service
- * cannot be reached (callers can fall back to email/slack). Validation errors
- * bubble up as TRPC errors so callers can fix the payload.
+ * Off-Manus owner notification: email through the existing Formspree form
+ * and a phone push through the existing ntfy topic.
  */
-export async function notifyOwner(
-  payload: NotificationPayload
-): Promise<boolean> {
+export async function notifyOwner(payload: NotificationPayload): Promise<boolean> {
   const { title, content } = validatePayload(payload);
 
-  if (!ENV.forgeApiUrl) {
-    throw new TRPCError({
-      code: "INTERNAL_SERVER_ERROR",
-      message: "Notification service URL is not configured.",
-    });
-  }
+  const formData = new URLSearchParams();
+  formData.append("name", "Alder Heritage Homes");
+  formData.append("email", OWNER_EMAIL);
+  formData.append("message", content);
+  formData.append("_subject", title);
 
-  if (!ENV.forgeApiKey) {
-    throw new TRPCError({
-      code: "INTERNAL_SERVER_ERROR",
-      message: "Notification service API key is not configured.",
-    });
-  }
-
-  const endpoint = buildEndpointUrl(ENV.forgeApiUrl);
-
-  try {
-    const response = await fetch(endpoint, {
+  const [formspree, ntfy] = await Promise.allSettled([
+    fetch(FORMSPREE_ENDPOINT, {
       method: "POST",
       headers: {
-        accept: "application/json",
-        authorization: `Bearer ${ENV.forgeApiKey}`,
-        "content-type": "application/json",
-        "connect-protocol-version": "1",
+        "Content-Type": "application/x-www-form-urlencoded",
+        Accept: "application/json",
       },
-      body: JSON.stringify({ title, content }),
-    });
+      body: formData.toString(),
+    }),
+    fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
+      method: "POST",
+      headers: {
+        Title: "New lead",
+        Priority: "default",
+        Tags: "house",
+        "Content-Type": "text/plain",
+      },
+      body: "New lead, check email",
+    }),
+  ]);
 
-    if (!response.ok) {
-      const detail = await response.text().catch(() => "");
-      console.warn(
-        `[Notification] Failed to notify owner (${response.status} ${response.statusText})${
-          detail ? `: ${detail}` : ""
-        }`
-      );
-      return false;
-    }
-
-    return true;
-  } catch (error) {
-    console.warn("[Notification] Error calling notification service:", error);
-    return false;
-  }
+  const formOk = formspree.status === "fulfilled" && formspree.value.ok;
+  const ntfyOk = ntfy.status === "fulfilled" && ntfy.value.ok;
+  if (!formOk) console.warn("[Notification] Formspree delivery failed");
+  if (!ntfyOk) console.warn("[Notification] ntfy delivery failed");
+  return formOk || ntfyOk;
 }

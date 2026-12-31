@@ -138,7 +138,7 @@ export default function SellMyHouseFresno() {
 
   return (
     <ServicePage
-      slug="/sell-my-house-fresno-ca"
+      slug="/we-buy-houses-fresno"
       badge="Fresno's Trusted Cash Home Buyer"
       title="Sell My House in Fresno, CA — Get the Most Cash Without Getting Lowballed"
       subtitle="Want to sell your Fresno home for cash and actually get a fair price? We give you a free independent valuation with every offer so you know exactly what your home is worth — then you decide. Cash offer in 24 hours. Close in 3 days. No repairs, no commissions, no wholesalers."
@@ -470,7 +470,7 @@ export default function SellMyHouseFresno() {
       ctaTitle="Ready to Sell Your Fresno Home for the Most Cash?"
       ctaBody="Call (559) 281-8016 or enter your address below. Free Broker Opinion of Value + cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

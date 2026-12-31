@@ -8,8 +8,8 @@ export default function ProbateBakersfield() {
       nearby="Bakersfield, Oildale, Shafter, Wasco, Delano, and Kern County"
       slug="/probate-home-buyer-bakersfield"
       citySlug="bakersfield"
-      fastSaleHref="/sell-house-fast-bakersfield-ca"
-      sellMyHouseHref="/sell-my-house-bakersfield-ca"
+      fastSaleHref="/we-buy-houses-bakersfield"
+      sellMyHouseHref="/we-buy-houses-bakersfield"
       marketNote="Bakersfield estate homes often involve properties in older established neighborhoods, oil-country homes, or rural Kern County parcels where heirs need a fast, uncomplicated cash sale."
     />
   );

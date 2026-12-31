@@ -6,7 +6,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
+const HERO_IMG = "/media/foreclosure-help-TU46LJDiCeKVaTFvCVuw8j.webp";
 
 export default function SellMyHouseCashFresno() {
   return (
@@ -144,9 +144,9 @@ export default function SellMyHouseCashFresno() {
       ctaTitle="Get Your Cash Offer for Your Fresno Home"
       ctaBody="Real cash buyer. Proof of funds available. Offer in 24 hours. Call (559) 281-8016 or enter your address below."
       relatedLinks={[
-        { label: "Sell My House Fresno CA", href: "/sell-my-house-fresno-ca" },
+        { label: "Sell My House Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },

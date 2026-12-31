@@ -8,8 +8,8 @@ export default function ForeclosureSelma() {
       nearby="Selma, Kingsburg, Fowler, Fresno, and the Highway 99 corridor"
       slug="/stop-foreclosure-selma"
       citySlug="selma"
-      fastSaleHref="/sell-house-fast-selma-ca"
-      sellMyHouseHref="/sell-my-house-selma-ca"
+      fastSaleHref="/we-buy-houses-selma"
+      sellMyHouseHref="/we-buy-houses-selma"
       marketNote="Selma homeowners behind on payments can sometimes stop the foreclosure clock with a fast cash sale if there is enough time and equity before the trustee sale date."
     />
   );

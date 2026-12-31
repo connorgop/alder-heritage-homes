@@ -24,7 +24,7 @@ export default function SellMyHouseSanger() {
       subtitle="Direct cash buyer serving Sanger and Fresno County. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80"
       heroImageAlt="Sell my house Sanger CA cash buyer"
-      slug="/sell-my-house-sanger-ca"
+      slug="/we-buy-houses-sanger"
       metaDescription="Sell your house in Sanger CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Sanger is a growing Fresno County community known as the 'Nation's Christmas Tree City.' Many Sanger homes are older, inherited, rented, or need repairs before they can compete on the open market. Alder Heritage Homes buys Sanger houses directly for cash - any condition, any situation, no repairs required."
       sections={[
@@ -109,9 +109,9 @@ export default function SellMyHouseSanger() {
       ctaTitle="Get Your Sanger Cash Offer Today"
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
-        { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
-        { label: "Sell My House Reedley", href: "/sell-my-house-reedley-ca" },
-        { label: "Sell My House Selma", href: "/sell-my-house-selma-ca" },
+        { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
+        { label: "Sell My House Reedley", href: "/we-buy-houses-reedley" },
+        { label: "Sell My House Selma", href: "/we-buy-houses-selma" },
         { label: "Sell House With Title Issues", href: "/sell-house-title-issues-fresno" },
         { label: "Sell House With Squatters", href: "/sell-house-with-squatters-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

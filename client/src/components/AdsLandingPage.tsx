@@ -10,8 +10,8 @@ import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
 const CONTACT_HREF = "/contact";
-const VIDEO_15S = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-15s_eeb37000.mp4";
-const VIDEO_15S_THUMB = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-video-15s-thumb_42de7c44.jpg";
+const VIDEO_15S = "/__cursor/assets/media/connor-video-15s_eeb37000.mp4";
+const VIDEO_15S_THUMB = "/media/connor-video-15s-thumb_42de7c44.jpg";
 
 interface AdsLandingPageProps {
   /** Keyword-matched headline — mirrors the ad copy */
@@ -101,11 +101,17 @@ function ContactForm({ ctaLabel }: { ctaLabel: string }) {
     e.preventDefault();
     trackAddressSubmit();
     // In production this would POST to a backend; for now redirect to contact page
-    window.location.href = `/contact?name=${encodeURIComponent(form.name)}&phone=${encodeURIComponent(form.phone)}&address=${encodeURIComponent(form.address)}&situation=${encodeURIComponent(form.situation)}`;
+    try {
+      sessionStorage.setItem("alder_contact_draft", JSON.stringify(form));
+    } catch {
+      // Contact page still works if session storage is blocked.
+    }
+    window.location.href = "/contact";
   };
 
   return (
     <form onSubmit={handleSubmit} className="space-y-3">
+      <input type="text" name="company_website" tabIndex={-1} autoComplete="off" aria-hidden="true" defaultValue="" style={{ position: "absolute", left: "-10000px", width: "1px", height: "1px", opacity: 0 }} />
       <input
         type="text"
         placeholder="Your Name"

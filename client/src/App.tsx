@@ -13,6 +13,12 @@ import Home from "./pages/Home";
 const About = lazy(() => import("./pages/About"));
 const AboutConnor = lazy(() => import("./pages/AboutConnor"));
 const Contact = lazy(() => import("./pages/Contact"));
+const LocalCityPage = lazy(() => import("./pages/LocalCityPage"));
+const LocalCountyHub = lazy(() => import("./pages/LocalCountyHub"));
+const SellMobileHomeCash = lazy(() => import("./pages/SellMobileHomeCash"));
+const SellLandCash = lazy(() => import("./pages/SellLandCash"));
+const LocalArticlePage = lazy(() => import("./pages/LocalArticlePage"));
+const SeoGuidePage = lazy(() => import("./pages/SeoGuidePage"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const DontGetWholesaled = lazy(() => import("./pages/DontGetWholesaled"));
@@ -426,6 +432,14 @@ function Router() {
       <Route path="/price-comparison-visalia" component={VisaliaComparison} />
       <Route path="/ads/lead-capture" component={LeadCapture} />
       <Route path="/contact" component={Contact} />
+      <Route path="/blog/fresno-county-probate-house-sale" component={LocalArticlePage} />
+      <Route path="/blog/selling-inherited-house-clovis" component={LocalArticlePage} />
+      <Route path="/blog/foreclosure-help-tulare-kings-county" component={LocalArticlePage} />
+      <Route path="/blog/selling-hanford-house-with-tenants" component={LocalArticlePage} />
+      <Route path="/blog/cash-offer-vs-listing-madera" component={LocalArticlePage} />
+      <Route path="/blog/selling-inherited-house-selma" component={LocalArticlePage} />
+      <Route path="/blog/sanger-probate-and-inherited-homes" component={LocalArticlePage} />
+      <Route path="/blog/reedley-foreclosure-and-as-is-sale" component={LocalArticlePage} />
       <Route path="/blog" component={Blog} />
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/faq" component={FAQPage} />
@@ -566,41 +580,41 @@ function Router() {
       <Route path="/sell-home-retirement-fresno" component={SeniorSeller} />
       <Route path="/sell-parents-house-fresno" component={ParentsHouse} />
       <Route path="/sell-my-house" component={SellMyHouse} />
-      <Route path="/sell-my-house-fresno-ca" component={SellMyHouseFresno} />
+      <Route path="/sell-my-house-fresno-ca"><Redirect to="/we-buy-houses-fresno" /></Route>
       <Route path="/sell-my-house-fresno"><Redirect to="/sell-my-house-fresno-ca" /></Route>
-      <Route path="/sell-my-house-visalia-ca" component={SellMyHouseVisalia} />
+      <Route path="/sell-my-house-visalia-ca"><Redirect to="/we-buy-houses-visalia" /></Route>
       <Route path="/sell-my-house-visalia"><Redirect to="/sell-my-house-visalia-ca" /></Route>
       <Route path="/sell-my-home-visalia"><Redirect to="/sell-my-house-visalia-ca" /></Route>
       <Route path="/sell-house-visalia-ca"><Redirect to="/sell-my-house-visalia-ca" /></Route>
-      <Route path="/sell-my-house-bakersfield-ca" component={SellMyHouseBakersfield} />
+      <Route path="/sell-my-house-bakersfield-ca"><Redirect to="/we-buy-houses-bakersfield" /></Route>
       <Route path="/sell-my-house-bakersfield"><Redirect to="/sell-my-house-bakersfield-ca" /></Route>
       <Route path="/sell-my-home-bakersfield"><Redirect to="/sell-my-house-bakersfield-ca" /></Route>
       <Route path="/sell-house-bakersfield-ca"><Redirect to="/sell-my-house-bakersfield-ca" /></Route>
       <Route path="/cash-home-buyer-bakersfield"><Redirect to="/sell-my-house-bakersfield-ca" /></Route>
-      <Route path="/sell-my-house-clovis-ca" component={SellMyHouseClovis} />
+      <Route path="/sell-my-house-clovis-ca"><Redirect to="/we-buy-houses-clovis" /></Route>
       <Route path="/sell-my-house-clovis"><Redirect to="/sell-my-house-clovis-ca" /></Route>
       <Route path="/sell-my-home-clovis"><Redirect to="/sell-my-house-clovis-ca" /></Route>
       <Route path="/sell-house-clovis-ca"><Redirect to="/sell-my-house-clovis-ca" /></Route>
-      <Route path="/sell-my-house-madera-ca" component={SellMyHouseMadera} />
+      <Route path="/sell-my-house-madera-ca"><Redirect to="/we-buy-houses-madera" /></Route>
       <Route path="/sell-my-house-madera"><Redirect to="/sell-my-house-madera-ca" /></Route>
       <Route path="/sell-my-home-madera"><Redirect to="/sell-my-house-madera-ca" /></Route>
       <Route path="/sell-house-madera-ca"><Redirect to="/sell-my-house-madera-ca" /></Route>
-      <Route path="/sell-my-house-hanford-ca" component={SellMyHouseHanford} />
+      <Route path="/sell-my-house-hanford-ca"><Redirect to="/we-buy-houses-hanford" /></Route>
       <Route path="/sell-my-house-hanford"><Redirect to="/sell-my-house-hanford-ca" /></Route>
       <Route path="/sell-my-home-hanford"><Redirect to="/sell-my-house-hanford-ca" /></Route>
       <Route path="/sell-house-hanford-ca"><Redirect to="/sell-my-house-hanford-ca" /></Route>
-      <Route path="/sell-my-house-kingsburg-ca" component={SellMyHouseKingsburg} />
+      <Route path="/sell-my-house-kingsburg-ca"><Redirect to="/we-buy-houses-kingsburg" /></Route>
       <Route path="/sell-my-house-kingsburg"><Redirect to="/sell-my-house-kingsburg-ca" /></Route>
       <Route path="/sell-my-home-kingsburg"><Redirect to="/sell-my-house-kingsburg-ca" /></Route>
       <Route path="/sell-my-house-kerman-ca" component={SellMyHouseKerman} />
       <Route path="/sell-my-house-kerman"><Redirect to="/sell-my-house-kerman-ca" /></Route>
       <Route path="/sell-my-home-kerman"><Redirect to="/sell-my-house-kerman-ca" /></Route>
-      <Route path="/sell-house-fast-kerman-ca" component={SellHouseFastKerman} />
+      <Route path="/sell-house-fast-kerman-ca"><Redirect to="/we-buy-houses-kerman" /></Route>
       <Route path="/cash-home-buyers-kerman-ca"><Redirect to="/sell-my-house-kerman-ca" /></Route>
       <Route path="/sell-my-house-chowchilla-ca" component={SellMyHouseChowchilla} />
       <Route path="/sell-my-house-chowchilla"><Redirect to="/sell-my-house-chowchilla-ca" /></Route>
       <Route path="/sell-my-home-chowchilla"><Redirect to="/sell-my-house-chowchilla-ca" /></Route>
-      <Route path="/sell-house-fast-chowchilla-ca" component={SellHouseFastChowchilla} />
+      <Route path="/sell-house-fast-chowchilla-ca"><Redirect to="/we-buy-houses-chowchilla" /></Route>
       <Route path="/cash-home-buyers-chowchilla-ca"><Redirect to="/sell-my-house-chowchilla-ca" /></Route>
       <Route path="/sell-my-house-stockton-ca" component={SellMyHouseStockton} />
       <Route path="/sell-my-house-stockton"><Redirect to="/sell-my-house-stockton-ca" /></Route>
@@ -608,28 +622,28 @@ function Router() {
       <Route path="/sell-my-house-modesto-ca" component={SellMyHouseModesto} />
       <Route path="/sell-my-house-modesto"><Redirect to="/sell-my-house-modesto-ca" /></Route>
       <Route path="/sell-my-home-modesto"><Redirect to="/sell-my-house-modesto-ca" /></Route>
-      <Route path="/sell-my-house-merced-ca" component={SellMyHouseMerced} />
+      <Route path="/sell-my-house-merced-ca"><Redirect to="/we-buy-houses-merced" /></Route>
       <Route path="/sell-my-house-merced"><Redirect to="/sell-my-house-merced-ca" /></Route>
       <Route path="/sell-my-home-merced"><Redirect to="/sell-my-house-merced-ca" /></Route>
-      <Route path="/sell-my-house-tulare-ca" component={SellMyHouseTulare} />
+      <Route path="/sell-my-house-tulare-ca"><Redirect to="/we-buy-houses-tulare" /></Route>
       <Route path="/sell-my-house-tulare"><Redirect to="/sell-my-house-tulare-ca" /></Route>
       <Route path="/sell-my-home-tulare"><Redirect to="/sell-my-house-tulare-ca" /></Route>
-      <Route path="/sell-my-house-porterville-ca" component={SellMyHousePorterville} />
+      <Route path="/sell-my-house-porterville-ca"><Redirect to="/we-buy-houses-porterville" /></Route>
       <Route path="/sell-my-house-porterville"><Redirect to="/sell-my-house-porterville-ca" /></Route>
       <Route path="/sell-my-home-porterville"><Redirect to="/sell-my-house-porterville-ca" /></Route>
       <Route path="/sell-my-house-turlock-ca" component={SellMyHouseTurlock} />
       <Route path="/sell-my-house-turlock"><Redirect to="/sell-my-house-turlock-ca" /></Route>
       <Route path="/sell-my-home-turlock"><Redirect to="/sell-my-house-turlock-ca" /></Route>
-      <Route path="/sell-my-house-lemoore-ca" component={SellMyHouseLemoore} />
+      <Route path="/sell-my-house-lemoore-ca"><Redirect to="/we-buy-houses-lemoore" /></Route>
       <Route path="/sell-my-house-lemoore"><Redirect to="/sell-my-house-lemoore-ca" /></Route>
       <Route path="/sell-my-home-lemoore"><Redirect to="/sell-my-house-lemoore-ca" /></Route>
-      <Route path="/sell-my-house-selma-ca" component={SellMyHouseSelma} />
+      <Route path="/sell-my-house-selma-ca"><Redirect to="/we-buy-houses-selma" /></Route>
       <Route path="/sell-my-house-selma"><Redirect to="/sell-my-house-selma-ca" /></Route>
       <Route path="/sell-my-home-selma"><Redirect to="/sell-my-house-selma-ca" /></Route>
-      <Route path="/sell-my-house-sanger-ca" component={SellMyHouseSanger} />
+      <Route path="/sell-my-house-sanger-ca"><Redirect to="/we-buy-houses-sanger" /></Route>
       <Route path="/sell-my-house-sanger"><Redirect to="/sell-my-house-sanger-ca" /></Route>
       <Route path="/sell-my-home-sanger"><Redirect to="/sell-my-house-sanger-ca" /></Route>
-      <Route path="/sell-my-house-reedley-ca" component={SellMyHouseReedley} />
+      <Route path="/sell-my-house-reedley-ca"><Redirect to="/we-buy-houses-reedley" /></Route>
       <Route path="/sell-my-house-reedley"><Redirect to="/sell-my-house-reedley-ca" /></Route>
       <Route path="/sell-my-home-reedley"><Redirect to="/sell-my-house-reedley-ca" /></Route>
       <Route path="/sell-house-as-is-fresno" component={SellHouseAsIsFresno} />
@@ -666,17 +680,17 @@ function Router() {
       <Route path="/url-structure"><Redirect to="/site-architecture" /></Route>
       <Route path="/we-buy-houses-fresno-scam"><Redirect to="/wholesaler-warning" /></Route>
       <Route path="/cash-buyer-vs-wholesaler"><Redirect to="/wholesaler-warning" /></Route>
-      <Route path="/sell-house-fast-fresno-ca" component={SellHouseFastFresno} />
+      <Route path="/sell-house-fast-fresno-ca"><Redirect to="/we-buy-houses-fresno" /></Route>
       <Route path="/sell-house-fast-fresno"><Redirect to="/sell-house-fast-fresno-ca" /></Route>
       <Route path="/sell-my-house-fast-fresno"><Redirect to="/sell-house-fast-fresno-ca" /></Route>
-      <Route path="/sell-house-fast-clovis-ca" component={SellHouseFastClovis} />
+      <Route path="/sell-house-fast-clovis-ca"><Redirect to="/we-buy-houses-clovis" /></Route>
       <Route path="/sell-house-fast-visalia-ca" component={SellHouseFastVisalia} />
       <Route path="/sell-house-fast-bakersfield-ca" component={SellHouseFastBakersfield} />
-      <Route path="/sell-house-fast-madera-ca" component={SellHouseFastMadera} />
-      <Route path="/sell-my-house-fast-madera" component={WeBuyHousesMadera} />
-      <Route path="/we-buy-houses-madera-ca"><Redirect to="/sell-my-house-fast-madera" /></Route>
+      <Route path="/sell-house-fast-madera-ca"><Redirect to="/we-buy-houses-madera" /></Route>
+      <Route path="/sell-my-house-fast-madera"><Redirect to="/we-buy-houses-madera" /></Route>
+      <Route path="/we-buy-houses-madera-ca"><Redirect to="/we-buy-houses-madera" /></Route>
       <Route path="/cash-home-buyers-madera"><Redirect to="/sell-my-house-fast-madera" /></Route>
-      <Route path="/sell-house-fast-tulare-ca" component={SellHouseFastTulare} />
+      <Route path="/sell-house-fast-tulare-ca"><Redirect to="/we-buy-houses-tulare" /></Route>
       <Route path="/sell-house-fast-stockton-ca" component={SellHouseFastStockton} />
       <Route path="/sell-house-fast-modesto-ca" component={SellHouseFastModesto} />
       <Route path="/san-joaquin-county" component={SanJoaquinCountyHub} />
@@ -691,23 +705,24 @@ function Router() {
       <Route path="/cash-offer-calculator" component={CashOfferCalculator} />
 
       {/* City pages */}
-      <Route path="/we-buy-houses-fresno" component={FresnoPage} />
-      <Route path="/we-buy-houses-clovis" component={ClovisPage} />
-      <Route path="/we-buy-houses-sanger" component={SangerPage} />
-      <Route path="/we-buy-houses-coarsegold-ca" component={CoarsegoldPage} />
-      <Route path="/we-buy-houses-selma" component={SelmaPage} />
-      <Route path="/we-buy-houses-madera" component={MaderaPage} />
-      <Route path="/we-buy-houses-visalia" component={VisaliaPage} />
-      <Route path="/we-buy-houses-hanford" component={HanfordPage} />
-      <Route path="/sell-house-fast-hanford-ca" component={SellHouseFastHanford} />
+      <Route path="/we-buy-houses-fresno" component={LocalCityPage} />
+      <Route path="/we-buy-houses-clovis" component={LocalCityPage} />
+      <Route path="/we-buy-houses-sanger" component={LocalCityPage} />
+      <Route path="/we-buy-houses-coarsegold-ca"><Redirect to="/we-buy-houses-coarsegold" /></Route>
+      <Route path="/we-buy-houses-coarsegold" component={LocalCityPage} />
+      <Route path="/we-buy-houses-selma" component={LocalCityPage} />
+      <Route path="/we-buy-houses-madera" component={LocalCityPage} />
+      <Route path="/we-buy-houses-visalia" component={LocalCityPage} />
+      <Route path="/we-buy-houses-hanford" component={LocalCityPage} />
+      <Route path="/sell-house-fast-hanford-ca"><Redirect to="/we-buy-houses-hanford" /></Route>
       <Route path="/hanford-neighborhoods/downtown-hanford" component={DowntownHanford} />
       <Route path="/hanford-neighborhoods/north-hanford" component={NorthHanford} />
       <Route path="/hanford-neighborhoods/south-hanford" component={SouthHanford} />
       <Route path="/hanford-neighborhoods/east-hanford" component={EastHanford} />
-      <Route path="/we-buy-houses-reedley" component={ReedleyPage} />
-      <Route path="/we-buy-houses-bakersfield" component={BakersfieldPage} />
-      <Route path="/we-buy-houses-lemoore" component={LemooreePage} />
-      <Route path="/we-buy-houses-tulare" component={TularePage} />
+      <Route path="/we-buy-houses-reedley" component={LocalCityPage} />
+      <Route path="/we-buy-houses-bakersfield" component={LocalCityPage} />
+      <Route path="/we-buy-houses-lemoore" component={LocalCityPage} />
+      <Route path="/we-buy-houses-tulare" component={LocalCityPage} />
       <Route path="/tulare-neighborhoods/downtown-tulare" component={DowntownTulare} />
       <Route path="/tulare-neighborhoods/north-tulare" component={NorthTulare} />
       <Route path="/tulare-neighborhoods/south-tulare" component={SouthTulare} />
@@ -720,25 +735,25 @@ function Router() {
       <Route path="/madera-neighborhoods/north-madera" component={NorthMadera} />
       <Route path="/madera-neighborhoods/south-madera" component={SouthMadera} />
       <Route path="/madera-neighborhoods/east-madera" component={EastMadera} />
-      <Route path="/we-buy-houses-porterville" component={PortervillePage} />
-      <Route path="/we-buy-houses-merced" component={MercedPage} />
-      <Route path="/we-buy-houses-stockton" component={StocktonPage} />
-      <Route path="/we-buy-houses-modesto" component={ModestoPage} />
-      <Route path="/we-buy-houses-turlock" component={TurlockPage} />
+      <Route path="/we-buy-houses-porterville" component={LocalCityPage} />
+      <Route path="/we-buy-houses-merced" component={LocalCityPage} />
+      <Route path="/we-buy-houses-stockton" component={LocalCityPage} />
+      <Route path="/we-buy-houses-modesto" component={LocalCityPage} />
+      <Route path="/we-buy-houses-turlock" component={LocalCityPage} />
       <Route path="/we-buy-houses-kings-county" component={KingsCountyPage} />
-      <Route path="/kings-county" component={KingsCountyHub} />
+      <Route path="/kings-county" component={LocalCountyHub} />
       <Route path="/we-buy-houses-san-joaquin-county" component={SanJoaquinPage} />
-      <Route path="/we-buy-houses-dinuba" component={DinubaPage} />
-      <Route path="/we-buy-houses-parlier" component={ParlierPage} />
-      <Route path="/fresno-county" component={FresnoCountyHub} />
+      <Route path="/we-buy-houses-dinuba" component={LocalCityPage} />
+      <Route path="/we-buy-houses-parlier" component={LocalCityPage} />
+      <Route path="/fresno-county" component={LocalCountyHub} />
       <Route path="/fresno-real-estate-resources" component={FresnoRealEstateResources} />
-      <Route path="/we-buy-houses-fowler" component={FowlerPage} />
-      <Route path="/we-buy-houses-kingsburg" component={KingsburgPage} />
-      <Route path="/we-buy-houses-avenal" component={AvenalPage} />
-      <Route path="/we-buy-houses-coalinga" component={CoalingaPage} />
-      <Route path="/we-buy-houses-tracy" component={TracyPage} />
-      <Route path="/we-buy-houses-lodi" component={LodiPage} />
-      <Route path="/we-buy-houses-manteca" component={MantecaPage} />
+      <Route path="/we-buy-houses-fowler" component={LocalCityPage} />
+      <Route path="/we-buy-houses-kingsburg" component={LocalCityPage} />
+      <Route path="/we-buy-houses-avenal" component={LocalCityPage} />
+      <Route path="/we-buy-houses-coalinga" component={LocalCityPage} />
+      <Route path="/we-buy-houses-tracy" component={LocalCityPage} />
+      <Route path="/we-buy-houses-lodi" component={LocalCityPage} />
+      <Route path="/we-buy-houses-manteca" component={LocalCityPage} />
       <Route path="/stockton-housing-market" component={StocktonHousingMarket} />
       <Route path="/modesto-housing-market" component={ModestoHousingMarket} />
 
@@ -849,31 +864,31 @@ function Router() {
       <Route path="/sanger-neighborhoods/west-sanger" component={WestSanger} />
       <Route path="/sanger-neighborhoods/kings-canyon-corridor" component={KingsCanyonCorridor} />
       {/* Sell Fast Pages */}
-      <Route path="/sell-house-fast-reedley-ca" component={SellHouseFastReedley} />
-      <Route path="/sell-house-fast-selma-ca" component={SellHouseFastSelma} />
-      <Route path="/sell-house-fast-sanger-ca" component={SellHouseFastSanger} />
-      <Route path="/we-buy-houses-orange-cove" component={OrangeCovePage} />
-      <Route path="/we-buy-houses-cutler-orosi" component={CutlerOrosiPage} />
+      <Route path="/sell-house-fast-reedley-ca"><Redirect to="/we-buy-houses-reedley" /></Route>
+      <Route path="/sell-house-fast-selma-ca"><Redirect to="/we-buy-houses-selma" /></Route>
+      <Route path="/sell-house-fast-sanger-ca"><Redirect to="/we-buy-houses-sanger" /></Route>
+      <Route path="/we-buy-houses-orange-cove" component={LocalCityPage} />
+      <Route path="/we-buy-houses-cutler-orosi" component={LocalCityPage} />
       <Route path="/sell-house-fast-orange-cove-ca" component={SellHouseFastOrangeCove} />
-      <Route path="/sell-house-fast-dinuba-ca" component={SellHouseFastDinuba} />
-      <Route path="/sell-house-fast-kingsburg-ca" component={SellHouseFastKingsburg} />
-      <Route path="/sell-house-fast-fowler-ca" component={SellHouseFastFowler} />
+      <Route path="/sell-house-fast-dinuba-ca"><Redirect to="/we-buy-houses-dinuba" /></Route>
+      <Route path="/sell-house-fast-kingsburg-ca"><Redirect to="/we-buy-houses-kingsburg" /></Route>
+      <Route path="/sell-house-fast-fowler-ca"><Redirect to="/we-buy-houses-fowler" /></Route>
       {/* Housing Market Pages */}
       <Route path="/reedley-housing-market" component={ReedleyHousingMarket} />
       <Route path="/selma-housing-market" component={SelmaHousingMarket} />
       <Route path="/sanger-housing-market" component={SangerHousingMarket} />
       <Route path="/stanislaus-county" component={StanislausCountyHub} />
-      <Route path="/sell-house-fast-porterville-ca" component={SellHouseFastPorterville} />
-      <Route path="/we-buy-houses-lindsay" component={LindsayPage} />
-      <Route path="/sell-house-fast-merced-ca" component={SellHouseFastMerced} />
+      <Route path="/sell-house-fast-porterville-ca"><Redirect to="/we-buy-houses-porterville" /></Route>
+      <Route path="/we-buy-houses-lindsay" component={LocalCityPage} />
+      <Route path="/sell-house-fast-merced-ca"><Redirect to="/we-buy-houses-merced" /></Route>
       <Route path="/sell-my-house-fast-merced-ca"><Redirect to="/sell-house-fast-merced-ca" /></Route>
       <Route path="/cash-home-buyers-merced-ca"><Redirect to="/sell-house-fast-merced-ca" /></Route>
-      <Route path="/we-buy-houses-merced-ca"><Redirect to="/sell-house-fast-merced-ca" /></Route>
-      <Route path="/sell-house-fast-lemoore-ca" component={SellHouseFastLemoore} />
+      <Route path="/we-buy-houses-merced-ca"><Redirect to="/we-buy-houses-merced" /></Route>
+      <Route path="/sell-house-fast-lemoore-ca"><Redirect to="/we-buy-houses-lemoore" /></Route>
       <Route path="/sell-house-fast-turlock-ca" component={SellHouseFastTurlock} />
       <Route path="/sell-my-house-fast-turlock-ca"><Redirect to="/sell-house-fast-turlock-ca" /></Route>
       <Route path="/cash-home-buyers-turlock-ca"><Redirect to="/sell-house-fast-turlock-ca" /></Route>
-      <Route path="/we-buy-houses-turlock-ca"><Redirect to="/sell-house-fast-turlock-ca" /></Route>
+      <Route path="/we-buy-houses-turlock-ca"><Redirect to="/we-buy-houses-turlock" /></Route>
       <Route path="/how-much-do-cash-buyers-pay-for-houses" component={HowMuchCashBuyersPay} />
       <Route path="/leave-a-review" component={LeaveAReview} />
       <Route path="/terms-of-service"><Redirect to="/terms" /></Route>
@@ -892,8 +907,8 @@ function Router() {
       <Route path="/how-much-do-cash-home-buyers-pay"><Redirect to="/how-much-do-cash-buyers-pay-for-houses" /></Route>
       <Route path="/sell-my-house-fast-lemoore-ca"><Redirect to="/sell-house-fast-lemoore-ca" /></Route>
       <Route path="/cash-home-buyers-lemoore-ca"><Redirect to="/sell-house-fast-lemoore-ca" /></Route>
-      <Route path="/we-buy-houses-lemoore-ca"><Redirect to="/sell-house-fast-lemoore-ca" /></Route>
-      <Route path="/sell-house-fast-lindsay-ca" component={SellHouseFastLindsay} />
+      <Route path="/we-buy-houses-lemoore-ca"><Redirect to="/we-buy-houses-lemoore" /></Route>
+      <Route path="/sell-house-fast-lindsay-ca"><Redirect to="/we-buy-houses-lindsay" /></Route>
       <Route path="/sell-house-fast-delano-ca" component={SellHouseFastDelano} />
       <Route path="/sell-house-fast-wasco-ca" component={SellHouseFastWasco} />
       <Route path="/sell-house-fast-corcoran-ca" component={SellHouseFastCorcoran} />
@@ -901,22 +916,22 @@ function Router() {
       <Route path="/sell-my-house-fast-armona-ca"><Redirect to="/sell-house-fast-armona-ca" /></Route>
       <Route path="/cash-home-buyers-armona-ca"><Redirect to="/sell-house-fast-armona-ca" /></Route>
       <Route path="/we-buy-houses-armona"><Redirect to="/sell-house-fast-armona-ca" /></Route>
-      <Route path="/sell-house-fast-friant-ca" component={SellHouseFastFriant} />
+      <Route path="/sell-house-fast-friant-ca"><Redirect to="/we-buy-houses-friant" /></Route>
       <Route path="/sell-my-house-fast-friant-ca"><Redirect to="/sell-house-fast-friant-ca" /></Route>
       <Route path="/cash-home-buyers-friant-ca"><Redirect to="/sell-house-fast-friant-ca" /></Route>
-      <Route path="/we-buy-houses-friant"><Redirect to="/sell-house-fast-friant-ca" /></Route>
+      <Route path="/we-buy-houses-friant" component={LocalCityPage} />
       <Route path="/sell-house-fast-mcfarland-ca" component={SellHouseFastMcFarland} />
       <Route path="/sell-house-fast-shafter-ca" component={SellHouseFastShafter} />
       <Route path="/seller-education" component={SellerEducation} />
       <Route path="/sell-my-house-fast-lindsay"><Redirect to="/sell-house-fast-lindsay-ca" /></Route>
       <Route path="/cash-home-buyer-lindsay-ca"><Redirect to="/sell-house-fast-lindsay-ca" /></Route>
-      <Route path="/we-buy-houses-exeter" component={ExeterPage} />
-      <Route path="/we-buy-houses-strathmore" component={StrathmoreePage} />
-      <Route path="/tulare-county" component={TulareCountyHub} />
+      <Route path="/we-buy-houses-exeter" component={LocalCityPage} />
+      <Route path="/we-buy-houses-strathmore" component={LocalCityPage} />
+      <Route path="/tulare-county" component={LocalCountyHub} />
       <Route path="/porterville-housing-market" component={PortervilleHousingMarket} />
-      <Route path="/we-buy-houses-woodlake" component={WoodlakePage} />
-      <Route path="/sell-house-fast-exeter-ca" component={SellHouseFastExeter} />
-      <Route path="/sell-your-home-fresno" component={SellYourHomeFresno} />
+      <Route path="/we-buy-houses-woodlake" component={LocalCityPage} />
+      <Route path="/sell-house-fast-exeter-ca"><Redirect to="/we-buy-houses-exeter" /></Route>
+      <Route path="/sell-your-home-fresno"><Redirect to="/we-buy-houses-fresno" /></Route>
       <Route path="/sell-my-home-fresno"><Redirect to="/sell-your-home-fresno" /></Route>
       <Route path="/buy-my-house-cash-fresno"><Redirect to="/sell-your-home-fresno" /></Route>
       <Route path="/thank-you" component={ThankYou} />
@@ -968,6 +983,41 @@ function Router() {
       <Route path="/sell-rental-property-bakersfield" component={LandlordBakersfield} />
       <Route path="/sell-rental-property-fresno" component={LandlordFresno} />
       <Route path="/admin"><Redirect to="/admin/leads" /></Route>
+            <Route path="/we-buy-houses-kerman" component={LocalCityPage} />
+      <Route path="/we-buy-houses-chowchilla" component={LocalCityPage} />
+      <Route path="/we-buy-houses-oakhurst" component={LocalCityPage} />
+      <Route path="/we-buy-houses-friant" component={LocalCityPage} />
+      <Route path="/we-buy-houses-coarsegold" component={LocalCityPage} />
+      <Route path="/madera-county" component={LocalCountyHub} />
+      <Route path="/merced-county" component={LocalCountyHub} />
+      <Route path="/sell-mobile-home-for-cash-fresno" component={SellMobileHomeCash} />
+      <Route path="/sell-land-for-cash-fresno" component={SellLandCash} />
+      <Route path="/how-to-choose-a-cash-home-buyer-fresno" component={SeoGuidePage} />
+      <Route path="/cash-home-buyers-ca-alternative" component={SeoGuidePage} />
+      <Route path="/559-home-buyers-reviews" component={SeoGuidePage} />
+      <Route path="/osborne-homes-alternative" component={SeoGuidePage} />
+      <Route path="/ko-homes-alternative" component={SeoGuidePage} />
+      <Route path="/greimagined-alternative" component={SeoGuidePage} />
+      <Route path="/pinnacle-investments-alternative" component={SeoGuidePage} />
+      <Route path="/home-helpers-group-alternative" component={SeoGuidePage} />
+      <Route path="/romine-group-reviews" component={SeoGuidePage} />
+      <Route path="/webuyhouses-com-alternative" component={SeoGuidePage} />
+      <Route path="/opendoor-alternative-fresno" component={SeoGuidePage} />
+      <Route path="/homevestors-alternative-fresno" component={SeoGuidePage} />
+      <Route path="/sell-house-as-is-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-foundation-problems-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-code-violations-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-after-a-death-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-rental-with-tenants-central-valley" component={SeoGuidePage} />
+      <Route path="/avoid-foreclosure-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-tax-lien-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-divorce-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-relocating-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-needs-cleanout-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-fire-damaged-house-central-valley" component={SeoGuidePage} />
+      <Route path="/sell-house-without-a-realtor-central-valley" component={SeoGuidePage} />
+      <Route path="/how-much-will-a-cash-buyer-pay" component={SeoGuidePage} />
+      <Route path="/cash-offer-calculator-guide" component={SeoGuidePage} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>

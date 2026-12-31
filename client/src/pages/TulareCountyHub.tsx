@@ -16,7 +16,7 @@ const cities = [
   {
     name: "Visalia",
     slug: "/we-buy-houses-visalia",
-    fastSale: "/sell-house-fast-visalia-ca",
+    fastSale: "/we-buy-houses-visalia",
     market: "/visalia-housing-market",
     neighborhoods: null,
     pop: "145,000",
@@ -38,7 +38,7 @@ const cities = [
   {
     name: "Porterville",
     slug: "/we-buy-houses-porterville",
-    fastSale: "/sell-house-fast-porterville-ca",
+    fastSale: "/we-buy-houses-porterville",
     market: "/porterville-housing-market",
     neighborhoods: null,
     pop: "60,000",
@@ -49,7 +49,7 @@ const cities = [
   {
     name: "Lindsay",
     slug: "/we-buy-houses-lindsay",
-    fastSale: "/sell-house-fast-porterville-ca",
+    fastSale: "/we-buy-houses-porterville",
     market: null,
     neighborhoods: null,
     pop: "13,000",

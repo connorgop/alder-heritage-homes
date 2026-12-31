@@ -15,7 +15,7 @@ const PHONE_HREF = "tel:5592818016";
 const cityFastSaleLinks = [
   {
     name: "Fresno",
-    href: "/sell-house-fast-fresno-ca",
+    href: "/we-buy-houses-fresno",
     county: "Fresno County",
     tagline: "Close in 7 days, any condition",
     highlight: "Most active market",
@@ -29,14 +29,14 @@ const cityFastSaleLinks = [
   },
   {
     name: "Visalia",
-    href: "/sell-house-fast-visalia-ca",
+    href: "/we-buy-houses-visalia",
     county: "Tulare County",
     tagline: "Fast cash offers in Tulare County",
     highlight: "Agricultural & suburban",
   },
   {
     name: "Bakersfield",
-    href: "/sell-house-fast-bakersfield-ca",
+    href: "/we-buy-houses-bakersfield",
     county: "Kern County",
     tagline: "Kern County's trusted cash buyer",
     highlight: "Oil country expertise",
@@ -57,7 +57,7 @@ const cityFastSaleLinks = [
   },
   {
     name: "Merced",
-    href: "/blog/sell-house-fast-merced-ca",
+    href: "/we-buy-houses-merced",
     county: "Merced County",
     tagline: "UC Merced area specialists",
     highlight: "Rural & suburban properties",
@@ -71,7 +71,7 @@ const cityFastSaleLinks = [
   },
   {
     name: "Porterville",
-    href: "/blog/sell-house-fast-porterville-ca",
+    href: "/we-buy-houses-porterville",
     county: "Tulare County",
     tagline: "Foothill & valley properties",
     highlight: "Well/septic properties OK",

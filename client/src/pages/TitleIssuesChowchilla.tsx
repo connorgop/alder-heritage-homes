@@ -9,8 +9,8 @@ export default function TitleIssuesChowchilla() {
       slug="/sell-house-title-issues-chowchilla"
       citySlug="chowchilla"
       marketNote="Chowchilla title issues often come up with inherited homes, older properties, rural edges, tax balances, and ownership paperwork that was never cleaned up after a death or family transfer."
-      relatedFastSaleHref="/sell-house-fast-chowchilla-ca"
-      relatedSellMyHouseHref="/sell-my-house-chowchilla-ca"
+      relatedFastSaleHref="/we-buy-houses-chowchilla"
+      relatedSellMyHouseHref="/we-buy-houses-chowchilla"
     />
   );
 }

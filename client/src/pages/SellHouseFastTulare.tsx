@@ -13,7 +13,7 @@ export default function SellHouseFastTulare() {
       intro="Alder Heritage Homes is Tulare County's trusted cash home buyer. We purchase homes in Tulare, Porterville, Lindsay, Dinuba, Exeter, Farmersville, and all surrounding communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1400&q=80"
       heroImageAlt="Sell house fast Tulare CA — cash home buyer"
-      slug="/sell-house-fast-tulare-ca"
+      slug="/we-buy-houses-tulare"
       metaDescription="Sell your Tulare CA home for cash. Alder Heritage Homes buys houses throughout Tulare County — Tulare, Porterville, Lindsay, Dinuba, Exeter. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",
@@ -79,7 +79,7 @@ export default function SellHouseFastTulare() {
       ]}
       relatedLinks={[
         { label: "We Buy Houses in Visalia", href: "/we-buy-houses-visalia" },
-        { label: "Sell House Fast in Visalia", href: "/sell-house-fast-visalia-ca" },
+        { label: "Sell House Fast in Visalia", href: "/we-buy-houses-visalia" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
         { label: "Sell House As-Is", href: "/sell-house-as-is-fresno" },

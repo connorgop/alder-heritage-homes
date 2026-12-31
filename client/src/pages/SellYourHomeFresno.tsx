@@ -14,7 +14,7 @@ export default function SellYourHomeFresnoPage() {
       subtitle="We buy houses for cash — no repairs, no commissions, close in 7 days. Licensed CA buyer DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1400&q=80"
       heroImageAlt="Fresno California home for sale — we buy houses cash"
-      slug="/sell-your-home-fresno"
+      slug="/we-buy-houses-fresno"
       metaDescription="Sell your home in Fresno CA fast. We buy houses for cash — any condition, no repairs, no commissions, close in 7 days. Licensed CA buyer DRE #02219124. Free offer."
       intro="Thinking about selling your home in Fresno? Whether you need to sell fast, avoid repairs, skip the agent commissions, or just want a simple stress-free sale — Alder Heritage Homes buys homes directly for cash. We are a licensed California real estate agent (DRE #02219124), not a wholesaler. You deal with one person from first call to closing check."
       sections={[
@@ -128,7 +128,7 @@ export default function SellYourHomeFresnoPage() {
       ctaBody="Call (559) 281-8016 or enter your address below. We'll text you a fair cash offer within 24 hours — no repairs, no commissions, no obligation. Licensed CA buyer DRE #02219124."
       relatedLinks={[
         { label: "We Buy Houses Fresno CA", href: "/we-buy-houses-fresno" },
-        { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno" },
+        { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
         { label: "We Buy Houses Clovis CA", href: "/we-buy-houses-clovis" },
         { label: "Fresno Housing Market 2026", href: "/fresno-housing-market" },
         { label: "Fresno Neighborhoods Hub", href: "/fresno-neighborhoods" },

@@ -10,9 +10,10 @@ import { MapPin, Search, Home, TrendingUp, Clock, AlertCircle, ArrowRight, Phone
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 
-const API_KEY = import.meta.env.VITE_FRONTEND_FORGE_API_KEY;
-const FORGE_BASE_URL = import.meta.env.VITE_FRONTEND_FORGE_API_URL || "https://forge.butterfly-effect.dev";
-const MAPS_PROXY_URL = `${FORGE_BASE_URL}/v1/maps/proxy`;
+const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+const MAPS_SCRIPT_URL = API_KEY
+  ? `https://maps.googleapis.com/maps/api/js?key=${API_KEY}&v=weekly&libraries=places,geocoding`
+  : "";
 
 /* ── Curated Fresno-Area Comparable Sales Data ── */
 interface CompSale {
@@ -303,8 +304,12 @@ function loadMapsScript(): Promise<void> {
       resolve();
       return;
     }
+    if (!MAPS_SCRIPT_URL) {
+      reject(new Error("Google Maps is not configured"));
+      return;
+    }
     const script = document.createElement("script");
-    script.src = `${MAPS_PROXY_URL}/maps/api/js?key=${API_KEY}&v=weekly&libraries=geocoding`;
+    script.src = MAPS_SCRIPT_URL;
     script.async = true;
     script.crossOrigin = "anonymous";
     script.onload = () => { mapsLoaded = true; resolve(); };
@@ -316,32 +321,10 @@ function loadMapsScript(): Promise<void> {
 
 /* ── Geocode address → zip code ── */
 async function geocodeToZip(address: string): Promise<{ zip: string; formattedAddress: string; neighborhood: string } | null> {
-  await loadMapsScript();
-  const geocoder = new google.maps.Geocoder();
-
-  return new Promise((resolve) => {
-    geocoder.geocode({ address: address + ", Fresno, CA" }, (results, status) => {
-      if (status !== "OK" || !results?.[0]) {
-        resolve(null);
-        return;
-      }
-      const result = results[0];
-      let zip = "";
-      let neighborhood = "";
-
-      for (const comp of result.address_components) {
-        if (comp.types.includes("postal_code")) zip = comp.long_name;
-        if (comp.types.includes("neighborhood")) neighborhood = comp.long_name;
-        if (comp.types.includes("sublocality_level_1") && !neighborhood) neighborhood = comp.long_name;
-      }
-
-      resolve({
-        zip,
-        formattedAddress: result.formatted_address,
-        neighborhood,
-      });
-    });
-  });
+  const response = await fetch(`/api/places/geocode?address=${encodeURIComponent(address)}`);
+  if (!response.ok) return null;
+  const data = await response.json() as { result?: { zip: string; formattedAddress: string; neighborhood: string } | null };
+  return data.result ?? null;
 }
 
 /* ── Format helpers ── */
@@ -365,20 +348,13 @@ export default function ComparableSales() {
 
     try {
       const geo = await geocodeToZip(address);
-      if (!geo || !geo.zip) {
-        // Try with just the address as-is
-        const geo2 = await geocodeToZip(address.replace(/, Fresno, CA/i, ""));
-        if (!geo2) {
-          setError("We couldn't find that address. Try entering a Fresno-area street address or zip code.");
-          setLoading(false);
-          return;
-        }
-        const areaData = AREA_DATA[geo2.zip] || FRESNO_FALLBACK;
-        setResult({ area: areaData, zip: geo2.zip, formattedAddress: geo2.formattedAddress, neighborhood: geo2.neighborhood });
-      } else {
-        const areaData = AREA_DATA[geo.zip] || FRESNO_FALLBACK;
-        setResult({ area: areaData, zip: geo.zip, formattedAddress: geo.formattedAddress, neighborhood: geo.neighborhood });
+      if (!geo) {
+        setError("We couldn't find that address. Try entering a Fresno-area street address or zip code.");
+        setLoading(false);
+        return;
       }
+      const areaData = AREA_DATA[geo.zip] || FRESNO_FALLBACK;
+      setResult({ area: areaData, zip: geo.zip, formattedAddress: geo.formattedAddress, neighborhood: geo.neighborhood });
     } catch {
       setError("Something went wrong. Please try again or call us directly.");
     }

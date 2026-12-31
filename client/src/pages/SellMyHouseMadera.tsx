@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w
 export default function SellMyHouseMadera() {
   return (
     <ServicePage
-      slug="/sell-my-house-madera-ca"
+      slug="/we-buy-houses-madera"
       badge="Madera's Trusted Cash Home Buyer"
       title="Sell My House in Madera, CA"
       subtitle="Ready to sell your Madera home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -172,7 +172,7 @@ export default function SellMyHouseMadera() {
       ctaTitle="Ready to Sell Your Madera Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Madera CA", href: "/sell-house-fast-madera-ca" },
+        { label: "Sell House Fast Madera CA", href: "/we-buy-houses-madera" },
         { label: "We Buy Houses Madera", href: "/we-buy-houses-madera" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Sell Inherited House (Probate)", href: "/probate-homes" },

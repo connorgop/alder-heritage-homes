@@ -15,7 +15,7 @@ export default function SellHouseFastExeter() {
       subtitle="Get a fair cash offer within 24 hours. No repairs, no commissions, no fees. Close in 7–14 days or on your timeline."
       heroImage={HERO_IMG}
       heroImageAlt="Sell house fast in Exeter CA — cash home buyer"
-      slug="/sell-house-fast-exeter-ca"
+      slug="/we-buy-houses-exeter"
       metaDescription="Sell your Exeter CA home fast for cash. Fair offer in 24 hours. No repairs, no commissions, no fees. Licensed CA buyer DRE #02219124. Close in 7–14 days."
       intro="Exeter is a small agricultural city of about 11,000 people in Tulare County — the 'City of Murals' — where the conventional buyer pool is limited and homes needing repairs can sit for 60–90 days with no qualified offers. Alder Heritage Homes buys houses in Exeter directly for cash. We are a licensed California real estate agent (DRE #02219124), not a wholesaler. When you sign with us, we are the buyer — no contract flipping, no bait-and-switch."
       sections={[
@@ -124,11 +124,11 @@ We also buy in nearby communities including Porterville, Visalia, Tulare, Lindsa
       ctaBody="Call us at (559) 281-8016 or fill out our form. We'll have a written cash offer in your hands within 24 hours — no pressure, no obligation. Exeter homeowners trust Alder Heritage Homes for fair offers and a smooth, fast closing."
       relatedLinks={[
         { label: "We Buy Houses Exeter CA", href: "/we-buy-houses-exeter" },
-        { label: "Sell House Fast Porterville CA", href: "/sell-house-fast-porterville-ca" },
+        { label: "Sell House Fast Porterville CA", href: "/we-buy-houses-porterville" },
         { label: "Tulare County Hub", href: "/tulare-county" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
-        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
+        { label: "Sell House Fast Visalia CA", href: "/we-buy-houses-visalia" },
       ]}
     />
   );

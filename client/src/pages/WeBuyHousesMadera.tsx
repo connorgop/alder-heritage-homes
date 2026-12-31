@@ -19,7 +19,7 @@ import { Phone, CheckCircle2, ArrowRight, Clock, DollarSign, Home, Star, AlertTr
 
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
-const SLUG = "/sell-my-house-fast-madera";
+const SLUG = "/we-buy-houses-madera";
 
 const faqs = [
   {
@@ -555,10 +555,10 @@ export default function WeBuyHousesMadera() {
           </h3>
           <div className="flex flex-wrap gap-3">
             {[
-              { label: "Sell House Fast — Fresno", href: "/sell-house-fast-fresno-ca" },
-              { label: "Sell House Fast — Visalia", href: "/sell-house-fast-visalia-ca" },
-              { label: "Sell House Fast — Bakersfield", href: "/sell-house-fast-bakersfield-ca" },
-              { label: "Sell House Fast — Hanford", href: "/sell-house-fast-hanford-ca" },
+              { label: "Sell House Fast — Fresno", href: "/we-buy-houses-fresno" },
+              { label: "Sell House Fast — Visalia", href: "/we-buy-houses-visalia" },
+              { label: "Sell House Fast — Bakersfield", href: "/we-buy-houses-bakersfield" },
+              { label: "Sell House Fast — Hanford", href: "/we-buy-houses-hanford" },
               { label: "We Buy Houses — Madera (City Page)", href: "/we-buy-houses-madera" },
               { label: "Foreclosure Help", href: "/foreclosure-help" },
               { label: "Probate & Inherited Homes", href: "/probate-homes" },

@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w
 export default function SellMyHouseHanford() {
   return (
     <ServicePage
-      slug="/sell-my-house-hanford-ca"
+      slug="/we-buy-houses-hanford"
       badge="Hanford's Trusted Cash Home Buyer"
       title="Sell My House in Hanford, CA"
       subtitle="Ready to sell your Hanford home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -168,7 +168,7 @@ export default function SellMyHouseHanford() {
       ctaTitle="Ready to Sell Your Hanford Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Hanford CA", href: "/sell-house-fast-hanford-ca" },
+        { label: "Sell House Fast Hanford CA", href: "/we-buy-houses-hanford" },
         { label: "We Buy Houses Hanford", href: "/we-buy-houses-hanford" },
         { label: "Kings County Hub", href: "/kings-county" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

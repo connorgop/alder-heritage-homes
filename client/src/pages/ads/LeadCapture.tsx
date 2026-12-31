@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useLocation } from 'wouter';
 import { Card } from '@/components/ui/card';
 import { CheckCircle2, Clock, DollarSign, AlertCircle, Phone } from 'lucide-react';
-import { trpc } from '@/lib/trpc';
+import { submitLeadDurable } from '@/lib/submitLead';
 import { toast } from 'sonner';
 import { useConversionTracking } from '@/hooks/useConversionTracking';
 import { formatLeadAttribution } from '@/lib/attribution';
@@ -31,19 +31,7 @@ export default function LeadCapture() {
     situation: 'Need to sell fast',
   });
 
-  const submitLead = trpc.leads.submit.useMutation({
-    onSuccess: () => {
-      // Fire conversion tracking first, then redirect to /thank-you
-      // The ThankYou page fires the Google Ads conversion tag (AW-18059779523/do7rCPPsz5wcEMO7yaND)
-      // Redirecting to /thank-you is required for Google Ads URL-based conversion recording
-      trackFormSubmit();
-      setTimeout(() => setLocation('/thank-you'), 150);
-    },
-    onError: (err) => {
-      toast.error('Something went wrong. Please try again or call us directly.');
-      console.error('Lead submission error:', err);
-    },
-  });
+  const [submitting, setSubmitting] = useState(false);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
@@ -60,22 +48,32 @@ export default function LeadCapture() {
     setStep(2);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.firstName || !formData.phone) {
       toast.error('Please fill in all required fields.');
       return;
     }
-    submitLead.mutate({
-      firstName: formData.firstName,
-      lastName: formData.lastName || 'Not provided',
-      phone: formData.phone,
-      email: formData.email,
-      address: formData.address,
-      city: formData.city,
-      situation: `${formData.situation}\n\nAttribution: ${formatLeadAttribution()}`,
-      source: 'lead-capture',
-    });
+    setSubmitting(true);
+    try {
+      await submitLeadDurable({
+        firstName: formData.firstName,
+        lastName: formData.lastName || 'Not provided',
+        phone: formData.phone,
+        email: formData.email,
+        address: formData.address,
+        city: formData.city,
+        situation: `${formData.situation}\n\nAttribution: ${formatLeadAttribution()}`,
+        source: 'lead-capture',
+      });
+      trackFormSubmit();
+      setTimeout(() => setLocation('/thank-you'), 150);
+    } catch (err) {
+      toast.error('Something went wrong. Please try again or call us directly.');
+      console.error('Lead submission error:', err);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -205,6 +203,7 @@ export default function LeadCapture() {
             {/* Step 2: Contact Info */}
             {step === 2 && (
               <form onSubmit={handleSubmit} className="space-y-6">
+                <input type="text" name="company_website" tabIndex={-1} autoComplete="off" aria-hidden="true" defaultValue="" style={{ position: "absolute", left: "-10000px", width: "1px", height: "1px", opacity: 0 }} />
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">
                   Where Should Connor Send the Offer?
                 </h2>
@@ -283,10 +282,10 @@ export default function LeadCapture() {
                   </button>
                   <button
                     type="submit"
-                    disabled={submitLead.isPending}
+                    disabled={submitting}
                     className="flex-1 bg-green-600 hover:bg-green-700 disabled:bg-green-400 text-white text-lg py-4 font-semibold rounded-lg transition-colors"
                   >
-                    {submitLead.isPending ? 'Sending your request...' : '✓ Send My Address — Get the Offer'}
+                    {submitting ? 'Sending your request...' : '✓ Send My Address — Get the Offer'}
                   </button>
                 </div>
               </form>

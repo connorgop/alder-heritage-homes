@@ -100,12 +100,12 @@ export default function SellHouseFastBakersfield() {
       ]}
       relatedLinks={[
         { label: "We Buy Houses Bakersfield", href: "/we-buy-houses-bakersfield" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
-        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
+        { label: "Sell House Fast Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "Tired Landlord — Sell Your Rental", href: "/sell-house-with-tenants-fresno" },
         { label: "Sell My House — All Options", href: "/sell-my-house" },
       ]}
-      slug="/sell-house-fast-bakersfield-ca"
+      slug="/we-buy-houses-bakersfield"
       metaDescription="Sell your house fast in Bakersfield CA for cash — no repairs, no commissions, close in 7 days. We buy houses throughout Kern County. Licensed CA agent. Call (559) 281-8016."
     />
   );

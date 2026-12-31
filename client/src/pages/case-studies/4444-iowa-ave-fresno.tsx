@@ -92,7 +92,7 @@ export default function IowaAveCaseStudy() {
             <div className="space-y-4">
               <div className="rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/iowa-ave-seller-still_f0f6ba66.webp"
+                  src="/media/iowa-ave-seller-still_f0f6ba66.webp"
                   alt="Connor greeting the seller at 4444 Iowa Ave Fresno on moving day"
                   className="w-full h-auto object-cover"
                   style={{ aspectRatio: "4/3" }}
@@ -107,8 +107,8 @@ export default function IowaAveCaseStudy() {
               {/* Real video from moving day */}
               <div className="rounded-2xl overflow-hidden shadow-xl">
                 <video
-                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/iowa-ave-seller-moving-day_6488ed00.mov"
-                  poster="https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/iowa-ave-seller-still_f0f6ba66.webp"
+                  src="/__cursor/assets/media/iowa-ave-seller-moving-day_6488ed00.mp4"
+                  poster="/media/iowa-ave-seller-still_f0f6ba66.webp"
                   controls
                   playsInline
                   className="w-full"

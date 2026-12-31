@@ -9,8 +9,8 @@ export default function TitleIssuesKingsburg() {
       slug="/sell-house-title-issues-kingsburg"
       citySlug="kingsburg"
       marketNote="Kingsburg title issues often involve inherited homes, older family transfers, rural-edge properties, old deeds of trust, multiple heirs, and estate paperwork that needs to be coordinated before closing."
-      relatedFastSaleHref="/sell-house-fast-kingsburg-ca"
-      relatedSellMyHouseHref="/sell-my-house-kingsburg-ca"
+      relatedFastSaleHref="/we-buy-houses-kingsburg"
+      relatedSellMyHouseHref="/we-buy-houses-kingsburg"
     />
   );
 }

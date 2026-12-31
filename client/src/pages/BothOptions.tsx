@@ -212,8 +212,8 @@ export default function BothOptions() {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { label: "Sell My Home Fresno", href: "/sell-my-house-fresno-ca", tag: "High intent" },
-              { label: "Sell My House Fast Fresno", href: "/sell-house-fast-fresno-ca", tag: "Urgent" },
+              { label: "Sell My Home Fresno", href: "/we-buy-houses-fresno", tag: "High intent" },
+              { label: "Sell My House Fast Fresno", href: "/we-buy-houses-fresno", tag: "Urgent" },
               { label: "Sell House As-Is Fresno", href: "/sell-house-as-is-fresno", tag: "Any condition" },
               { label: "Sell My House for Cash", href: "/sell-my-house-cash-fresno", tag: "Cash offer" },
               { label: "Sell Inherited Property", href: "/sell-inherited-property-fresno", tag: "Probate/estate" },

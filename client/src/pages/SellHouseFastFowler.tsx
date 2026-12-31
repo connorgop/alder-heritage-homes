@@ -13,7 +13,7 @@ export default function SellHouseFastFowler() {
       intro="Alder Heritage Homes is Fowler's trusted cash home buyer. We purchase homes throughout Fowler, Selma, Kingsburg, Reedley, and all surrounding Fresno County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80"
       heroImageAlt="Sell house fast Fowler CA — cash home buyer"
-      slug="/sell-house-fast-fowler-ca"
+      slug="/we-buy-houses-fowler"
       metaDescription="Sell your Fowler CA home for cash. Alder Heritage Homes buys houses throughout Fowler and the southern Fresno County corridor. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",

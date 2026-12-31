@@ -18,12 +18,11 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { trpc } from "@/lib/trpc";
-import { getLoginUrl } from "@/const";
+import { AdminAccessForm } from "@/components/AdminAccessForm";
 import {
   CheckCircle2,
   Clock,
   DollarSign,
-  Home,
   Loader2,
   Phone,
   RefreshCw,
@@ -134,22 +133,7 @@ export default function AdminLeads() {
 
   // Not logged in
   if (!user) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50">
-        <Card className="p-8 text-center max-w-md">
-          <Home className="w-12 h-12 text-orange-500 mx-auto mb-4" />
-          <h1 className="text-2xl font-bold mb-2">Admin Access Required</h1>
-          <p className="text-gray-600 mb-6">
-            Please sign in with your admin account to view leads.
-          </p>
-          <a href={getLoginUrl()}>
-            <Button className="bg-orange-600 hover:bg-orange-700 text-white">
-              Sign In
-            </Button>
-          </a>
-        </Card>
-      </div>
-    );
+    return <AdminAccessForm />;
   }
 
   // Not admin

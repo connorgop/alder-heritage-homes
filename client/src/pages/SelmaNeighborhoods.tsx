@@ -91,7 +91,7 @@ export default function SelmaNeighborhoods() {
                 <Link href="/we-buy-houses-selma" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   → We Buy Houses in Selma
                 </Link>
-                <Link href="/sell-house-fast-selma-ca" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
+                <Link href="/we-buy-houses-selma" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   → Sell House Fast in Selma
                 </Link>
                 <Link href="/we-buy-houses-reedley" className="block text-sm font-medium hover:underline" style={{ color: "oklch(0.45 0.12 42)", fontFamily: "'Nunito Sans', sans-serif" }}>

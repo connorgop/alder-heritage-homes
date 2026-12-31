@@ -12,7 +12,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=12
 export default function SellHouseFastVisalia() {
   return (
     <ServicePage
-      slug="/sell-house-fast-visalia-ca"
+      slug="/we-buy-houses-visalia"
       badge="Visalia CA Cash Buyer"
       title="Sell Your House Fast in Visalia, CA"
       subtitle="Cash offer in 24 hours. Close in as few as 7 days. Any condition, any situation. We are the buyer — not a wholesaler."
@@ -137,8 +137,8 @@ export default function SellHouseFastVisalia() {
       ]}
       relatedLinks={[
         { label: "We Buy Houses in Visalia CA", href: "/we-buy-houses-visalia" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
-        { label: "Sell House Fast Clovis CA", href: "/sell-house-fast-clovis-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
+        { label: "Sell House Fast Clovis CA", href: "/we-buy-houses-clovis" },
         { label: "Stop Foreclosure in California", href: "/foreclosure-help" },
         { label: "Sell Inherited Home — Probate", href: "/probate-homes" },
         { label: "Tired Landlord — Sell With Tenants", href: "/sell-house-with-tenants-fresno" },

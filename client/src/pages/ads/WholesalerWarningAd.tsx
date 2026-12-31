@@ -3,7 +3,7 @@
    "legitimate cash buyer Fresno CA", "we buy houses no wholesaling" */
 import AdsLandingPage from "@/components/AdsLandingPage";
 import { Shield, Clock, Award } from "lucide-react";
-const HERO = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
+const HERO = "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
 export default function WholesalerWarningAd() {
   return (
     <AdsLandingPage

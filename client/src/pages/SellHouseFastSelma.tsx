@@ -13,7 +13,7 @@ export default function SellHouseFastSelma() {
       intro="Alder Heritage Homes is Selma's trusted cash home buyer. We purchase homes throughout Selma, Fowler, Kingsburg, Parlier, and all surrounding Fresno County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1400&q=80"
       heroImageAlt="Sell house fast Selma CA — cash home buyer"
-      slug="/sell-house-fast-selma-ca"
+      slug="/we-buy-houses-selma"
       metaDescription="Sell your Selma CA home for cash. Alder Heritage Homes buys houses throughout Selma and the Fresno County Raisin Belt. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",
@@ -66,7 +66,7 @@ export default function SellHouseFastSelma() {
         { label: "We Buy Houses in Selma", href: "/we-buy-houses-selma" },
         { label: "We Buy Houses in Reedley", href: "/we-buy-houses-reedley" },
         { label: "We Buy Houses in Sanger", href: "/we-buy-houses-sanger" },
-        { label: "Sell House Fast in Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast in Fresno", href: "/we-buy-houses-fresno" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Probate & Inherited Homes", href: "/probate-homes" },
       ]}

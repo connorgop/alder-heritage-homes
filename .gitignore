@@ -114,6 +114,10 @@ marketing/gbp-videos/*.mp4
 marketing/gbp-videos/*.m4v
 marketing/gbp-videos/*.mov
 
+# Published app assets (large videos uploaded separately by Grok Build)
+client/public/__cursor/assets/
+.pglite/
+
 # Manus version file (auto-generated, not part of source)
 client/public/__manus__/version.json
 .project-config.json

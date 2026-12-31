@@ -1,0 +1,4806 @@
+{
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist/public",
+  "redirects": [
+    {
+      "source": "/blog/sell-house-fast-ceres-ca",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-ceres-ca/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-coarsegold-ca",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-coarsegold-ca/",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kern-county-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kern-county-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-ca",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-ca/",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-2026",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-2026/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-guide",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-modesto-ca-guide/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-modesto",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-modesto/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-stockton",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-stockton/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-oildale-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-oildale-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-orange-cove-ca",
+      "destination": "/we-buy-houses-orange-cove",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-orange-cove-ca/",
+      "destination": "/we-buy-houses-orange-cove",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county-ca",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-san-joaquin-county-ca/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-south-stockton",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-south-stockton/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-2026",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-2026/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-guide",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-stockton-ca-guide/",
+      "destination": "/we-buy-houses-stockton",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-strathmore-ca",
+      "destination": "/we-buy-houses-strathmore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-strathmore-ca/",
+      "destination": "/we-buy-houses-strathmore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-2026",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-2026/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-guide",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-turlock-ca-guide/",
+      "destination": "/we-buy-houses-turlock",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-coarsegold-ca",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-coarsegold-ca/",
+      "destination": "/we-buy-houses-coarsegold",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fresno-neighborhoods-to-sell-house-fast",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fresno-neighborhoods-to-sell-house-fast/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-sell-house-fast-fresno-2026",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-sell-house-fast-fresno-2026/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nas-lemoore-pcs-sell-house-fast",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nas-lemoore-pcs-sell-house-fast/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-2026",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-2026/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-clovis-ca-2026",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-clovis-ca-2026/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-7-days",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-7-days/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-complete-guide",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-complete-guide/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-without-realtor",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-fresno-without-realtor/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-2026",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-2026/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-dedicated",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-dedicated/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-guide",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-hanford-ca-guide/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-hanford-lemoore",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kings-county-hanford-lemoore/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lemoore-ca-guide",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lemoore-ca-guide/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca-distress",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca-distress/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca-guide",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-madera-ca-guide/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca-2026",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca-2026/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca-guide",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-merced-ca-guide/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-north-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-porterville-ca-guide",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-porterville-ca-guide/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-tulare-ca-2026",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-tulare-ca-2026/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca-2026",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca-2026/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca-guide",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-visalia-ca-guide/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stop-foreclosure-sell-house-fast-fresno-2026",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stop-foreclosure-sell-house-fast-fresno-2026/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sunnyside-fresno-sell-house-fast",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sunnyside-fresno-sell-house-fast/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/buy-my-house-cash-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/buy-my-house-cash-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyer-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-bakersfield-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-bakersfield-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-chowchilla-ca",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-chowchilla-ca/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kerman-ca",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kerman-ca/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/cash-home-buyers-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-home-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-home-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bakersfield-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bakersfield-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-cash-to-investor-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-cash-to-investor-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-chowchilla-ca",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-chowchilla-ca/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-chowchilla-ca",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-chowchilla-ca/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kerman-ca",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kerman-ca/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-kerman-ca",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-kerman-ca/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-home-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-bakersfield-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-bakersfield-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-avenal",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-avenal/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-bakersfield",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-bakersfield/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-bakersfield-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-bakersfield-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-chowchilla",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-chowchilla/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-chowchilla-ca",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-chowchilla-ca/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-clovis",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-clovis/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-coalinga",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-coalinga/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-dinuba",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-dinuba/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-exeter",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-exeter/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kerman-ca",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kerman-ca/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fowler",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fowler/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-friant",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-friant/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-hanford",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-hanford/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kerman",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kerman/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kingsburg",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kingsburg/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lemoore",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lemoore/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lindsay",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lindsay/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-merced",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-merced/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-oakhurst",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-oakhurst/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-parlier",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-parlier/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-porterville",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-porterville/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-reedley",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-reedley/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-sanger",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-sanger/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-selma",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-selma/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-tulare",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-tulare/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-woodlake",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-woodlake/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/sell-your-home-fresno",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-your-home-fresno/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-avenal-ca",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-avenal-ca/",
+      "destination": "/we-buy-houses-avenal",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-bakersfield-ca",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-bakersfield-ca/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla-ca",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla-ca/",
+      "destination": "/we-buy-houses-chowchilla",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-clovis-ca",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-clovis-ca/",
+      "destination": "/we-buy-houses-clovis",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-coalinga-ca",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-coalinga-ca/",
+      "destination": "/we-buy-houses-coalinga",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-dinuba-ca",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-dinuba-ca/",
+      "destination": "/we-buy-houses-dinuba",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-fowler-ca",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-fowler-ca/",
+      "destination": "/we-buy-houses-fowler",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-fresno-ca",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-fresno-ca/",
+      "destination": "/we-buy-houses-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-friant-ca",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-friant-ca/",
+      "destination": "/we-buy-houses-friant",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-hanford-ca",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-hanford-ca/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman-ca",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman-ca/",
+      "destination": "/we-buy-houses-kerman",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kingsburg-ca",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kingsburg-ca/",
+      "destination": "/we-buy-houses-kingsburg",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-lemoore-ca",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-lemoore-ca/",
+      "destination": "/we-buy-houses-lemoore",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-lindsay-ca",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-lindsay-ca/",
+      "destination": "/we-buy-houses-lindsay",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-madera-ca",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-madera-ca/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-merced-ca",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-merced-ca/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakhurst-ca",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakhurst-ca/",
+      "destination": "/we-buy-houses-oakhurst",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-parlier-ca",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-parlier-ca/",
+      "destination": "/we-buy-houses-parlier",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-porterville-ca",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-porterville-ca/",
+      "destination": "/we-buy-houses-porterville",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-reedley-ca",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-reedley-ca/",
+      "destination": "/we-buy-houses-reedley",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-sanger-ca",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-sanger-ca/",
+      "destination": "/we-buy-houses-sanger",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-selma-ca",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-selma-ca/",
+      "destination": "/we-buy-houses-selma",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-tulare-ca",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-tulare-ca/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-visalia-ca",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-visalia-ca/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-woodlake-ca",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-woodlake-ca/",
+      "destination": "/we-buy-houses-woodlake",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-county-cash-home-buyer",
+      "destination": "/fresno-county",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-county-cash-home-buyer/",
+      "destination": "/fresno-county",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-county-cash-home-buyer",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-county-cash-home-buyer/",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/kings-county-cash-home-buyer",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/kings-county-cash-home-buyer/",
+      "destination": "/kings-county",
+      "permanent": true
+    },
+    {
+      "source": "/stanislaus-county-cash-home-buyer",
+      "destination": "/stanislaus-county",
+      "permanent": true
+    },
+    {
+      "source": "/stanislaus-county-cash-home-buyer/",
+      "destination": "/stanislaus-county",
+      "permanent": true
+    },
+    {
+      "source": "/san-joaquin-county-cash-home-buyer",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/san-joaquin-county-cash-home-buyer/",
+      "destination": "/san-joaquin-county",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman",
+      "destination": "/sell-my-house-kerman-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-kerman/",
+      "destination": "/sell-my-house-kerman-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-delano",
+      "destination": "/sell-house-fast-delano-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-delano/",
+      "destination": "/sell-house-fast-delano-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-shafter",
+      "destination": "/sell-house-fast-shafter-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-shafter/",
+      "destination": "/sell-house-fast-shafter-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-wasco",
+      "destination": "/sell-house-fast-wasco-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-wasco/",
+      "destination": "/sell-house-fast-wasco-ca",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden",
+      "destination": "/fresno-neighborhoods/fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden/",
+      "destination": "/fresno-neighborhoods/fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/tower-district",
+      "destination": "/fresno-neighborhoods/tower-district",
+      "permanent": true
+    },
+    {
+      "source": "/tower-district/",
+      "destination": "/fresno-neighborhoods/tower-district",
+      "permanent": true
+    },
+    {
+      "source": "/woodward-park",
+      "destination": "/fresno-neighborhoods/woodward-park",
+      "permanent": true
+    },
+    {
+      "source": "/woodward-park/",
+      "destination": "/fresno-neighborhoods/woodward-park",
+      "permanent": true
+    },
+    {
+      "source": "/bullard",
+      "destination": "/fresno-neighborhoods/bullard",
+      "permanent": true
+    },
+    {
+      "source": "/bullard/",
+      "destination": "/fresno-neighborhoods/bullard",
+      "permanent": true
+    },
+    {
+      "source": "/sunnyside",
+      "destination": "/fresno-neighborhoods/sunnyside",
+      "permanent": true
+    },
+    {
+      "source": "/sunnyside/",
+      "destination": "/fresno-neighborhoods/sunnyside",
+      "permanent": true
+    },
+    {
+      "source": "/mclane",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/mclane/",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/old-fig-garden",
+      "destination": "/fresno-neighborhoods/old-fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/old-fig-garden/",
+      "destination": "/fresno-neighborhoods/old-fig-garden",
+      "permanent": true
+    },
+    {
+      "source": "/cloverleaf-village",
+      "destination": "/fresno-neighborhoods/cloverleaf-village",
+      "permanent": true
+    },
+    {
+      "source": "/cloverleaf-village/",
+      "destination": "/fresno-neighborhoods/cloverleaf-village",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden-village",
+      "destination": "/fresno-neighborhoods/fig-garden-village",
+      "permanent": true
+    },
+    {
+      "source": "/fig-garden-village/",
+      "destination": "/fresno-neighborhoods/fig-garden-village",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-state",
+      "destination": "/fresno-neighborhoods/fresno-state",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-state/",
+      "destination": "/fresno-neighborhoods/fresno-state",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-hanford",
+      "destination": "/hanford-neighborhoods/downtown-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-hanford/",
+      "destination": "/hanford-neighborhoods/downtown-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/north-hanford",
+      "destination": "/hanford-neighborhoods/north-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/north-hanford/",
+      "destination": "/hanford-neighborhoods/north-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/south-hanford",
+      "destination": "/hanford-neighborhoods/south-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/south-hanford/",
+      "destination": "/hanford-neighborhoods/south-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/east-hanford",
+      "destination": "/hanford-neighborhoods/east-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/east-hanford/",
+      "destination": "/hanford-neighborhoods/east-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-tulare",
+      "destination": "/tulare-neighborhoods/downtown-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/downtown-tulare/",
+      "destination": "/tulare-neighborhoods/downtown-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/north-tulare",
+      "destination": "/tulare-neighborhoods/north-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/north-tulare/",
+      "destination": "/tulare-neighborhoods/north-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/south-tulare",
+      "destination": "/tulare-neighborhoods/south-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/south-tulare/",
+      "destination": "/tulare-neighborhoods/south-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/east-tulare",
+      "destination": "/tulare-neighborhoods/east-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/east-tulare/",
+      "destination": "/tulare-neighborhoods/east-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-homes",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-homes/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-divorce-fresno",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-divorce-fresno/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/selling-your-parents-house-in-fresno-we-help-families-navigate-this",
+      "destination": "/sell-parents-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/selling-your-parents-house-in-fresno-we-help-families-navigate-this/",
+      "destination": "/sell-parents-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/lp/sell-house-with-tenants-fresno",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/lp/sell-house-with-tenants-fresno/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/calculator",
+      "destination": "/cash-offer-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/",
+      "destination": "/cash-offer-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/sell-vacant-house",
+      "destination": "/sell-vacant-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-vacant-house/",
+      "destination": "/sell-vacant-house-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-corcoran",
+      "destination": "/sell-house-fast-corcoran-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-corcoran/",
+      "destination": "/sell-house-fast-corcoran-ca",
+      "permanent": true
+    },
+    {
+      "source": "/cant-afford-home",
+      "destination": "/cant-afford-my-home",
+      "permanent": true
+    },
+    {
+      "source": "/cant-afford-home/",
+      "destination": "/cant-afford-my-home",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-los-banos",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-los-banos/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/get-offer",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/get-offer/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla",
+      "destination": "/sell-my-house-chowchilla-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-chowchilla/",
+      "destination": "/sell-my-house-chowchilla-ca",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-neighborhoods",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/tulare-neighborhoods/",
+      "destination": "/we-buy-houses-tulare",
+      "permanent": true
+    },
+    {
+      "source": "/madera-neighborhoods",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/madera-neighborhoods/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/hanford-neighborhoods",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/hanford-neighborhoods/",
+      "destination": "/we-buy-houses-hanford",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-ceres",
+      "destination": "/modesto-neighborhoods/ceres",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-ceres/",
+      "destination": "/modesto-neighborhoods/ceres",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakdale",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-oakdale/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-riverbank",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-riverbank/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-waterford",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-waterford/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-newman",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-newman/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-patterson",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-patterson/",
+      "destination": "/we-buy-houses-modesto",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-atwater",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-atwater/",
+      "destination": "/we-buy-houses-merced",
+      "permanent": true
+    },
+    {
+      "source": "/central-valley",
+      "destination": "/we-buy-houses-central-valley",
+      "permanent": true
+    },
+    {
+      "source": "/central-valley/",
+      "destination": "/we-buy-houses-central-valley",
+      "permanent": true
+    },
+    {
+      "source": "/probate-real-estate",
+      "destination": "/probate-real-estate-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/probate-real-estate/",
+      "destination": "/probate-real-estate-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/madera-county",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/madera-county/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale-fresno",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale-fresno/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-as-is",
+      "destination": "/sell-house-as-is-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-as-is/",
+      "destination": "/sell-house-as-is-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-house-buyer-fresno",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/fire-damaged-house-buyer-fresno/",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-house",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/probate-inherited-house/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/hoarder-house",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/hoarder-house/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hoarder-estate",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-hoarder-estate/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-hoarder-house-fresno",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/sell-hoarder-house-fresno/",
+      "destination": "/sell-hoarder-house",
+      "permanent": true
+    },
+    {
+      "source": "/stop-foreclosure",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/stop-foreclosure/",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-foreclosure",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-foreclosure/",
+      "destination": "/foreclosure-help",
+      "permanent": true
+    },
+    {
+      "source": "/sell-and-stay",
+      "destination": "/sell-and-stay-rent-back",
+      "permanent": true
+    },
+    {
+      "source": "/sell-and-stay/",
+      "destination": "/sell-and-stay-rent-back",
+      "permanent": true
+    },
+    {
+      "source": "/why-us",
+      "destination": "/why-choose-us",
+      "permanent": true
+    },
+    {
+      "source": "/why-us/",
+      "destination": "/why-choose-us",
+      "permanent": true
+    },
+    {
+      "source": "/military-pcs",
+      "destination": "/military-pcs-sell-house",
+      "permanent": true
+    },
+    {
+      "source": "/military-pcs/",
+      "destination": "/military-pcs-sell-house",
+      "permanent": true
+    },
+    {
+      "source": "/inherited-property",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/inherited-property/",
+      "destination": "/probate-homes",
+      "permanent": true
+    },
+    {
+      "source": "/sell-rental-property",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-rental-property/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia/",
+      "destination": "/we-buy-houses-visalia",
+      "permanent": true
+    },
+    {
+      "source": "/madera",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/madera/",
+      "destination": "/we-buy-houses-madera",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bad-tenants",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-bad-tenants/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/copper-river",
+      "destination": "/fresno-neighborhoods",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/copper-river/",
+      "destination": "/fresno-neighborhoods",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/mclane-hoover",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/fresno-neighborhoods/mclane-hoover/",
+      "destination": "/fresno-neighborhoods/mclane",
+      "permanent": true
+    },
+    {
+      "source": "/blog/california-proposition-19-property-tax-transfer",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/california-proposition-19-property-tax-transfer/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/capital-gains-tax-selling-home-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/capital-gains-tax-selling-home-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sibling-wants-to-keep-inherited-house-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sibling-wants-to-keep-inherited-house-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-cash-buyers-calculate-offers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-cash-buyers-calculate-offers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/clovis-homicide-squatter-house-case-study",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/clovis-homicide-squatter-house-case-study/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/selling-inherited-property-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/selling-inherited-property-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fairwinds-woodward-park-fresno-sell-home",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fairwinds-woodward-park-fresno-sell-home/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/terraces-san-joaquin-gardens-fresno-sell-home",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/terraces-san-joaquin-gardens-fresno-sell-home/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/downsizing-home-fresno-seniors-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/downsizing-home-fresno-seniors-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squatter-in-house-fresno-how-to-sell",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squatter-in-house-fresno-how-to-sell/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hoarder-house-fresno-what-buyers-want",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hoarder-house-fresno-what-buyers-want/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-parents-house-assisted-living-fresno",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-parents-house-assisted-living-fresno/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/power-of-attorney-home-sale-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/power-of-attorney-home-sale-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/divorce-sell-house-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/divorce-sell-house-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-read-cash-offer-real-estate",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-read-cash-offer-real-estate/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-happens-at-closing-home-sale-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-happens-at-closing-home-sale-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/title-insurance-explained-california-sellers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/title-insurance-explained-california-sellers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wholesaler-red-flags-fresno-cash-buyers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wholesaler-red-flags-fresno-cash-buyers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/realtor-overpricing-trap-fresno-sellers",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/realtor-overpricing-trap-fresno-sellers/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-fresno-investment-property",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-fresno-investment-property/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-cash-home-buyer-fresno",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-cash-home-buyer-fresno/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moving-out-of-state-from-fresno-california-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moving-out-of-state-from-fresno-california-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/my-house-burned-down-what-to-do-fresno-california",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/my-house-burned-down-what-to-do-fresno-california/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-evict-tenant-california-2026-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-evict-tenant-california-2026-guide/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-my-house-fresno-all-options-compared",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-my-house-fresno-all-options-compared/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-long-does-cash-home-sale-take",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-long-does-cash-home-sale-take/",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cash-buyer-vs-traditional-listing-fresno",
+      "destination": "/blog/cash-buyer-vs-listing",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cash-buyer-vs-traditional-listing-fresno/",
+      "destination": "/blog/cash-buyer-vs-listing",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/divorce-home-sale/",
+      "destination": "/sell-house-divorce",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia-ca-guide",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-visalia-ca-guide/",
+      "destination": "/sell-house-fast-visalia-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield-ca-guide",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fast-bakersfield-ca-guide/",
+      "destination": "/sell-house-fast-bakersfield-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-guide",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sell-house-fast-bakersfield-ca-guide/",
+      "destination": "/we-buy-houses-bakersfield",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-mcfarland",
+      "destination": "/sell-house-fast-mcfarland-ca",
+      "permanent": true
+    },
+    {
+      "source": "/we-buy-houses-mcfarland/",
+      "destination": "/sell-house-fast-mcfarland-ca",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter-ca",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-exeter-ca/",
+      "destination": "/we-buy-houses-exeter",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-county",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/sell-my-house-fast-tulare-county/",
+      "destination": "/tulare-county",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fire-damage-fresno",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-fire-damage-fresno/",
+      "destination": "/sell-house-fire-damage",
+      "permanent": true
+    },
+    {
+      "source": "/tenant-issues",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/tenant-issues/",
+      "destination": "/sell-house-with-tenants-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-with-lien-california",
+      "destination": "/sell-house-tax-liens-fresno",
+      "permanent": true
+    },
+    {
+      "source": "/sell-house-with-lien-california/",
+      "destination": "/sell-house-tax-liens-fresno",
+      "permanent": true
+    }
+  ]
+}

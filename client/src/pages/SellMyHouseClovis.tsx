@@ -12,7 +12,7 @@ const HERO_IMG = "/media/hero-home.webp";
 export default function SellMyHouseClovis() {
   return (
     <ServicePage
-      slug="/sell-my-house-clovis-ca"
+      slug="/we-buy-houses-clovis"
       badge="Clovis's Trusted Cash Home Buyer"
       title="Sell My House in Clovis, CA"
       subtitle="Ready to sell your Clovis home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -204,9 +204,9 @@ export default function SellMyHouseClovis() {
       ctaTitle="Ready to Sell Your Clovis Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Clovis CA", href: "/sell-house-fast-clovis-ca" },
+        { label: "Sell House Fast Clovis CA", href: "/we-buy-houses-clovis" },
         { label: "We Buy Houses Clovis CA", href: "/we-buy-houses-clovis" },
-        { label: "Sell My House Fresno CA", href: "/sell-my-house-fresno-ca" },
+        { label: "Sell My House Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help Fresno", href: "/foreclosure-help" },

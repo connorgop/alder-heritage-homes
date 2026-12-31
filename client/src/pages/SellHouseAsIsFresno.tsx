@@ -6,7 +6,7 @@
    ============================================================ */
 import ServicePage from "@/components/ServicePage";
 
-const HERO_IMG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
+const HERO_IMG = "/media/hero-handshake-h3sNkSMXKTXvEAG5butBYp.webp";
 
 export default function SellHouseAsIsFresno() {
   return (
@@ -175,8 +175,8 @@ export default function SellHouseAsIsFresno() {
       ctaTitle="Sell Your Fresno Home As-Is — Get Your Cash Offer"
       ctaBody="No repairs. No cleaning. No staging. Call (559) 281-8016 or enter your address below for a cash offer in 24 hours."
       relatedLinks={[
-        { label: "Sell My House Fresno CA", href: "/sell-my-house-fresno-ca" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell My House Fresno CA", href: "/we-buy-houses-fresno" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
         { label: "Sell Hoarder House Fresno", href: "/sell-hoarder-house" },
         { label: "Sell House With Mold", href: "/sell-house-mold" },
         { label: "Sell House With Roof Damage", href: "/sell-house-roof-damage" },

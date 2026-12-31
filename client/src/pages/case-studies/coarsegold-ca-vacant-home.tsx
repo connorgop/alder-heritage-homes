@@ -13,8 +13,8 @@ import PageMeta from "@/components/PageMeta";
 const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:+15592818016";
 
-const VIDEO_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/coarsegold-vacant-home_f1586fcb.mov";
-const STILL_URL = "https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/coarsegold-still_4b25158e.webp";
+const VIDEO_URL = "/__cursor/assets/media/coarsegold-vacant-home_f1586fcb.mp4";
+const STILL_URL = "/media/coarsegold-still_4b25158e.webp";
 
 const schema = {
   "@context": "https://schema.org",

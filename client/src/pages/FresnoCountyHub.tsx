@@ -37,7 +37,7 @@ const cities = [
   {
     name: "Reedley",
     slug: "/we-buy-houses-reedley",
-    fastSale: "/sell-house-fast-reedley-ca",
+    fastSale: "/we-buy-houses-reedley",
     market: "/reedley-housing-market",
     neighborhoods: "/reedley-neighborhoods",
     pop: "26,000",
@@ -48,7 +48,7 @@ const cities = [
   {
     name: "Selma",
     slug: "/we-buy-houses-selma",
-    fastSale: "/sell-house-fast-selma-ca",
+    fastSale: "/we-buy-houses-selma",
     market: "/selma-housing-market",
     neighborhoods: "/selma-neighborhoods",
     pop: "24,000",
@@ -59,7 +59,7 @@ const cities = [
   {
     name: "Sanger",
     slug: "/we-buy-houses-sanger",
-    fastSale: "/sell-house-fast-sanger-ca",
+    fastSale: "/we-buy-houses-sanger",
     market: "/sanger-housing-market",
     neighborhoods: "/sanger-neighborhoods",
     pop: "26,000",

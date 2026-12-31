@@ -68,7 +68,7 @@ export default function CodeViolations() {
       ctaTitle="Code Violations Aren't a Dealbreaker for Us"
       ctaBody="We buy Fresno homes with unpermitted additions, active citations, and outstanding liens. Get a written cash offer within 24 hours — no repairs required. Call (559) 281-8016 or fill out the form below."
       relatedLinks={[
-        { label: "Sell My House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell My House Fast Fresno", href: "/we-buy-houses-fresno" },
         { label: "Sell As-Is", href: "/sell-as-is" },
         { label: "Hoarder House", href: "/sell-hoarder-house" },
         { label: "Foundation Problems", href: "/sell-house-foundation-problems-fresno" },

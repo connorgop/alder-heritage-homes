@@ -1,0 +1,4 @@
+{
+  "database": "postgres",
+  "assets": "client/public/__cursor/assets"
+}

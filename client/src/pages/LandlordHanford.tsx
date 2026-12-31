@@ -9,8 +9,8 @@ export default function LandlordHanford() {
       nearby="Hanford, Armona, Lemoore, Home Garden, Grangeville, and rural Kings County"
       slug="/sell-rental-property-hanford"
       citySlug="hanford"
-      fastSaleHref="/sell-house-fast-hanford-ca"
-      sellMyHouseHref="/sell-my-house-hanford-ca"
+      fastSaleHref="/we-buy-houses-hanford"
+      sellMyHouseHref="/we-buy-houses-hanford"
       marketNote="Hanford rental owners often want out when late rent, tenant turnover, NAS Lemoore move cycles, code repairs, or aging systems turn the property into a job."
     />
   );

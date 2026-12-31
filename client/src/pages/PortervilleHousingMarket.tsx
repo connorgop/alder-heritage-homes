@@ -100,7 +100,7 @@ export default function PortervilleHousingMarket() {
               Updated April 2026. Median home prices by neighborhood, days on market, and a frank analysis of when a cash sale makes more sense than listing with an agent.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/sell-house-fast-porterville-ca">
+              <Link href="/we-buy-houses-porterville">
                 <button className="flex items-center gap-2 px-8 py-4 rounded-lg font-bold text-white" style={{ background: "oklch(0.55 0.13 42)", fontFamily: "'Nunito Sans', sans-serif" }}>
                   Get a Cash Offer <ArrowRight size={18} />
                 </button>
@@ -323,7 +323,7 @@ export default function PortervilleHousingMarket() {
           </h2>
           <div className="flex flex-wrap justify-center gap-4">
             {[
-              { label: "Sell House Fast Porterville", href: "/sell-house-fast-porterville-ca" },
+              { label: "Sell House Fast Porterville", href: "/we-buy-houses-porterville" },
               { label: "We Buy Houses Porterville", href: "/we-buy-houses-porterville" },
               { label: "Tulare County Hub", href: "/tulare-county" },
               { label: "We Buy Houses Lindsay", href: "/we-buy-houses-lindsay" },

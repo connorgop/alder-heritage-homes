@@ -7,7 +7,7 @@ import SchemaMarkup, { faqPageSchema, localBusinessSchema } from "@/components/S
 import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 import { formatLeadAttribution } from "@/lib/attribution";
-import { trpc } from "@/lib/trpc";
+import { submitLeadDurable } from "@/lib/submitLead";
 
 export interface HighIntentLandingPageProps {
   path: string;
@@ -67,19 +67,9 @@ export default function HighIntentLandingPage({
     situation: situationDefault,
   });
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
-  const submitLead = trpc.leads.submit.useMutation({
-    onSuccess: () => {
-      trackFormSubmit();
-      setSubmitted(true);
-    },
-    onError: (err) => {
-      console.error("High intent lead submission error:", err);
-      toast.error("Something went wrong. Call Connor directly or try again.");
-    },
-  });
-
-  const handleSubmit = (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
     if (!form.name.trim() || !form.phone.trim() || !form.address.trim() || !form.city.trim()) {
       toast.error("Name, phone, address, and city are required.");
@@ -88,16 +78,26 @@ export default function HighIntentLandingPage({
 
     const { firstName, lastName } = splitName(form.name);
     trackAddressSubmit();
-    submitLead.mutate({
-      firstName,
-      lastName,
-      phone: form.phone,
-      email: form.email,
-      address: form.address,
-      city: form.city,
-      situation: `${form.situation}\n\nLanding page: ${path}\nAttribution: ${formatLeadAttribution()}`,
-      source,
-    });
+    setSubmitting(true);
+    try {
+      await submitLeadDurable({
+        firstName,
+        lastName,
+        phone: form.phone,
+        email: form.email,
+        address: form.address,
+        city: form.city,
+        situation: `${form.situation}\n\nLanding page: ${path}\nAttribution: ${formatLeadAttribution()}`,
+        source,
+      });
+      trackFormSubmit();
+      setSubmitted(true);
+    } catch (err) {
+      console.error("High intent lead submission error:", err);
+      toast.error("Something went wrong. Call Connor directly or try again.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -176,8 +176,8 @@ export default function HighIntentLandingPage({
                     <input className="w-full rounded-lg border px-4 py-3 text-sm" required placeholder="Property address" value={form.address} onChange={(e) => setForm((p) => ({ ...p, address: e.target.value }))} />
                     <input className="w-full rounded-lg border px-4 py-3 text-sm" required placeholder="City" value={form.city} onChange={(e) => setForm((p) => ({ ...p, city: e.target.value }))} />
                     <textarea className="min-h-24 w-full rounded-lg border px-4 py-3 text-sm" value={form.situation} onChange={(e) => setForm((p) => ({ ...p, situation: e.target.value }))} />
-                    <button type="submit" disabled={submitLead.isPending} className="flex w-full items-center justify-center gap-2 rounded-lg px-5 py-4 text-base font-bold text-white disabled:opacity-60" style={{ background: "oklch(0.55 0.13 42)" }}>
-                      {submitLead.isPending ? "Sending..." : "Get My Cash Offer"} <ArrowRight size={18} />
+                    <button type="submit" disabled={submitting} className="flex w-full items-center justify-center gap-2 rounded-lg px-5 py-4 text-base font-bold text-white disabled:opacity-60" style={{ background: "oklch(0.55 0.13 42)" }}>
+                      {submitting ? "Sending..." : "Get My Cash Offer"} <ArrowRight size={18} />
                     </button>
                   </form>
                 </>

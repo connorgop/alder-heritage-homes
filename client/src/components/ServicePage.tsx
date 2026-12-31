@@ -18,7 +18,7 @@ import { useConversionTracking } from "@/hooks/useConversionTracking";
 import { useTrackingPhone } from "@/hooks/useTrackingPhone";
 
 /**
- * Auto-detect a CityFacts slug from a page slug like "/sell-my-house-clovis-ca".
+ * Auto-detect a CityFacts slug from a page slug like "/we-buy-houses-clovis".
  * Returns the matched city slug if found in client/src/data/cities.ts, else undefined.
  *
  * Strips known action prefixes ("sell-my-house-", "we-buy-houses-", etc.) and
@@ -57,7 +57,7 @@ function detectCitySlug(pageSlug?: string): string | undefined {
   return findCityFactsInPath(cleaned)?.slug;
 }
 
-const PROOF_VIDEO_URL = "/manus-storage/public/connor-ad_fb470479.mp4";
+const PROOF_VIDEO_URL = "/__cursor/assets/media/connor-ad.mp4";
 const PROOF_VIDEO_POSTER = "/media/yard-sign.webp";
 
 interface ServicePageProps {

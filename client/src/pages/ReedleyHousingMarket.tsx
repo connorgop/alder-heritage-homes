@@ -250,7 +250,7 @@ export default function ReedleyHousingMarket() {
           <div className="flex flex-wrap gap-4 justify-center">
             {[
               { label: "We Buy Houses Reedley", href: "/we-buy-houses-reedley" },
-              { label: "Sell House Fast Reedley", href: "/sell-house-fast-reedley-ca" },
+              { label: "Sell House Fast Reedley", href: "/we-buy-houses-reedley" },
               { label: "Reedley Neighborhoods", href: "/reedley-neighborhoods" },
               { label: "We Buy Houses Sanger", href: "/we-buy-houses-sanger" },
               { label: "We Buy Houses Selma", href: "/we-buy-houses-selma" },

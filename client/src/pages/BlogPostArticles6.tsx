@@ -96,7 +96,7 @@ const articleChunk6: Record<string, React.ReactNode> = {
       <p><strong>How bad is foreclosure for my credit?</strong> A completed foreclosure typically drops your credit score by 100 to 150 points and remains on your credit report for 7 years. It can prevent you from getting a new mortgage for 3 to 7 years. Selling before foreclosure is significantly less damaging.</p>
       <p><strong>Can I stay in the house after selling?</strong> In some cases, yes. We offer a sell-and-stay (rent-back) arrangement where you sell the property and continue renting it for a period of time. This can be useful if you need time to find new housing.</p>
 
-      <p>See also: <a href="/foreclosure-help">Foreclosure Help</a> · <a href="/behind-on-mortgage">Behind on Mortgage</a> · <a href="/cant-afford-my-home">Can't Afford Home</a> · <a href="/sell-house-fast-fresno-ca">Sell House Fast Fresno</a></p>
+      <p>See also: <a href="/foreclosure-help">Foreclosure Help</a> · <a href="/behind-on-mortgage">Behind on Mortgage</a> · <a href="/cant-afford-my-home">Can't Afford Home</a> · <a href="/we-buy-houses-fresno">Sell House Fast Fresno</a></p>
     </div>
   ),
 
@@ -140,7 +140,7 @@ const articleChunk6: Record<string, React.ReactNode> = {
       <p><strong>What if we're underwater on the mortgage?</strong> If you owe more than the house is worth, a short sale may be possible. This requires lender approval and takes longer than a regular sale, but avoids the credit damage of foreclosure.</p>
       <p><strong>Do we need a real estate agent if we sell to a cash buyer?</strong> No. Selling directly to a cash buyer eliminates the need for a listing agent and the associated commission (typically 5-6% of the sale price). This means more net proceeds to divide between the parties.</p>
 
-      <p>See also: <a href="/sell-house-divorce">Divorce Home Sale</a> · <a href="/sell-house-fast">Sell House Fast</a> · <a href="/sell-house-fast-fresno-ca">Sell House Fast Fresno CA</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/sell-house-divorce">Divorce Home Sale</a> · <a href="/sell-house-fast">Sell House Fast</a> · <a href="/we-buy-houses-fresno">Sell House Fast Fresno CA</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
 };

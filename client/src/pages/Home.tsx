@@ -7,9 +7,9 @@ import CashOfferForm from '@/components/CashOfferForm';
 import PageMeta from '@/components/PageMeta';
 import SchemaMarkup from '@/components/SchemaMarkup';
 
-const CONNOR_HUG_URL = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663504571089/XpRyNnoAyiTowvWnQARBrm/connor-hug-seller_2e91e0b5.webp';
+const CONNOR_HUG_URL = '/media/connor-hug-seller_2e91e0b5.webp';
 const YARD_SIGN_URL = '/media/yard-sign.webp';
-const CONNOR_VIDEO_URL = '/manus-storage/public/connor-ad_fb470479.mp4';
+const CONNOR_VIDEO_URL = '/__cursor/assets/media/connor-ad.mp4';
 
 const faqs = [
   {
@@ -930,7 +930,7 @@ export default function Home() {
               <div className="space-y-2 text-sm">
                 <div><a href="tel:+15592818016" className="hover:text-orange-400 transition-colors">(559) 281-8016</a></div>
                 <div><a href="mailto:connor@primeinvestpartners.com" className="hover:text-orange-400 transition-colors">connor@primeinvestpartners.com</a></div>
-                <div><a href="mailto:connor@heritagecapcollective.com" className="hover:text-orange-400 transition-colors">connor@heritagecapcollective.com</a></div>
+                <div><a href="mailto:connor@primeinvestpartners.com" className="hover:text-orange-400 transition-colors">connor@primeinvestpartners.com</a></div>
                 <div>Fresno, CA 93650</div>
               </div>
             </div>

@@ -8,12 +8,12 @@ const PHONE = "(559) 281-8016";
 const PHONE_HREF = "tel:5592818016";
 
 const cities = [
-  { name: "Fresno", slug: "/we-buy-houses-fresno", county: "Fresno County", pop: "545,000", fastSale: "/sell-house-fast-fresno-ca" },
-  { name: "Clovis", slug: "/we-buy-houses-clovis", county: "Fresno County", pop: "125,000", fastSale: "/sell-house-fast-clovis-ca" },
-  { name: "Visalia", slug: "/we-buy-houses-visalia", county: "Tulare County", pop: "145,000", fastSale: "/sell-house-fast-visalia-ca" },
-  { name: "Bakersfield", slug: "/we-buy-houses-bakersfield", county: "Kern County", pop: "410,000", fastSale: "/sell-house-fast-bakersfield-ca" },
-  { name: "Madera", slug: "/we-buy-houses-madera", county: "Madera County", pop: "70,000", fastSale: "/sell-house-fast-madera-ca" },
-  { name: "Tulare", slug: "/we-buy-houses-tulare", county: "Tulare County", pop: "70,000", fastSale: "/sell-house-fast-tulare-ca" },
+  { name: "Fresno", slug: "/we-buy-houses-fresno", county: "Fresno County", pop: "545,000", fastSale: "/we-buy-houses-fresno" },
+  { name: "Clovis", slug: "/we-buy-houses-clovis", county: "Fresno County", pop: "125,000", fastSale: "/we-buy-houses-clovis" },
+  { name: "Visalia", slug: "/we-buy-houses-visalia", county: "Tulare County", pop: "145,000", fastSale: "/we-buy-houses-visalia" },
+  { name: "Bakersfield", slug: "/we-buy-houses-bakersfield", county: "Kern County", pop: "410,000", fastSale: "/we-buy-houses-bakersfield" },
+  { name: "Madera", slug: "/we-buy-houses-madera", county: "Madera County", pop: "70,000", fastSale: "/we-buy-houses-madera" },
+  { name: "Tulare", slug: "/we-buy-houses-tulare", county: "Tulare County", pop: "70,000", fastSale: "/we-buy-houses-tulare" },
   { name: "Stockton", slug: "/we-buy-houses-stockton", county: "San Joaquin County", pop: "325,000", fastSale: null },
   { name: "Modesto", slug: "/we-buy-houses-modesto", county: "Stanislaus County", pop: "220,000", fastSale: null },
   { name: "Merced", slug: "/we-buy-houses-merced", county: "Merced County", pop: "90,000", fastSale: null },

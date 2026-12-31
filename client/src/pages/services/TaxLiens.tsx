@@ -119,7 +119,7 @@ export default function TaxLiens() {
         { label: "Foreclosure Help", href: "/foreclosure-help" },
         { label: "Sell Inherited Property Fresno", href: "/sell-inherited-property-fresno" },
         { label: "Probate Home Sale", href: "/california-probate-home-sale" },
-        { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+        { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
       ]}
       slug="/sell-house-tax-liens-fresno"
       metaDescription="Sell your house with tax liens in Fresno CA for cash. We pay off back property taxes through escrow at closing — no upfront costs. DRE-licensed buyer. Call (559) 281-8016."

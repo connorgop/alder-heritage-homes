@@ -14,7 +14,7 @@ export default function SellHouseFastPorterville() {
       intro="Alder Heritage Homes is Porterville's trusted cash home buyer. We purchase homes throughout Porterville, Lindsay, Exeter, Tulare, Visalia, and all surrounding Tulare County communities. Get a fair cash offer in 24 hours — no repairs, no commissions, close in 7–14 days."
       heroImage="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1400&q=80"
       heroImageAlt="Sell house fast Porterville CA — cash home buyer"
-      slug="/sell-house-fast-porterville-ca"
+      slug="/we-buy-houses-porterville"
       metaDescription="Sell your Porterville CA home for cash. Alder Heritage Homes buys houses throughout Porterville and all of Tulare County. Cash offer in 24 hours, close in 7 days. Licensed CA agent DRE #02219124."
       benefits={[
         "Cash offer within 24 hours of your call",

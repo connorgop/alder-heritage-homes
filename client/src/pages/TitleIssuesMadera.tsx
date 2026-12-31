@@ -9,8 +9,8 @@ export default function TitleIssuesMadera() {
       slug="/sell-house-title-issues-madera"
       citySlug="madera"
       marketNote="Madera title issues frequently involve inherited homes, unpaid taxes, liens, old family transfers, rural-property paperwork, and properties that need too much work for a normal financed buyer."
-      relatedFastSaleHref="/sell-house-fast-madera-ca"
-      relatedSellMyHouseHref="/sell-my-house-madera-ca"
+      relatedFastSaleHref="/we-buy-houses-madera"
+      relatedSellMyHouseHref="/we-buy-houses-madera"
     />
   );
 }

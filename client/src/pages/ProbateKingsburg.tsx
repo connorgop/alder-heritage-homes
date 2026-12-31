@@ -8,8 +8,8 @@ export default function ProbateKingsburg() {
       nearby="Kingsburg, Selma, Fowler, Reedley, and the Swedish Colony area"
       slug="/probate-home-buyer-kingsburg"
       citySlug="kingsburg"
-      fastSaleHref="/sell-house-fast-kingsburg-ca"
-      sellMyHouseHref="/sell-my-house-kingsburg-ca"
+      fastSaleHref="/we-buy-houses-kingsburg"
+      sellMyHouseHref="/we-buy-houses-kingsburg"
       marketNote="Kingsburg estate properties often include longtime family homes in established neighborhoods where heirs want a fast, private sale without the complexity of a traditional listing process."
     />
   );

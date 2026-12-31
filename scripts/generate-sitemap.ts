@@ -33,6 +33,7 @@ const VIDEO_OUTPUT = join(ROOT, "client", "public", "video-sitemap.xml");
 const BASE_URL = "https://www.alderheritagehomes.com";
 
 const EXCLUDE_PREFIXES = ["/admin", "/lp/", "/ads/"];
+const REDIRECTED_BLOG = new Set(["sell-house-fast-ceres-ca", "sell-house-fast-coarsegold-ca", "sell-house-fast-kern-county-ca", "sell-house-fast-kings-county-ca", "sell-house-fast-modesto-ca", "sell-house-fast-modesto-ca-2026", "sell-house-fast-modesto-ca-guide", "sell-house-fast-north-modesto", "sell-house-fast-north-stockton", "sell-house-fast-oildale-ca", "sell-house-fast-orange-cove-ca", "sell-house-fast-san-joaquin-county", "sell-house-fast-san-joaquin-county-ca", "sell-house-fast-south-stockton", "sell-house-fast-stockton-ca", "sell-house-fast-stockton-ca-2026", "sell-house-fast-stockton-ca-guide", "sell-house-fast-strathmore-ca", "sell-house-fast-turlock-ca", "sell-house-fast-turlock-ca-2026", "sell-house-fast-turlock-ca-guide", "fresno-neighborhoods-to-sell-house-fast", "how-to-sell-house-fast-fresno-2026", "nas-lemoore-pcs-sell-house-fast", "sell-house-fast-bakersfield-ca-2026", "sell-house-fast-clovis-ca-2026", "sell-house-fast-dinuba-ca", "sell-house-fast-exeter-ca", "sell-house-fast-fowler-ca", "sell-house-fast-fresno-7-days", "sell-house-fast-fresno-complete-guide", "sell-house-fast-fresno-without-realtor", "sell-house-fast-hanford-ca", "sell-house-fast-hanford-ca-2026", "sell-house-fast-hanford-ca-dedicated", "sell-house-fast-hanford-ca-guide", "sell-house-fast-kings-county-hanford-lemoore", "sell-house-fast-kingsburg-ca", "sell-house-fast-lemoore-ca", "sell-house-fast-lemoore-ca-guide", "sell-house-fast-lindsay-ca", "sell-house-fast-madera-ca", "sell-house-fast-madera-ca-distress", "sell-house-fast-madera-ca-guide", "sell-house-fast-merced-ca", "sell-house-fast-merced-ca-2026", "sell-house-fast-merced-ca-guide", "sell-house-fast-north-fresno", "sell-house-fast-porterville-ca", "sell-house-fast-porterville-ca-guide", "sell-house-fast-reedley-ca", "sell-house-fast-sanger-ca", "sell-house-fast-selma-ca", "sell-house-fast-tulare-ca", "sell-house-fast-tulare-ca-2026", "sell-house-fast-visalia-ca", "sell-house-fast-visalia-ca-2026", "sell-house-fast-visalia-ca-guide", "stop-foreclosure-sell-house-fast-fresno-2026", "sunnyside-fresno-sell-house-fast", "california-proposition-19-property-tax-transfer", "capital-gains-tax-selling-home-fresno-california", "sibling-wants-to-keep-inherited-house-california", "how-cash-buyers-calculate-offers", "clovis-homicide-squatter-house-case-study", "selling-inherited-property-california", "fairwinds-woodward-park-fresno-sell-home", "terraces-san-joaquin-gardens-fresno-sell-home", "downsizing-home-fresno-seniors-guide", "squatter-in-house-fresno-how-to-sell", "hoarder-house-fresno-what-buyers-want", "sell-parents-house-assisted-living-fresno", "power-of-attorney-home-sale-california", "divorce-sell-house-fresno-california", "how-to-read-cash-offer-real-estate", "what-happens-at-closing-home-sale-california", "title-insurance-explained-california-sellers", "wholesaler-red-flags-fresno-cash-buyers", "realtor-overpricing-trap-fresno-sellers", "1031-exchange-fresno-investment-property", "choosing-cash-home-buyer-fresno", "moving-out-of-state-from-fresno-california-guide", "my-house-burned-down-what-to-do-fresno-california", "how-to-evict-tenant-california-2026-guide", "sell-my-house-fresno-all-options-compared", "how-long-does-cash-home-sale-take", "cash-buyer-vs-traditional-listing-fresno", "sell-house-fast-bakersfield-ca-guide"]);
 const EXCLUDE_EXACT = new Set(["/404", "/seo-roadmap", "/site-architecture", "/90-day-roadmap", "/url-structure"]);
 const INDEXABLE_LP_PATHS = new Set([
   "/lp/title-deed-issues",
@@ -58,7 +59,7 @@ const VIDEO_ENTRIES = [
     thumbnail:
       "/media/yard-sign.webp",
     content:
-      "/manus-storage/public/connor-ad_fb470479.mp4",
+      "/__cursor/assets/media/connor-ad.mp4",
     publicationDate: "2026-05-28",
     durationSeconds: 62,
   },
@@ -273,6 +274,7 @@ function main() {
   const blogPosts = parseBlogPosts(blogSource);
   for (const p of blogPosts) {
     const loc = `${BASE_URL}/blog/${p.slug}`;
+    if (REDIRECTED_BLOG.has(p.slug)) continue;
     if (urls.some(u => u.loc === loc)) continue; // already added via static route
     urls.push({
       loc,

@@ -16,7 +16,7 @@ export default function SellHouseFastLindsay() {
       subtitle="Cash offer in 24 hours. Close in 7–21 days. No repairs, no commissions, no wholesalers. Licensed CA Agent DRE #02219124."
       heroImage={HERO_IMG}
       heroImageAlt="Sell your house fast in Lindsay CA — Alder Heritage Homes"
-      slug="/sell-house-fast-lindsay-ca"
+      slug="/we-buy-houses-lindsay"
       metaDescription="Sell your Lindsay CA home for cash in 7–21 days. Real cash buyer, not a wholesaler. Licensed CA Agent DRE #02219124. Free Broker Opinion of Value. No repairs, no commissions. Serving all of Tulare County."
       intro="If you need to sell your house fast in Lindsay, California, you deserve a real buyer — not a wholesaler who will assign your contract to a stranger for a $10,000–$30,000 fee. Alder Heritage Homes is a licensed California real estate agent (DRE #02219124) and a direct cash buyer serving Lindsay and all of Tulare County. We buy homes in every Lindsay neighborhood — from the historic downtown Olive Capital district to the newer residential areas along Highway 65 — in any condition and any situation. Our name goes on the contract, our money closes the deal, and we close on the date we promise."
       sections={[
@@ -90,9 +90,9 @@ export default function SellHouseFastLindsay() {
       ctaTitle="Get Your Free Cash Offer for Your Lindsay Home"
       ctaBody="Call or text (559) 281-8016 or fill out the form below. We'll review your property, run comparable sales in Lindsay and Tulare County, and send you a written cash offer within 24 hours — no obligation, no pressure."
       relatedLinks={[
-        { label: "Sell My House Fast Porterville", href: "/sell-house-fast-porterville-ca" },
-        { label: "Sell My House Fast Visalia", href: "/sell-house-fast-visalia-ca" },
-        { label: "Sell My House Fast Tulare", href: "/sell-my-house-tulare-ca" },
+        { label: "Sell My House Fast Porterville", href: "/we-buy-houses-porterville" },
+        { label: "Sell My House Fast Visalia", href: "/we-buy-houses-visalia" },
+        { label: "Sell My House Fast Tulare", href: "/we-buy-houses-tulare" },
         { label: "Sell My House Fast Exeter", href: "/we-buy-houses-exeter" },
         { label: "We Buy Houses Lindsay", href: "/we-buy-houses-lindsay" },
         { label: "Tulare County Cash Buyers", href: "/tulare-county" }

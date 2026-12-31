@@ -376,7 +376,7 @@ export default function HowMuchCashBuyersPay() {
               { label: "Compare Cash Buyers in Fresno", href: "/compare-cash-buyers-fresno" },
               { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },
               { label: "Don't Get Wholesaled", href: "/dont-get-wholesaled" },
-              { label: "Sell House Fast Fresno", href: "/sell-house-fast-fresno-ca" },
+              { label: "Sell House Fast Fresno", href: "/we-buy-houses-fresno" },
               { label: "How It Works", href: "/how-it-works" },
             ].map((link) => (
               <Link key={link.href} href={link.href} className="px-4 py-2 rounded-full text-sm font-medium hover:opacity-80 transition-opacity" style={{ background: "white", color: "oklch(0.45 0.10 155)", border: "1px solid oklch(0.85 0.03 155)", fontFamily: "'Nunito Sans', sans-serif" }}>

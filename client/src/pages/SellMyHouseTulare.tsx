@@ -13,7 +13,7 @@ export default function SellMyHouseTulare() {
       subtitle="Direct cash buyer serving Tulare and Tulare County. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80"
       heroImageAlt="Sell my house Tulare CA cash buyer"
-      slug="/sell-my-house-tulare-ca"
+      slug="/we-buy-houses-tulare"
       metaDescription="Sell your house in Tulare CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Tulare is an agricultural hub in the heart of the San Joaquin Valley, with a housing market that includes many older homes that need work. Whether you're dealing with a probate property, a home that needs repairs, or simply want to avoid the hassle of listing, Alder Heritage Homes buys Tulare houses directly for cash — any condition, any situation."
       sections={[
@@ -63,7 +63,7 @@ export default function SellMyHouseTulare() {
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
         { label: "We Buy Houses Tulare", href: "/we-buy-houses-tulare" },
-        { label: "Sell My House Visalia", href: "/sell-my-house-visalia-ca" },
+        { label: "Sell My House Visalia", href: "/we-buy-houses-visalia" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Why Choose Us", href: "/why-choose-us" },
       ]}

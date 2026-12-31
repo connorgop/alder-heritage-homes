@@ -15,7 +15,7 @@ export default function SellHouseFastKerman() {
       subtitle="Written cash offer in 24 hours. Close in 7–21 days or on your schedule. No repairs, no commissions, no wholesalers. Licensed CA Agent DRE #02219124."
       heroImage={HERO_IMG}
       heroImageAlt="Sell your house fast in Kerman CA — Alder Heritage Homes"
-      slug="/sell-house-fast-kerman-ca"
+      slug="/we-buy-houses-kerman"
       metaDescription="Sell your Kerman CA house fast for cash. Local licensed buyer, not a wholesaler. No repairs, no commissions, close in 7–21 days. DRE #02219124."
       intro="If you need to sell a house fast in Kerman, Alder Heritage Homes buys homes directly for cash throughout west Fresno County. We work with inherited homes, vacant houses, rural properties, rentals with tenant issues, homes needing repairs, and properties with liens, unpaid taxes, deed problems, or title complications. Connor Morris is a licensed California real estate agent, and Alder Heritage Homes is the buyer — not a contract flipper."
       sections={[
@@ -72,7 +72,7 @@ export default function SellHouseFastKerman() {
       ctaTitle="Ready to Sell Your Kerman Home Fast?"
       ctaBody="Call Connor at (559) 281-8016 for a written cash offer within 24 hours. No repairs, no commissions, no obligation."
       relatedLinks={[
-        { label: "Sell My House Kerman", href: "/sell-my-house-kerman-ca" },
+        { label: "Sell My House Kerman", href: "/we-buy-houses-kerman" },
         { label: "Fresno County Cash Buyer", href: "/fresno-county" },
         { label: "Title Issues Help", href: "/sell-house-title-issues-fresno" },
         { label: "Unpaid Property Taxes", href: "/sell-house-unpaid-property-taxes-fresno" },

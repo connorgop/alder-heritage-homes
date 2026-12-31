@@ -24,7 +24,7 @@ export default function SellMyHouseSelma() {
       subtitle="Direct cash buyer serving Selma and Fresno County. No repairs, no commissions, no wholesalers. Connor Morris, DRE #02219124."
       heroImage="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80"
       heroImageAlt="Sell my house Selma CA cash buyer"
-      slug="/sell-my-house-selma-ca"
+      slug="/we-buy-houses-selma"
       metaDescription="Sell your house in Selma CA fast for cash. Direct end buyer — not a wholesaler. Cash offer in 24 hours, close in 7–14 days. Licensed CA agent DRE #02219124."
       intro="Selma - the 'Raisin Capital of the World' - is a tight-knit Fresno County community with many older homes, rentals, inherited properties, and houses that need work. Whether you are dealing with probate, deferred maintenance, bad tenants, title issues, or simply want to avoid listing, Alder Heritage Homes buys Selma houses directly for cash - any condition, any situation."
       sections={[
@@ -109,9 +109,9 @@ export default function SellMyHouseSelma() {
       ctaTitle="Get Your Selma Cash Offer Today"
       ctaBody="Free, no-obligation offer within 24 hours. Honest numbers, no pressure."
       relatedLinks={[
-        { label: "Sell My House Fresno", href: "/sell-my-house-fresno-ca" },
-        { label: "Sell My House Kingsburg", href: "/sell-my-house-kingsburg-ca" },
-        { label: "Sell My House Sanger", href: "/sell-my-house-sanger-ca" },
+        { label: "Sell My House Fresno", href: "/we-buy-houses-fresno" },
+        { label: "Sell My House Kingsburg", href: "/we-buy-houses-kingsburg" },
+        { label: "Sell My House Sanger", href: "/we-buy-houses-sanger" },
         { label: "Sell House With Tenants", href: "/sell-house-with-tenants-fresno" },
         { label: "Sell House Before Foreclosure", href: "/foreclosure-help" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },

@@ -197,7 +197,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout the Goshen Ave corridor. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs required, no agent commissions, and no closing costs charged to you.</p>
       <h2>Homes We Buy on Goshen Ave</h2>
       <p>We buy homes in any condition in the Goshen Ave area: older homes with deferred maintenance, properties with foundation or roof issues, inherited homes, tenant-occupied rentals, and homes in any stage of financial distress. No repairs, no cleaning, no staging required.</p>
-      <p>See also: <a href="/visalia-neighborhoods/goshen-ave">Goshen Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog/sell-house-fast-visalia-ca">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/goshen-ave">Goshen Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/we-buy-houses-visalia">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
     </div>
   ),
 
@@ -227,7 +227,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout the Ben Maddox corridor. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs.</p>
       <h2>Homes We Buy Near Ben Maddox Way</h2>
       <p>We buy homes in any condition near Ben Maddox: original 1960s–1980s homes with deferred maintenance, properties with foundation or roof issues, inherited homes, tenant-occupied rentals, and homes facing foreclosure or financial distress. No repairs, no cleaning, no staging required.</p>
-      <p>See also: <a href="/visalia-neighborhoods/ben-maddox">Ben Maddox Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog/sell-house-fast-visalia-ca">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/ben-maddox">Ben Maddox Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/we-buy-houses-visalia">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
     </div>
   ),
 
@@ -272,7 +272,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout the Caldwell Ave corridor. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs charged to you.</p>
       <h2>Homes We Buy Near Caldwell Ave</h2>
       <p>We buy homes in any condition near Caldwell Ave: newer construction with defects, older homes with deferred maintenance, inherited properties, tenant-occupied rentals, homes with HOA complications, and properties in any stage of financial distress. No repairs or cleaning required before closing.</p>
-      <p>See also: <a href="/visalia-neighborhoods/caldwell-ave">Caldwell Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/blog/sell-house-fast-visalia-ca">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
+      <p>See also: <a href="/visalia-neighborhoods/caldwell-ave">Caldwell Ave Neighborhood Page</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia</a> · <a href="/we-buy-houses-visalia">Sell House Fast Visalia CA</a> · <a href="/visalia-housing-market">Visalia Housing Market 2026</a></p>
     </div>
   ),
 
@@ -289,7 +289,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes (DRE #02219124) purchases homes throughout East Bakersfield. Call (559) 281-8016 or submit your address online. You'll receive a cash offer within 24 hours, choose your closing date (as fast as 7 days), and close with no repairs, no commissions, and no closing costs charged to you.</p>
       <h2>Homes We Buy in East Bakersfield</h2>
       <p>We buy homes in any condition in East Bakersfield: early 20th-century craftsman homes with deferred maintenance, post-war bungalows with original systems, inherited properties, tenant-occupied rentals, homes facing foreclosure or tax liens, and properties in any stage of financial distress. No repairs, no cleaning, no staging required.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/east-bakersfield">East Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/east-bakersfield">East Bakersfield Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/we-buy-houses-bakersfield">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -304,7 +304,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout Oildale. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs.</p>
       <h2>Homes We Buy in Oildale</h2>
       <p>We buy homes in any condition in Oildale: post-war construction with deferred maintenance, inherited properties, homes facing oil-industry-related financial hardship, tenant-occupied rentals, and properties with foundation or structural issues. No repairs or cleaning required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/oildale">Oildale Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/oildale">Oildale Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/we-buy-houses-bakersfield">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -394,7 +394,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>Connor Morris at Alder Heritage Homes purchases homes throughout the Oleander and Sunset neighborhoods. Submit your address at alderheritagehomes.com or call (559) 281-8016. You'll receive a cash offer within 24 hours, choose your closing date, and close with no repairs, no agent commissions, and no closing costs.</p>
       <h2>Homes We Buy in Oleander / Sunset</h2>
       <p>We buy mid-century homes with deferred maintenance, estate sales, inherited properties, tenant-occupied rentals, and any home in any condition throughout the Oleander and Sunset neighborhoods. No repairs, no cleaning, no staging required before closing.</p>
-      <p>See also: <a href="/bakersfield-neighborhoods/oleander-sunset">Oleander / Sunset Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/sell-house-fast-bakersfield-ca">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
+      <p>See also: <a href="/bakersfield-neighborhoods/oleander-sunset">Oleander / Sunset Neighborhood Page</a> · <a href="/we-buy-houses-bakersfield">We Buy Houses Bakersfield</a> · <a href="/we-buy-houses-bakersfield">Sell House Fast Bakersfield</a> · <a href="/bakersfield-neighborhoods">All Bakersfield Neighborhoods</a></p>
     </div>
   ),
 
@@ -601,7 +601,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>For Reedley homeowners with properties in good condition and no time pressure, a traditional listing may yield a higher gross sale price. However, after accounting for agent commissions (5–6%), closing costs (1–2%), repair demands from buyers, and the carrying costs of a 60–90 day listing period, the net difference between a cash sale and a traditional listing is often smaller than sellers expect. For properties with deferred maintenance, code violations, or sellers facing time pressure, a direct cash sale typically produces a better net outcome.</p>
       <h2>Reedley Market Forecast for 2026</h2>
       <p>Reedley prices are expected to remain stable with modest 2–3% appreciation in 2026. The cash buyer market remains active due to the high concentration of older properties and motivated sellers.</p>
-      <p>See also: <a href="/we-buy-houses-reedley">We Buy Houses Reedley</a> · <a href="/sell-house-fast-reedley-ca">Sell House Fast Reedley</a> · <a href="/reedley-neighborhoods">Reedley Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/we-buy-houses-reedley">We Buy Houses Reedley</a> · <a href="/we-buy-houses-reedley">Sell House Fast Reedley</a> · <a href="/reedley-neighborhoods">Reedley Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
   "selma-housing-market-2026": (
@@ -616,7 +616,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>For Selma homeowners with properties in good condition and no time pressure, a traditional listing may yield a higher gross sale price. However, for properties with deferred maintenance, tenant complications, or sellers facing time pressure, a direct cash sale typically produces a better net outcome.</p>
       <h2>Selma Market Forecast for 2026</h2>
       <p>Selma prices are expected to remain stable with modest 2% appreciation in 2026. The cash buyer market remains active due to the high concentration of older properties and motivated sellers.</p>
-      <p>See also: <a href="/we-buy-houses-selma">We Buy Houses Selma</a> · <a href="/sell-house-fast-selma-ca">Sell House Fast Selma</a> · <a href="/selma-neighborhoods">Selma Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/we-buy-houses-selma">We Buy Houses Selma</a> · <a href="/we-buy-houses-selma">Sell House Fast Selma</a> · <a href="/selma-neighborhoods">Selma Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
   "sanger-housing-market-2026": (
@@ -631,7 +631,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>For properties with deferred maintenance, well/septic systems, rural zoning, or sellers facing time pressure, a direct cash sale typically produces a better net outcome. Rural and foothill properties are particularly well-suited for cash sales due to the limited conventional buyer pool.</p>
       <h2>Sanger Market Forecast for 2026</h2>
       <p>Sanger prices are expected to see modest 3% appreciation in 2026, driven by continued remote worker demand and the city's proximity to Kings Canyon National Park.</p>
-      <p>See also: <a href="/we-buy-houses-sanger">We Buy Houses Sanger</a> · <a href="/sell-house-fast-sanger-ca">Sell House Fast Sanger</a> · <a href="/sanger-neighborhoods">Sanger Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/we-buy-houses-sanger">We Buy Houses Sanger</a> · <a href="/we-buy-houses-sanger">Sell House Fast Sanger</a> · <a href="/sanger-neighborhoods">Sanger Neighborhoods</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
   "sell-inherited-house-fresno-county": (
@@ -747,7 +747,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>For Dinuba homeowners with properties in good condition and no time pressure, a traditional listing may yield a higher gross sale price. However, for properties with deferred maintenance, multi-generational title complications, or sellers facing time pressure, a direct cash sale typically produces a better net outcome. The high cash buyer share (39%) reflects the practical reality that many Dinuba properties are better suited for a cash sale.</p>
       <h2>Dinuba Market Forecast for 2026</h2>
       <p>Dinuba prices are expected to see modest 2–3% appreciation in 2026. The cash buyer market remains active due to the high concentration of older properties and the agricultural economy's influence on motivated seller activity.</p>
-      <p>See also: <a href="/we-buy-houses-dinuba">We Buy Houses Dinuba</a> · <a href="/sell-house-fast-dinuba-ca">Sell House Fast Dinuba</a> · <a href="/we-buy-houses-reedley">We Buy Houses Reedley</a> · <a href="/fresno-county">Fresno County Hub</a></p>
+      <p>See also: <a href="/we-buy-houses-dinuba">We Buy Houses Dinuba</a> · <a href="/we-buy-houses-dinuba">Sell House Fast Dinuba</a> · <a href="/we-buy-houses-reedley">We Buy Houses Reedley</a> · <a href="/fresno-county">Fresno County Hub</a></p>
     </div>
   ),
   "sell-house-kings-canyon-corridor": (
@@ -784,7 +784,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <h2>The Cash Buyer Option — What to Expect</h2>
       <p>When you contact Alder Heritage Homes about your Kingsburg property, here's what happens: We conduct a Broker Opinion of Value (BOV) using recent comparable sales in Kingsburg and surrounding communities. We factor in your property's condition, location, and any known issues. Within 24 hours, we present a written cash offer with a clear explanation of how we arrived at the number.</p>
       <p>If you accept, we open escrow immediately. We handle all the paperwork. You choose the closing date — as fast as 7 days or as far out as you need. We pay all standard closing costs. You walk away with cash and no further obligations.</p>
-      <p>Ready to find out what your Kingsburg home is worth? Call <a href="tel:5592818016">(559) 281-8016</a> or visit our <a href="/sell-house-fast-kingsburg-ca">Sell House Fast Kingsburg</a> page.</p>
+      <p>Ready to find out what your Kingsburg home is worth? Call <a href="tel:5592818016">(559) 281-8016</a> or visit our <a href="/we-buy-houses-kingsburg">Sell House Fast Kingsburg</a> page.</p>
     </div>
   ),
   "sell-house-fast-fowler-ca": (
@@ -802,7 +802,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>We also frequently help Fowler homeowners facing foreclosure. The agricultural economy creates income volatility, and when crop prices fall or a farm operation struggles, mortgage payments can fall behind quickly. We can often close before a Trustee Sale date — call us immediately if you have a sale date scheduled.</p>
       <h2>What Your Fowler Home Is Worth</h2>
       <p>Fowler median home values are around $285K as of 2026, but condition and location within Fowler matter significantly. Downtown Fowler properties trade at a discount compared to Fowler Heights or Fowler Estates. Homes on the Highway 99 corridor or near industrial areas trade at a further discount.</p>
-      <p>To find out what your Fowler home is worth in a cash sale, call <a href="tel:5592818016">(559) 281-8016</a> or visit our <a href="/sell-house-fast-fowler-ca">Sell House Fast Fowler</a> page. We'll have a written offer in your hands within 24 hours.</p>
+      <p>To find out what your Fowler home is worth in a cash sale, call <a href="tel:5592818016">(559) 281-8016</a> or visit our <a href="/we-buy-houses-fowler">Sell House Fast Fowler</a> page. We'll have a written offer in your hands within 24 hours.</p>
     </div>
   ),
   "kingsburg-housing-market-2026": (
@@ -891,7 +891,7 @@ const articleChunk4: Record<string, React.ReactNode> = {
       <p>The southeast Tulare County corridor faces structural challenges including small buyer pools, limited amenities, older housing stock, agricultural economy volatility, and distance from major employment centers. These factors combine to create long days-on-market for traditional listings and frequent price reductions. For homeowners in this corridor, a direct cash sale is often the fastest and most practical option, especially for properties with deferred maintenance, code violations, or complex situations like probate or foreclosure.</p>
       <h2>What Cash Buyers Pay in the Southeast Tulare County Corridor</h2>
       <p>Cash buyers in this corridor typically offer 68-78% of a home's after-repair value, minus estimated repair costs. Alder Heritage Homes buys houses throughout the southeast Tulare County corridor. Call (559) 281-8016 for a free cash offer within 24 hours.</p>
-      <p>See also: <a href="/we-buy-houses-lindsay">We Buy Houses Lindsay CA</a> · <a href="/we-buy-houses-porterville">We Buy Houses Porterville CA</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia CA</a> · <a href="/sell-house-fast-tulare-ca">Sell House Fast Tulare</a></p>
+      <p>See also: <a href="/we-buy-houses-lindsay">We Buy Houses Lindsay CA</a> · <a href="/we-buy-houses-porterville">We Buy Houses Porterville CA</a> · <a href="/we-buy-houses-visalia">We Buy Houses Visalia CA</a> · <a href="/we-buy-houses-tulare">Sell House Fast Tulare</a></p>
     </div>
   ),
 

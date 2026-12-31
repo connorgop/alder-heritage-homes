@@ -13,7 +13,7 @@ const HERO_IMG = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w
 export default function SellMyHouseKingsburg() {
   return (
     <ServicePage
-      slug="/sell-my-house-kingsburg-ca"
+      slug="/we-buy-houses-kingsburg"
       badge="Kingsburg's Trusted Cash Home Buyer"
       title="Sell My House in Kingsburg, CA"
       subtitle="Ready to sell your Kingsburg home? Get a fair cash offer in 24 hours. Close in 3 days or on your timeline. No repairs, no agent fees, no wholesalers."
@@ -168,13 +168,13 @@ export default function SellMyHouseKingsburg() {
       ctaTitle="Ready to Sell Your Kingsburg Home?"
       ctaBody="Call (559) 281-8016 or enter your address below. Cash offer in 24 hours. No obligation, no pressure, no wholesalers."
       relatedLinks={[
-        { label: "Sell House Fast Kingsburg CA", href: "/sell-house-fast-kingsburg-ca" },
+        { label: "Sell House Fast Kingsburg CA", href: "/we-buy-houses-kingsburg" },
         { label: "We Buy Houses Kingsburg", href: "/we-buy-houses-kingsburg" },
         { label: "Cash Offer Calculator", href: "/cash-offer-calculator" },
         { label: "Sell Inherited House (Probate)", href: "/probate-homes" },
         { label: "Foreclosure Help", href: "/foreclosure-help" },
-        { label: "Sell House Fast Fresno CA", href: "/sell-house-fast-fresno-ca" },
-        { label: "Sell House Fast Visalia CA", href: "/sell-house-fast-visalia-ca" },
+        { label: "Sell House Fast Fresno CA", href: "/we-buy-houses-fresno" },
+        { label: "Sell House Fast Visalia CA", href: "/we-buy-houses-visalia" },
         { label: "Why Choose Alder Heritage Homes", href: "/why-choose-us" },
       ]}
     />
